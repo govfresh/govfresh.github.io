@@ -294,5 +294,6 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - .claude/
+  - CLAUDE.md
   - _config_dev.yml
   - assets/font-awesome/svgs/
