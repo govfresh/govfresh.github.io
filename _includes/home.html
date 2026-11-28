@@ -28,13 +28,13 @@
           {% assign grid_cols = "row-cols-1 row-cols-md-2 row-cols-lg-3" %}
         {% endif %}
         {% comment %}
-          Books use the same .lf-grid books-grid mechanism as cards.html's
+          Books use the same .gf-grid books-grid mechanism as cards.html's
           books branch (reached elsewhere via previews.html on an
           individual book's own page) instead of a separate Bootstrap
           row-cols implementation, so book cards render at the same width
           in both places.
         {% endcomment %}
-        <div class="{% if name == 'books' %}lf-grid books-grid mb-3{% else %}row {{ grid_cols }} card-group{% endif %}">
+        <div class="{% if name == 'books' %}gf-grid books-grid mb-3{% else %}row {{ grid_cols }} card-group{% endif %}">
           {% for item in items %}
             {% assign max_items = i.number | plus: 0 | default: 5 %}
             {% assign current_amount = amount | plus: 0 %}

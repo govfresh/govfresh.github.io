@@ -1,15 +1,15 @@
 /* Fonts — @font-face for Public Sans/Roboto Mono, and the dedicated
    single-weight families ("Public Sans Bold"/"Roboto Mono Medium") that make
    bold/medium text immune to Bootstrap resetting font-weight inside a card/
-   badge/alert, come from lf-ui's lf-theme.css. strong{} comes from lf-ui's
-   lf-components.css. */
+   badge/alert, come from govfresh-ui's gf-theme.css. strong{} comes from govfresh-ui's
+   gf-components.css. */
 
 /* CSS Reboot, base element styling (html/body/headings/paragraphs/lists/
    links/images/tables/forms/hr), and the utility-class layer that used to
    live here (box-sizing, focus ring, .container, .d-*, .text-*, .border*,
    .w-100, .list-unstyled/.list-inline*, .lead, .small) are all now real
-   Bootstrap (vendored at assets/lf-ui/bootstrap.min.css) or shared lf-ui
-   tokens/rules (assets/lf-ui/lf-theme.css) — this file no longer
+   Bootstrap (vendored at assets/gf-ui/bootstrap.min.css) or shared govfresh-ui
+   tokens/rules (assets/gf-ui/gf-theme.css) — this file no longer
    reimplements them. */
 
 /* Light mode */
@@ -17,13 +17,13 @@
 :root,
 [data-theme=light] {
     /* Site palette — --bs-font-sans-serif/--bs-font-monospace/
-       --bs-body-font-family now come from lf-ui's lf-theme.css. Root
+       --bs-body-font-family now come from govfresh-ui's gf-theme.css. Root
        font-size (drives body text size via inheritance, since Bootstrap's
        own body rule reads --bs-body-font-size which isn't overridden here
-       anymore) also comes from lf-theme.css. */
+       anymore) also comes from gf-theme.css. */
     /* --bs-primary/--bs-link-color/--bs-link-hover-color/--bs-border-color/
-       --bs-box-shadow(-lg) now come from lf-ui's lf-theme.css. */
-    /* --bs-secondary-color now comes from lf-ui's lf-theme.css. */
+       --bs-box-shadow(-lg) now come from govfresh-ui's gf-theme.css. */
+    /* --bs-secondary-color now comes from govfresh-ui's gf-theme.css. */
     --bs-secondary-bg: #212121;
     --bs-border-radius: 0.175rem;
     --bs-border-radius-sm: 0.25rem;
@@ -46,12 +46,12 @@
 [data-theme=dark] {
     --bs-emphasis-color: var(--bs-body-color);
     --bs-emphasis-color-rgb: 255, 255, 255;
-    /* --bs-secondary-color now comes from lf-ui's lf-theme.css. */
+    /* --bs-secondary-color now comes from govfresh-ui's gf-theme.css. */
     --bs-secondary-color-rgb: 255, 255, 255;
     --bs-secondary-bg: #fff;
     --bs-secondary-bg-rgb: 255, 255, 255;
     /* --bs-primary/--bs-link-color/--bs-link-hover-color/--bs-border-color
-       now come from lf-ui's lf-theme.css. */
+       now come from govfresh-ui's gf-theme.css. */
     --bs-link-decoration: underline;
     --bs-link--hover-decoration: underline dashed;
     --bs-gray: #333;
@@ -64,7 +64,7 @@
 
 }
 
-/* Drop shadow — .drop-shadow comes from lf-ui's lf-components.css. */
+/* Drop shadow — .drop-shadow comes from govfresh-ui's gf-components.css. */
 
 /* Monospace */
 
@@ -86,25 +86,25 @@ blockquote li {
     text-decoration: none;
 }
 
-/* Selection — comes from lf-ui's lf-components.css. */
+/* Selection — comes from govfresh-ui's gf-components.css. */
 
 /* Nav — .nav-link/.navbar-toggler/.navbar-collapse (mobile) come from
-   lf-ui's lf-components.css. Logo color/dark-mode now comes from the
+   govfresh-ui's gf-components.css. Logo color/dark-mode now comes from the
    inline <svg>'s fill: currentColor — no separate filter rule needed. */
 
 /* Links */
 
 /* .toc-list/.toc-heading/.toc-link/.post h2,h3,h4 scroll-margin-top all
-   come from lf-ui's lf-components.css. */
+   come from govfresh-ui's gf-components.css. */
 
-/* .toc-layout/.toc-sidebar come from lf-ui's lf-components.css. */
+/* .toc-layout/.toc-sidebar come from govfresh-ui's gf-components.css. */
 
 
-/* Breadcrumb — comes from lf-ui's lf-components.css. */
+/* Breadcrumb — comes from govfresh-ui's gf-components.css. */
 
-/* Secondary/muted text roles specific to govfresh (no lf-ui presence —
+/* Secondary/muted text roles specific to govfresh (no govfresh-ui presence —
    these components don't exist on lukefretwell). Same treatment as
-   lf-components.css's icon-line/card-description/etc.: the class itself
+   gf-components.css's icon-line/card-description/etc.: the class itself
    carries the color instead of pairing a text-body-secondary utility in
    markup. */
 .disclosure-text,
@@ -132,14 +132,14 @@ blockquote li {
 }
 
 /* Card title links — body color in light, primary color in dark, no
-   underline. Hover (link color, no underline) comes from lf-ui's
-   lf-components.css now. */
+   underline. Hover (link color, no underline) comes from govfresh-ui's
+   gf-components.css now. */
 .card-link, .card-link:visited {
     color: var(--bs-body-color);
     text-decoration: none;
 }
 
-/* Icon/social/nav links — come from lf-ui's lf-components.css. */
+/* Icon/social/nav links — come from govfresh-ui's gf-components.css. */
 
 /* Listen box platform icon links — body text color, link color on hover */
 .listen-link, .listen-link:visited {
@@ -152,12 +152,12 @@ blockquote li {
     text-decoration: none;
 }
 
-/* .share/.share a/.share-copy-btn come from lf-ui's lf-components.css. */
+/* .share/.share a/.share-copy-btn come from govfresh-ui's gf-components.css. */
 
-/* Heading anchor links (from anchor_headings.html) come from lf-ui's
-   lf-components.css. */
+/* Heading anchor links (from anchor_headings.html) come from govfresh-ui's
+   gf-components.css. */
 
-/* .btn base/.btn:hover/.btn:active come from lf-ui's lf-components.css —
+/* .btn base/.btn:hover/.btn:active come from govfresh-ui's gf-components.css —
    its border-color doesn't change on hover, so no local override is
    needed. (Formerly there was one here that forced hover's border to
    --bs-body-color instead of the standard --bs-border-color, plus a dead
@@ -254,8 +254,8 @@ a[href^="tel:"]::after {
     mask-position: center;
 }
 
-/* External link — the icon itself now comes from lf-ui's shared
-   .post a[href^="http"]...::after rule (lf-components.css). That rule
+/* External link — the icon itself now comes from govfresh-ui's shared
+   .post a[href^="http"]...::after rule (gf-components.css). That rule
    can't know this site's own domain, so an absolute link back to
    govfresh.com in prose still matches it; cancel it here. !important is
    needed because a plain override loses the specificity tie against the
@@ -271,10 +271,10 @@ a[href^="tel:"]::after {
     font-family: var(--site-font-secondary);
 }
 
-/* Headings — h1-h6 font-family/weight/letter-spacing/color come from lf-ui's
-   lf-components.css. .h1-.h6 are real Bootstrap utility classes now (exact
+/* Headings — h1-h6 font-family/weight/letter-spacing/color come from govfresh-ui's
+   gf-components.css. .h1-.h6 are real Bootstrap utility classes now (exact
    duplicates of what was here before — deleted, not shared). .display-5/
-   .display-6 aren't used on the other lf-ui consumer, so they stay local,
+   .display-6 aren't used on the other govfresh-ui consumer, so they stay local,
    matching the shared heading treatment's values directly. */
 
 /* .display-5/.display-6 are applied to real <h1> elements, so
@@ -326,8 +326,8 @@ button.close-btn {
     color: var(--bs-body-color);
 }
 
-/* Images — base img{} and the img.xxxs–.xxl scale come from lf-ui's
-   lf-components.css. */
+/* Images — base img{} and the img.xxxs–.xxl scale come from govfresh-ui's
+   gf-components.css. */
 
 /* Figcaption */
 
@@ -402,12 +402,12 @@ figcaption a:hover {
     font-family: "Public Sans Bold", var(--bs-font-sans-serif);
 }
 
-/* Cards — .card p.small comes from lf-ui's lf-components.css. */
+/* Cards — .card p.small comes from govfresh-ui's gf-components.css. */
 
-/* .card base/.card:hover come from lf-ui's lf-components.css. */
+/* .card base/.card:hover come from govfresh-ui's gf-components.css. */
 
 /* .card:has(.card-link):hover / .card:has(.body-link):hover come from
-   lf-ui's lf-components.css now — both variants unified there. */
+   govfresh-ui's gf-components.css now — both variants unified there. */
 
 .card h2, .card h3, .card h4 {
     padding-bottom: 0;
@@ -415,7 +415,7 @@ figcaption a:hover {
     margin-bottom: 0.25rem;
 }
 
-/* .card .card-link::after (stretched link) comes from lf-ui's lf-components.css. */
+/* .card .card-link::after (stretched link) comes from govfresh-ui's gf-components.css. */
 
 /* Horizontal cards — .brief-card/.research-card used to render this way via
    <wa-card orientation="horizontal">; that layout now comes from real
@@ -446,11 +446,11 @@ ul.list-inline li {
     margin-inline-start: 0;
 }
 
-/* Badges, breadcrumb, bio-callout/bio-avatar come from lf-ui's
-   lf-components.css. */
+/* Badges, breadcrumb, bio-callout/bio-avatar come from govfresh-ui's
+   gf-components.css. */
 
-/* .people-sidebar/.people-layout-sidebar come from lf-ui's
-   lf-components.css. Progress — #read-time-container/#read-time-bar also
+/* .people-sidebar/.people-layout-sidebar come from govfresh-ui's
+   gf-components.css. Progress — #read-time-container/#read-time-bar also
    come from there. */
 
 .plyr {
@@ -534,8 +534,8 @@ pre {
    Utility classes
    ============================================ */
 
-/* .lf-grid comes from lf-ui's lf-components.css (.lf-cluster/.lf-flank/
-   .lf-stack were all converted to real Bootstrap utilities/grid). */
+/* .gf-grid comes from govfresh-ui's gf-components.css (.gf-cluster/.gf-flank/
+   .gf-stack were all converted to real Bootstrap utilities/grid). */
 
 .feed-hidden {
     display: none;
@@ -583,8 +583,8 @@ pre {
 
 /* Link utilities */
 
-/* Navbar — .navbar/.navbar-brand/.navbar-nav come from lf-ui's
-   lf-components.css; layout (display/flex-wrap/position) comes from
+/* Navbar — .navbar/.navbar-brand/.navbar-nav come from govfresh-ui's
+   gf-components.css; layout (display/flex-wrap/position) comes from
    Bootstrap's own .navbar/.navbar-brand. */
 
 
@@ -606,8 +606,8 @@ pre {
    tied to the homepage specifically, so this can be reused wherever a
    single highlighted item + image needs the same 2-column treatment.
    Byline font-family comes from .icon-line itself now (--site-font-
-   secondary) — the old .lf-cluster-scoped monospace rules here are gone
-   along with the .lf-cluster wrapper they targeted. */
+   secondary) — the old .gf-cluster-scoped monospace rules here are gone
+   along with the .gf-cluster wrapper they targeted. */
 .feature-grid img {
     border-radius: var(--bs-border-radius);
 }
@@ -625,7 +625,7 @@ pre {
 }
 
 
-/* Footer, footer-bar, footer-nav come from lf-ui's lf-components.css. */
+/* Footer, footer-bar, footer-nav come from govfresh-ui's gf-components.css. */
 
 /* Search input — dark mode */
 [data-theme=dark] .form-control {
@@ -653,9 +653,9 @@ pre {
 }
 
 /* Named modifiers instead of inline style="--min-column-size: ...",
-   matching .papers-grid above — same underlying .lf-grid auto-fit/minmax
+   matching .papers-grid above — same underlying .gf-grid auto-fit/minmax
    mechanism, just moved out of markup. Both still needed by cards.html,
-   which stays on .lf-grid deliberately — it's reused across 12 different
+   which stays on .gf-grid deliberately — it's reused across 12 different
    layouts spanning both full-width and narrow .col-lg-8 containers, so
    its column count genuinely needs to reflow with the real container
    width the way Bootstrap's viewport-based row-cols-* can't. Everything
