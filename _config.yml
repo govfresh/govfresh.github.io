@@ -295,5 +295,7 @@ exclude:
   - Gemfile.lock
   - .claude/
   - CLAUDE.md
+  - LICENSE
+  - LICENSE-CODE
   - _config_dev.yml
   - assets/font-awesome/svgs/
