@@ -5,3 +5,10 @@
     {% endif %}
   {% endfor %}
 </ul>
+{% if site.data.nav.footer %}
+  <ul class="footer-nav">
+    {% for item in site.data.nav.footer %}
+      <li><a href="{{ site.baseurl }}{{ item.url }}">{{ item.title }}</a></li>
+    {% endfor %}
+  </ul>
+{% endif %}

@@ -1,0 +1,16 @@
+{% comment %}
+  One short fact as a card, in a column. The caller wraps the cards in a
+  row with .card-group. Params: text, optional url and title (a link back to
+  where the fact comes from), optional icon (a Font Awesome solid name).
+{% endcomment %}
+<div class="col">
+  <div class="card fact-card h-100 text-center">
+    <div class="card-body">
+      <i class="fa-solid {{ include.icon | default: 'fa-thumbtack' }} mb-2" aria-hidden="true"></i>
+      <p class="mb-0">{{ include.text }}</p>
+    </div>
+    {% if include.url %}
+      <div class="card-footer"><a href="{{ include.url }}">{{ include.title }}</a></div>
+    {% endif %}
+  </div>
+</div>
