@@ -517,6 +517,13 @@ strong {
     height: 28rem;
 }
 
+/* Bootstrap's dark .alert-light is a mid gray that leaves link text at 3.5:1
+   (WCAG 1.4.3 needs 4.5:1), so dark mode uses the page background. */
+[data-bs-theme=dark] .alert-light {
+    background-color: var(--bs-body-bg);
+    border-color: var(--bs-border-color);
+}
+
 /* Icon + optional label + value line — post metadata (date, author,
    duration...), event/org contact fields. Margin comes from a plain
    Bootstrap mb-* utility passed alongside this class, not baked in here,
