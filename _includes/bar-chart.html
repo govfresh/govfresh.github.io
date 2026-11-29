@@ -1,0 +1,27 @@
+{% comment %}
+  Horizontal bar chart with the same figures as a table (js/bar-chart.js,
+  Chart.js vendored under assets/gf-ui/chartjs/). Params: data (a list of
+  { label, value }, e.g. from _data/), label (what the values measure) and
+  heading_label (the table's first column, default "Name"). Rows are sorted
+  largest first.
+{% endcomment %}
+{% assign rows = include.data | sort: "value" | reverse %}
+<div class="gf-chart">
+  <div class="gf-chart-canvas">
+    <canvas role="img" aria-label="Bar chart: {{ include.label | escape }}. The same figures are in the table below."></canvas>
+  </div>
+  <script type="application/json">{"label": {{ include.label | jsonify }}, "rows": {{ rows | jsonify | replace: "<", "<" }}}</script>
+  <details class="mt-2">
+    <summary>Data table</summary>
+    <table class="table mt-2">
+      <thead>
+        <tr><th scope="col">{{ include.heading_label | default: "Name" }}</th><th scope="col" class="text-end">{{ include.label }}</th></tr>
+      </thead>
+      <tbody>
+        {% for row in rows %}<tr><td>{{ row.label }}</td><td class="text-end">{{ row.value }}</td></tr>{% endfor %}
+      </tbody>
+    </table>
+  </details>
+</div>
+<script src="{{ site.baseurl }}/assets/gf-ui/chartjs/chart.umd.min.js" defer></script>
+<script src="{{ site.baseurl }}/assets/gf-ui/bar-chart.js" defer></script>
