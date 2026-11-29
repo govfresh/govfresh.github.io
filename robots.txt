@@ -5,4 +5,4 @@ User-agent: *
 {% for path in site.data.site.robots.disallow %}Disallow: {{ path }}
 {% endfor %}Allow: /
 
-Sitemap: {{ site.url }}/sitemap.xml
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

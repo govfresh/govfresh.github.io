@@ -11,7 +11,7 @@
 <script src="{{ site.baseurl }}/js/theme.js"></script>
 
 <!-- Canonical URL -->
-<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
 
 <!-- Favicon -->
 {% include favicon.html %}
@@ -19,10 +19,10 @@
 <!-- Robots / pagination -->
 <meta name="robots" content="{% if page.noindex %}noindex, nofollow{% else %}index, follow{% endif %}">
 {% if page.prev_url %}
-<link rel="prev" href="{{ site.url }}{{ page.prev_url }}">
+<link rel="prev" href="{{ page.prev_url | absolute_url }}">
 {% endif %}
 {% if page.next_url %}
-<link rel="next" href="{{ site.url }}{{ page.next_url }}">
+<link rel="next" href="{{ page.next_url | absolute_url }}">
 {% endif %}
 
 <!-- CSS -->
