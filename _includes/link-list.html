@@ -1,0 +1,28 @@
+{% comment %}
+  A headed list of links, for sources and related pages. Renders nothing
+  when include.items is empty. Params: items (each with title or name, url or
+  link, and an optional source), heading, and an optional id (defaults to the
+  slugified heading, so toc.html picks it up).
+{% endcomment %}
+{% if include.items.size > 0 %}
+  {% assign list_id = include.id | default: include.heading | slugify %}
+  <div class="post link-list">
+    <h2 id="{{ list_id }}">{{ include.heading }}</h2>
+    <ul>
+      {% for item in include.items %}
+        {% assign href = item.url | default: item.link %}
+        {% assign label = item.title | default: item.name %}
+        <li>
+          {% if href contains "://" %}
+            <a href="{{ href }}" target="_blank" rel="noopener">{{ label }}</a>
+          {% elsif href %}
+            <a href="{{ site.baseurl }}{{ href }}">{{ label }}</a>
+          {% else %}
+            {{ label }}
+          {% endif %}
+          {% if item.source %}({{ item.source }}){% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+{% endif %}

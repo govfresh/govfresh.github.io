@@ -229,6 +229,13 @@ strong {
     .toc-sidebar {
         display: none;
     }
+
+    /* With the sidebar hidden, match .container's own gutter: the 2rem row
+       margin is wider than the container padding and scrolls the page
+       sideways on phones. */
+    .toc-layout {
+        --bs-gutter-x: 1.5rem;
+    }
 }
 
 /* Navbar */
@@ -446,6 +453,11 @@ strong {
    utility class onto these roles going forward — the class alone carries
    the full treatment. Unscoped (not `.card p.X`) — applies the same
    wherever the role appears, inside a card or not. */
+
+/* fact-card.html */
+.fact-card {
+    font-family: var(--site-font-secondary);
+}
 
 /* Icon + optional label + value line — post metadata (date, author,
    duration...), event/org contact fields. Margin comes from a plain
