@@ -1,0 +1,18 @@
+{% comment %}
+  A map with markers and popups (js/leaflet-map.js, Leaflet vendored under
+  assets/gf-ui/leaflet/). Nothing loads on pages that don't include it.
+  Param: data, a JSON string the site builds from its own content:
+    center [lat, lng], zoom
+    icons   { name: { url, size, anchor, popupAnchor } }
+    markers [ { lat, lng, icon, title, url, meta, text, source, sourceUrl,
+                directions: true, path: true } ]
+  Markers with "path" are joined by a line in the order given. Only title,
+  lat and lng are required. Build string values with jsonify.
+{% endcomment %}
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/gf-ui/leaflet/leaflet.css">
+<div class="gf-map">
+  <div class="gf-map-canvas"></div>
+  <script type="application/json">{{ include.data | replace: "<", "<" }}</script>
+</div>
+<script src="{{ site.baseurl }}/assets/gf-ui/leaflet/leaflet.js" defer></script>
+<script src="{{ site.baseurl }}/assets/gf-ui/leaflet-map.js" defer></script>

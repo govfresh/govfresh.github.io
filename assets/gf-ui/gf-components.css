@@ -485,6 +485,38 @@ strong {
     background-color: var(--bs-body-color);
 }
 
+/* leaflet-map.html. Dark mode inverts the map tiles only, so one tile source
+   serves both themes; markers, controls and popups keep real colors.
+   Selectors carry enough weight to win over leaflet.css, which loads later. */
+.gf-map-canvas { height: 600px; }
+
+.gf-map-path { stroke: var(--bs-body-color); }
+
+[data-bs-theme=dark] .gf-map .leaflet-tile {
+    filter: invert(1) hue-rotate(180deg) brightness(0.95) contrast(0.9);
+}
+
+[data-bs-theme=dark] .gf-map .leaflet-bar a,
+[data-bs-theme=dark] .gf-map .leaflet-control-attribution.leaflet-control,
+[data-bs-theme=dark] .gf-map .leaflet-popup-content-wrapper,
+[data-bs-theme=dark] .gf-map .leaflet-popup-tip {
+    background-color: var(--bs-body-bg);
+    color: var(--bs-body-color);
+}
+
+[data-bs-theme=dark] .gf-map .leaflet-container a:not(.btn):not([role=button]) {
+    color: var(--bs-link-color);
+}
+
+.gf-map .leaflet-container a.btn { color: var(--bs-body-bg); }
+.gf-map .leaflet-container a.btn:hover { color: var(--bs-body-color); }
+
+/* bar-chart.html */
+.gf-chart-canvas {
+    position: relative;
+    height: 28rem;
+}
+
 /* Icon + optional label + value line — post metadata (date, author,
    duration...), event/org contact fields. Margin comes from a plain
    Bootstrap mb-* utility passed alongside this class, not baked in here,
