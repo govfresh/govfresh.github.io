@@ -1,0 +1,16 @@
+{% comment %}
+  A gallery card in a column. The caller wraps the cards in a row with
+  .card-group. Params: image (site-relative path), url (site-relative),
+  title, optional alt (defaults to the title), width, height, caption and
+  heading (title element, default h2).
+{% endcomment %}
+{% assign heading = include.heading | default: "h2" %}
+<div class="col">
+  <div class="card h-100">
+    <img src="{{ site.baseurl }}{{ include.image }}"{% if include.width %} width="{{ include.width }}" height="{{ include.height }}"{% endif %} loading="lazy" class="card-img-top" alt="{{ include.alt | default: include.title | escape }}">
+    <div class="card-body">
+      <{{ heading }} class="h6"><a class="card-link" href="{{ site.baseurl }}{{ include.url }}">{{ include.title }}</a></{{ heading }}>
+      {% if include.caption %}<p class="card-description mb-0">{{ include.caption }}</p>{% endif %}
+    </div>
+  </div>
+</div>

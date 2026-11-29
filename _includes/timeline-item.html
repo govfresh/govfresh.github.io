@@ -1,0 +1,13 @@
+{% comment %}
+  One entry in a timeline. The caller wraps the entries in
+  <ul class="timeline"> and passes them in date order. Params: title,
+  optional url (site-relative), date (already formatted) and icon (a Font
+  Awesome solid name).
+{% endcomment %}
+<li class="timeline-item">
+  <p class="mb-0">
+    {% if include.url %}<a href="{{ site.baseurl }}{{ include.url }}">{{ include.title }}</a>{% else %}{{ include.title }}{% endif %}
+    {% if include.icon %}<i class="fa-solid {{ include.icon }} ms-1" aria-hidden="true"></i>{% endif %}
+  </p>
+  {% if include.date %}<p class="card-byline">{{ include.date }}</p>{% endif %}
+</li>
