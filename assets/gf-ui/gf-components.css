@@ -459,6 +459,32 @@ strong {
     font-family: var(--site-font-secondary);
 }
 
+/* timeline-item.html — a vertical rule with a dot beside each entry. The dot's
+   offset is the list padding plus half the dot, so it sits on the rule. */
+.timeline {
+    list-style: none;
+    padding-left: 1.5rem;
+    border-left: 0.0625rem solid var(--bs-body-color);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 0.0625rem solid var(--bs-border-color);
+}
+
+.timeline-item::after {
+    content: "";
+    position: absolute;
+    top: 0.55rem;
+    left: calc(-1.5rem - 0.3rem);
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 50%;
+    background-color: var(--bs-body-color);
+}
+
 /* Icon + optional label + value line — post metadata (date, author,
    duration...), event/org contact fields. Margin comes from a plain
    Bootstrap mb-* utility passed alongside this class, not baked in here,

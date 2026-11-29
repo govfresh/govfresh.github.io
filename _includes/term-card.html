@@ -1,0 +1,16 @@
+{% comment %}
+  A glossary term card in a column. The caller wraps the cards in a row with
+  .card-group. Params: title, url (site-relative), optional description,
+  icon (a Font Awesome solid name, default fa-asterisk) and heading (title
+  element, default h2).
+{% endcomment %}
+{% assign heading = include.heading | default: "h2" %}
+<div class="col">
+  <div class="card h-100">
+    <div class="card-body">
+      <i class="fa-solid {{ include.icon | default: 'fa-asterisk' }}" aria-hidden="true"></i>
+      <{{ heading }} class="h5"><a class="card-link" href="{{ site.baseurl }}{{ include.url }}">{{ include.title }}</a></{{ heading }}>
+      {% if include.description %}<p class="card-description mb-0">{{ include.description }}</p>{% endif %}
+    </div>
+  </div>
+</div>
