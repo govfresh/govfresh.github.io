@@ -1664,3 +1664,72 @@ blockquote p, blockquote ul {
     column-gap: 2rem;
 }
 .link-columns li { break-inside: avoid; margin-bottom: 0.25rem; }
+
+/* site-search.html — a search box with results as you type, and the
+   results page. Plain list rows, no cards. */
+.gf-search { display: block; margin-bottom: 1.5rem; }
+@media (min-width: 768px) {
+    .gf-search-box { max-width: 75%; }
+}
+.gf-search-input { min-height: 44px; font-size: 1rem; }
+.gf-search-go { min-height: 44px; }
+.gf-search-count {
+    font-size: 0.9375rem;
+    color: var(--bs-secondary-color);
+    margin: 1rem 0 0.5rem;
+}
+.gf-search-count .gf-search-total { color: var(--bs-body-color); }
+.gf-search-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.gf-search-list > li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--bs-border-color);
+}
+.gf-search-list > li:first-child { border-top: 1px solid var(--bs-border-color); }
+/* A group's heading already has a rule under it. */
+.gf-search-group h2 + .gf-search-list > li:first-child { border-top: 0; }
+/* At least 24px tall to press (WCAG 2.5.8), and kept clear of the page
+   edges when the arrow keys move focus to it (2.4.11). */
+.gf-search-name {
+    display: inline-block;
+    min-height: 24px;
+    font-weight: normal;
+    scroll-margin: 4rem 0;
+}
+.gf-search-what,
+.search-snippet {
+    display: block;
+    color: var(--bs-secondary-color);
+    font-size: 0.9rem;
+}
+/* 24px targets (WCAG 2.2, 2.5.8) and room above a sticky header (2.4.11). */
+.gf-search-more { margin-top: 0.75rem; }
+.gf-search-more a {
+    display: inline-block;
+    min-height: 24px;
+    scroll-margin: 4rem 0;
+}
+.gf-search-group { margin-bottom: 1.5rem; }
+/* Matched words: a tint of the link colour on the page, in the text's own
+   colour (not the browser's yellow). The dark tint is lighter so link
+   text on it keeps 4.5:1 contrast (light 4.8:1, dark 4.6:1). */
+mark.search-hit {
+    padding: 0;
+    color: inherit;
+    background: color-mix(in srgb, var(--bs-link-color) 20%, var(--bs-body-bg));
+}
+[data-bs-theme=dark] mark.search-hit {
+    background: color-mix(in srgb, var(--bs-link-color) 10%, var(--bs-body-bg));
+}
+/* High contrast mode drops background colours: use the system's own
+   highlight pair instead. */
+@media (forced-colors: active) {
+    mark.search-hit {
+        forced-color-adjust: none;
+        background: Mark;
+        color: MarkText;
+    }
+}

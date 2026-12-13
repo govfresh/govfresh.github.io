@@ -1,0 +1,59 @@
+{% comment %}
+  Site search: a box that shows results as you type, and a results page.
+  js/site-search.js does the matching and draws the results; the site
+  builds the index (a JSON file of entries, shape below) and copies
+  js/site-search.js to assets/gf-ui/.
+
+  Params:
+    mode     "box" (default): the best 8 results under the box as you
+             type, then a link to all of them. Enter opens the results
+             page. For a home page.
+             "page": every result, in groups of 10, for the search in
+             the address (?q=), each group with a "Show all" link to
+             that kind in full (?q=...&kind=person). For the results page.
+    index    the index's address from the site root (default
+             /search-index.json).
+    results  the results page's address from the site root (default
+             /search/).
+    label    the box's label (default "Search").
+    id       a prefix for element ids, when a page has two boxes
+             (default "site-search").
+    empty    HTML shown on the results page when nothing matches, and
+             when JavaScript is off, such as links to browse instead.
+
+  The index: { "kinds": [{ "id", "name" }], "entries": [{ "k", "n", "h",
+  "a", "w", "d" }] }: kind, name, address (from the site root), other
+  names, what it is, a line of text. "kinds" sets the group order and
+  headings.
+
+  Keyboard: Down moves from the box to the results and through them, Up
+  moves back, Escape clears the box. Enter in the box, or the Search
+  button, opens the results page (on the results page, it searches in
+  place). A screen reader hears the count after a pause in typing.
+
+  Without JavaScript the box still opens the results page, which says
+  that search needs JavaScript.
+{% endcomment %}
+{% assign search_mode = include.mode | default: "box" %}
+{% assign search_id = include.id | default: "site-search" %}
+{% assign search_label = include.label | default: "Search" %}
+{% assign search_index = include.index | default: "/search-index.json" %}
+{% assign search_results = include.results | default: "/search/" %}
+<search class="gf-search gf-search-{{ search_mode }}" data-gf-search data-mode="{{ search_mode }}" data-index="{{ site.baseurl }}{{ search_index }}" data-base="{{ site.baseurl }}" data-results="{{ site.baseurl }}{{ search_results }}">
+  <form action="{{ site.baseurl }}{{ search_results }}" method="get">
+    <label for="{{ search_id }}-input" class="form-label">{{ search_label }}</label>
+    <div class="input-group gf-search-field">
+      <input type="search" class="form-control gf-search-input" id="{{ search_id }}-input" name="q" autocomplete="off" enterkeyhint="search" spellcheck="false" aria-describedby="{{ search_id }}-hint {{ search_id }}-count">
+      <button type="submit" class="btn btn-primary gf-search-go">Search</button>
+    </div>
+  </form>
+  <p class="visually-hidden" id="{{ search_id }}-hint">Results show below as you type. Press Down to move to them{% if search_mode == "box" %}, or Enter or the Search button to see all results{% endif %}.</p>
+  <p class="gf-search-count" id="{{ search_id }}-count" hidden></p>
+  <p class="visually-hidden" role="status" aria-live="polite" aria-atomic="true" data-gf-search-status></p>
+  <div class="gf-search-results" data-gf-search-results></div>
+  {% if include.empty %}<div class="gf-search-empty" data-gf-search-empty hidden>{{ include.empty }}</div>{% endif %}
+  {% if search_mode == "page" %}
+    <noscript><p class="gf-search-count">Search needs JavaScript.</p>{{ include.empty }}</noscript>
+  {% endif %}
+</search>
+<script src="{{ site.baseurl }}/assets/gf-ui/site-search.js" defer></script>

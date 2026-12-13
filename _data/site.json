@@ -6,7 +6,7 @@
     "size": "tall",
     "mobile_file": "/assets/img/favicon/favicon.svg"
   },
-  "search": "lunr",
+  "search": "site-search",
   "feedback": {
     "text": "Help make GovFresh better:",
     "link": "/feedback",

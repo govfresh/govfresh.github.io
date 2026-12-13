@@ -1,0 +1,41 @@
+---
+layout: null
+permalink: /search-index.json
+sitemap: false
+---
+{% comment %}
+  The site search index, read by assets/gf-ui/site-search.js (see
+  _includes/site-search.html for its shape). Built with Liquid, since
+  GitHub Pages runs no custom plugins. Kinds list in the order results
+  show; each entry is a kind, name, address, other names, what it is
+  (a date, role or author) and a line of text.
+{% endcomment %}
+{%- assign kinds = "posts:Signal,research:Research,papers:Papers,briefs:Briefs,podcast:Podcast,thoughts:Thoughts,dm:Direct message,demos:Demos,books:Books,topics:Topics,people:People,orgs:Organizations,labs:Labs,pages:Pages" | split: "," -%}
+{%- assign skip = "/search/,/404.html,/site-map/" | split: "," -%}
+{"kinds":[
+{%- for kind in kinds -%}
+{%- assign parts = kind | split: ":" -%}
+{"id":{{ parts[0] | jsonify }},"name":{{ parts[1] | jsonify }}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+],"entries":[
+{%- assign first = true -%}
+{%- for kind in kinds -%}
+{%- assign id = kind | split: ":" | first -%}
+{%- for doc in site[id] -%}
+{%- if doc.sitemap == false or doc.redirect_to or skip contains doc.url or doc.title == nil or doc.title == "" -%}{%- continue -%}{%- endif -%}
+{%- capture what -%}
+{%- if id == "people" or id == "dm" -%}{{ doc.position }}{% if doc.position and doc.org %}, {% endif %}{{ doc.org }}
+{%- elsif id == "books" -%}{{ doc.book-author }}
+{%- elsif id == "pages" or id == "topics" or id == "orgs" or id == "labs" -%}
+{%- else -%}{{ doc.date | date: site.date }}
+{%- endif -%}
+{%- endcapture -%}
+{%- unless first -%},{%- endunless -%}{%- assign first = false -%}
+{"k":{{ id | jsonify }},"n":{{ doc.title | strip_html | jsonify }},"h":{{ doc.url | jsonify }}
+{%- if id == "dm" and doc.name -%},"a":[{{ doc.name | jsonify }}]{%- endif -%}
+{%- assign what = what | strip -%}{%- if what != "" -%},"w":{{ what | jsonify }}{%- endif -%}
+{%- assign line = doc.description -%}{%- if line == "undefined" -%}{%- assign line = nil -%}{%- endif -%}
+{%- assign line = line | default: doc.excerpt | strip_html | normalize_whitespace | strip | truncate: 240 -%}{%- if line != "" -%},"d":{{ line | jsonify }}{%- endif -%}}
+{%- endfor -%}
+{%- endfor -%}
+]}
