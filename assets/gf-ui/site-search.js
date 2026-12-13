@@ -2,7 +2,7 @@
 // box is used, matches as you type, and draws the results.
 //
 // Matching: every typed word must start a word of the name, the other
-// names, what it is, or the text; case and accents do not matter. An exact
+// names, what it is, the text, or the hidden text (t); case and accents do not matter. An exact
 // name comes first, then a name that starts with what was typed, then
 // other names, then the rest. Ties keep the index's kind order.
 //
@@ -50,7 +50,7 @@
               nameWords: words(e.n),
               otherNames: (e.a || []).map(fold),
               otherWords: words(other),
-              restWords: words((e.w || '') + ' ' + (e.d || ''))
+              restWords: words((e.w || '') + ' ' + (e.d || '') + ' ' + (e.t || ''))
             };
           });
           return { kinds: data.kinds || [], names: names, entries: entries };
