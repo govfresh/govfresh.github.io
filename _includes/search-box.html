@@ -1,12 +1,9 @@
 {% comment %}
-  Conditional search box — only renders where the consumer has lunr search
-  wired up (site.json's "search": "lunr", plus the underlying js/lunr.js
-  and js/search.js files). Pairs the box with a visible intro line, not
-  just the input's placeholder, since this gets dropped into pages (404)
-  that don't already establish "this is search" context the way a
-  dedicated /search page's own h1 does.
+  The search box for pages that aren't about search, such as the 404
+  page. It shows only on sites with search turned on (site.json's
+  "search": "site-search"), and uses site-search.html: results show
+  under the box as you type, and Enter opens the results page.
 {% endcomment %}
-{% if site.data.site.search == "lunr" %}
-  <p>Try searching:</p>
-  {% include search-lunr.html %}
+{% if site.data.site.search == "site-search" %}
+  {% include site-search.html id="page-search" %}
 {% endif %}

@@ -4,11 +4,15 @@
       {% for chapter in chapters %}
         {% if chapter != chapters[0] %}
           {% assign level = chapter | slice: 0, 1 %}
-          {% assign id_parts = chapter | split: 'id="' %}
+          {% comment %} Only the heading's own tag counts: an id further down the
+             section (an accordion panel under a heading with no id) is not it. {% endcomment %}
+          {% assign open_tag = chapter | split: '>' | first %}
+          {% assign id_parts = open_tag | split: 'id="' %}
           {% if (level == '2' or level == '3' and page.layout != "research") and id_parts.size > 1 %}
             {% assign id = id_parts[1] | split: '"' | first %}
-            {% assign title_parts = chapter | split: '>' %}
-            {% assign title = title_parts[1] | split: '</h' | first | strip_html %}
+            {% comment %} The heading's text, links included; a <span> in it, such
+               as a count, stays out of the list. {% endcomment %}
+            {% assign title = chapter | remove_first: open_tag | remove_first: '>' | split: '</h' | first | split: '<span' | first | strip_html | strip %}
             <li class="{% if level == '3' %}toc-h3{% endif %}">
               <a href="#{{ id }}" class="toc-link">{{ title }}</a>
             </li>

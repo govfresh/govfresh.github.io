@@ -627,17 +627,6 @@ pre {
 
 /* Footer, footer-bar, footer-nav come from govfresh-ui's gf-components.css. */
 
-/* Search input — dark mode */
-[data-theme=dark] .form-control {
-    background-color: var(--bs-body-bg);
-    color: var(--bs-body-color);
-    border-color: var(--bs-border-color);
-}
-
-[data-theme=dark] .form-control::placeholder {
-    color: var(--bs-secondary-color);
-}
-
 /* Demo page — 75% video */
 .demo-video-wrapper {
     width: 75%;

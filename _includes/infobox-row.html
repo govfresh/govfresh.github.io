@@ -1,0 +1,6 @@
+{% comment %}
+  One row of an infobox.html table. Params: label and value (text or
+  HTML, such as a link). A row with no value is left out.
+{% endcomment %}
+{% assign infobox_value = include.value | strip %}
+{% if infobox_value != "" %}<tr><th scope="row">{{ include.label }}</th><td>{{ infobox_value }}</td></tr>{% endif %}

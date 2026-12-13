@@ -1,39 +1,51 @@
+{% comment %}
+  The standard content page, in the style of a Wikipedia article:
+  breadcrumb, title, one plain lead sentence, then the content, with an
+  "On this page" list beside it. Put an infobox.html first in the content
+  for a facts box. A site layout can set `layout: article` in its front
+  matter and output only its sections.
+
+  Page data: title; lead (the one-sentence summary, default description,
+  then metaDescription; hideLead: true leaves it out);
+  crumb_label and crumb_href for the breadcrumb, or parent and label as
+  post.html uses them; tabs (optional, each with label and url), for pages
+  that come in parts, such as a person's profile and research pages. The
+  tab whose url is this page's shows as current.
+{% endcomment %}
 {% include header.html %}
 {% include nav.html %}
-{% assign breadcrumb_href = site.baseurl | append: '/' | append: page.parent | append: '/' %}
-{% include breadcrumb.html href=breadcrumb_href label=page.folder %}
+{% if page.crumb_label %}
+  {% include breadcrumb.html href=page.crumb_href label=page.crumb_label %}
+{% elsif page.parent %}
+  {% assign article_crumb_href = site.baseurl | append: '/' | append: page.parent | append: '/' %}
+  {% assign article_crumb_label = page.label | default: page.folder %}
+  {% include breadcrumb.html href=article_crumb_href label=article_crumb_label %}
+{% endif %}
 <main id="main-content">
-  <article>
-    {% include read-time-bar.html %}
-    {% include jumbotron.html %}
-    {% capture body %}
-      {% if layout.include_download %}
-        {% include download.html %}
+  {% capture body %}
+    <article class="article{% unless page.crumb_label or page.parent %} article-top{% endunless %}">
+      {% if page.tabs.size > 0 %}
+        <nav aria-label="Page tabs">
+          <ul class="nav nav-tabs article-tabs">
+            {% for tab in page.tabs %}
+              {% if tab.url == page.url %}
+                <li class="nav-item"><a class="nav-link active" aria-current="page" href="{{ site.baseurl }}{{ tab.url }}">{{ tab.label }}</a></li>
+              {% else %}
+                <li class="nav-item"><a class="nav-link" href="{{ site.baseurl }}{{ tab.url }}">{{ tab.label }}</a></li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+        </nav>
       {% endif %}
-      {% if layout.include_audio %}
-        {% include audio.html %}
-      {% endif %}
-      <div class="{{ layout.post_class | default: 'post' }}">
-        <div>
-          {% include anchor_headings.html html=content anchorBody="<i class='fa-solid fa-link'></i>" anchorClass="heading-hashtag" %}
-        </div>
+      <h1>{{ page.title }}</h1>
+      {% assign article_lead = page.lead | default: page.description | default: page.metaDescription %}
+      {% if article_lead and page.hideLead != true %}<p class="lead">{{ article_lead }}</p>{% endif %}
+      <div class="article-body">
+        {{ content }}
       </div>
-      {% include contributors.html %}
-      {% if layout.include_share %}
-        {% include share.html %}
-      {% endif %}
-      {% if layout.include_bio %}
-        {% include bio.html %}
-      {% endif %}
-      {% include topics.html %}
-    {% endcapture %}
-    {% include toc-layout.html html=body toc_html=content %}
-  </article>
+    </article>
+  {% endcapture %}
+  {% include toc-layout.html html=body %}
 </main>
-<aside>
-  <div class="container">
-    {% include previews.html show-only="true" %}
-  </div>
-</aside>
 {% include analytics.html %}
 {% include footer.html %}

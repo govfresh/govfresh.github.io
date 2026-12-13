@@ -1,5 +1,5 @@
 ---
 layout: default
 ---
-
-{% include search-lunr.html %}
+{% capture search_browse %}<p>Browse the <a href="{{ site.baseurl }}/site-index/">site index</a> instead.</p>{% endcapture %}
+{% include site-search.html mode="page" empty=search_browse %}

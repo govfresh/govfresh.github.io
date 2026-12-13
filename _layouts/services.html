@@ -5,7 +5,7 @@ layout: services
 {% include nav.html %}
 <main id="main-content">
   {% include jumbotron.html %}
-  <div class="container py-4">
+  <div class="container">
     {% if site.services %}
       {% assign services = site.services | sort: "order" %}
     {% else %}

@@ -208,6 +208,22 @@ hr {
     opacity: 1;
 }
 
+/* Form fields: the light --bs-border-color is too faint to show where a
+   field is (WCAG 2.2, 1.4.11 needs 3:1), so fields get their own border:
+   light #767676 on white 4.5:1, dark #8c8c8c on #1a1a1a 5.3:1. */
+.form-control,
+.form-select,
+.form-check-input {
+    border-color: var(--gf-field-border);
+}
+/* Bootstrap's pale blue focus border is 2:1 on white: use the link
+   colour (light 6.5:1, dark 5.6:1) with the focus ring. */
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+    border-color: var(--bs-primary);
+}
+
 /* Light mode (default) */
 
 :root, [data-bs-theme=light] {
@@ -218,6 +234,7 @@ hr {
     --bs-link-hover-color: #0050d8;
     --bs-link-hover-color-rgb: 0, 80, 216;
     --bs-border-color: #e6e6e6;
+    --gf-field-border: #767676;
     --bs-secondary-color: rgb(86, 92, 101);
     --bs-body-bg: #ffffff;
     --bs-body-bg-rgb: 255, 255, 255;
@@ -236,6 +253,7 @@ hr {
     --bs-link-hover-color: #4a90e2;
     --bs-link-hover-color-rgb: 74, 144, 226;
     --bs-border-color: #444444;
+    --gf-field-border: #8c8c8c;
     --bs-secondary-color: #c6cace;
     --bs-body-bg: #1a1a1a;
     --bs-body-bg-rgb: 26, 26, 26;
