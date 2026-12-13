@@ -217,14 +217,6 @@ strong {
     top: var(--site-sticky-offset);
 }
 
-/* Generic sticky-sidebar primitive — same offset as .toc-sidebar (they
-   should always agree), but with no width/side opinion, for a sidebar
-   that isn't the "On this page" TOC (a cross-page nav list, e.g.). */
-.sticky-sidebar {
-    position: sticky;
-    top: var(--site-sticky-offset);
-}
-
 @media (max-width: 991.98px) {
     .toc-sidebar {
         display: none;
@@ -511,6 +503,28 @@ strong {
 .gf-map .leaflet-container a.btn { color: var(--bs-body-bg); }
 .gf-map .leaflet-container a.btn:hover { color: var(--bs-body-color); }
 
+.gf-map-compact .gf-map-canvas { height: 420px; }
+
+/* Font Awesome icon markers (icons with "html" in leaflet-map.html). */
+.leaflet-marker-icon.gf-map-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--bs-body-color);
+    color: var(--bs-body-bg);
+    border: 2px solid var(--bs-body-bg);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, .4);
+    font-size: 15px;
+}
+.leaflet-marker-icon.gf-map-badge i { line-height: 1; }
+
+/* The data behind a chart or map, as a table in a closed accordion under it
+   (bar-chart.html, leaflet-map.html). */
+.gf-data-accordion { margin-top: 1rem; }
+.gf-data-accordion .accordion-button { font-size: 1rem; }
+.gf-data-accordion .accordion-body { overflow-x: auto; }
+
 /* bar-chart.html */
 .gf-chart-canvas {
     position: relative;
@@ -560,7 +574,6 @@ strong {
    centers the figure. */
 .img-caption {
     font-size: var(--site-small-font-size);
-    font-family: var(--site-font-secondary);
     color: var(--bs-secondary-color);
     text-align: left;
     margin-bottom: 1.5rem;
@@ -600,8 +613,13 @@ strong {
 .card-description,
 .card-byline {
     font-size: var(--site-small-font-size);
-    font-family: var(--site-font-secondary);
     color: var(--bs-secondary-color);
+}
+
+/* A byline is a label (a date, an author), so it keeps the monospace font;
+   a card's description is content, so it uses the body font. */
+.card-byline {
+    font-family: var(--site-font-secondary);
 }
 
 .card-byline {
@@ -741,25 +759,23 @@ strong {
 /* Bootstrap's own .lead is font-size:1.25rem/font-weight:300 — this theme
    renders "lead" (page-description) text at body size/weight/color
    instead, so the class stays as a semantic marker without that visual
-   footprint; only the font-family (the secondary/description font) is
-   still a deliberate departure from plain body text. Loads after
+   footprint. It is content, so it uses the body font: the monospace font
+   is for small labels (dates, counts, bylines) and site chrome. Loads after
    bootstrap.min.css, so plain source-order specificity is enough to win,
    no !important needed. */
 .lead {
     font-size: inherit;
     font-weight: inherit;
-    font-family: var(--site-font-secondary);
     color: var(--bs-body-color);
     margin-bottom: 0;
     padding-bottom: 1rem;
 }
 
-/* Smaller, secondary-colored description tier — same font-family as .lead,
+/* Smaller, secondary-colored description tier — same body font as .lead,
    for a description role that isn't the page-level one (e.g. a section
    intro line). Reusable in place of coining a one-off class per use. */
 .lead-2 {
     font-size: var(--site-small-font-size);
-    font-family: var(--site-font-secondary);
     color: var(--bs-body-color);
     margin-bottom: 0;
     padding-bottom: 1rem;
@@ -1516,3 +1532,135 @@ blockquote p, blockquote ul {
         transform: none;
     }
 }
+
+/* article.html — the standard content page. One heading scale inside every
+   article, whatever the page type, with a rule under each section heading
+   as on Wikipedia. */
+.article h2 {
+    font-size: 1.5rem;
+    margin-top: 2rem;
+    padding-bottom: 0.25rem;
+    border-bottom: 1px solid var(--bs-border-color);
+    scroll-margin-top: 1.5rem;
+    /* Stops at an infobox's edge instead of running under it. */
+    overflow: hidden;
+}
+.article h3 {
+    font-size: 1.2rem;
+    margin-top: 1.5rem;
+    scroll-margin-top: 1.5rem;
+}
+.article-body::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+/* A section that needs the full width, such as a long table, starts below
+   the infobox instead of squeezing beside it. Put the class on its h2. */
+.article-body .section-wide { clear: both; }
+/* Names and other row headers in a list's body are content, in the body
+   font; only the header row stays in the label font. */
+.article-body .table tbody th { font-family: inherit; }
+/* article.html tabs (a person's Profile and Research, say): small, above
+   the title, as on Wikipedia. */
+.article-tabs {
+    margin-bottom: 1rem;
+    font-size: var(--site-small-font-size);
+}
+/* Adaptive line length: text runs the full width on phones and tablets,
+   and stops at about 80 characters on wide screens, where longer lines
+   are hard to read. Tables, maps, lists of links and the infobox keep the
+   full width. */
+.article .lead,
+.article-body > p,
+.article-body > ul:not(.link-columns),
+.article-body > ol,
+.article-body > blockquote,
+.article-body .link-list ul,
+.article-body .link-list ol {
+    max-width: min(100%, 80ch);
+}
+/* An article with no breadcrumb above it gets the same room under the
+   menu that the breadcrumb would give. */
+.article-top { padding-top: 1.5rem; }
+/* A grid of photos (photo-card.html in a .photo-grid row): the images and
+   their captions, with no card frame around each. */
+.photo-grid .card { border: 0; background: none; box-shadow: none; }
+/* A card's own title stays small inside an article, not a section heading. */
+.article .card h2,
+.article .card h3 {
+    font-size: 1rem;
+    margin-top: 0;
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+.photo-grid .card-img-top { border-radius: var(--bs-border-radius); }
+.photo-grid .card-body { padding: 0.5rem 0 0; }
+/* An accordion's heading sits inside its box, without the article's
+   heading margin. */
+.article .accordion-header { margin-top: 0; }
+/* Maps and lists of places sit beside an infobox, not under it. */
+.article .gf-map,
+.article .accordion { display: flow-root; }
+/* A label-and-value table's row labels (a table with no header row) read
+   as labels in the body font, at one width, so every such table on a page
+   lines up. Lists with a header row keep their first column as plain links. */
+.article-body .table:not(:has(thead)) th[scope="row"] {
+    width: 12rem;
+    color: var(--bs-body-color);
+    font-family: "Public Sans Bold", var(--bs-font-sans-serif);
+    font-weight: normal;
+}
+
+/* infobox.html — the facts box. Floats right of the article text on wide
+   screens; full width at the top on phones. */
+.infobox {
+    background: var(--bs-body-bg);
+    border: 1px solid var(--bs-border-color);
+    border-radius: var(--bs-border-radius);
+    padding: 0.75rem;
+    margin-bottom: 1.5rem;
+    font-size: var(--site-small-font-size);
+}
+@media (min-width: 768px) {
+    .infobox {
+        float: right;
+        /* Grows with the screen, between 18rem and 24rem. */
+        width: clamp(18rem, 30%, 24rem);
+        margin: 0 0 1.5rem 1.5rem;
+    }
+}
+.infobox-title {
+    font-family: "Public Sans Bold", var(--bs-font-sans-serif);
+    font-size: 1rem;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+.infobox-media { margin-bottom: 0.75rem; text-align: center; }
+.infobox-media img { width: 100%; height: auto; display: block; }
+.infobox .table { --bs-table-bg: transparent; }
+.infobox th {
+    width: 40%;
+    padding-left: 0;
+    font-family: "Public Sans Bold", var(--bs-font-sans-serif);
+    font-weight: normal;
+}
+.infobox td { padding-right: 0; }
+.article-body .infobox .table th[scope="row"] { width: 40%; }
+/* A map in an infobox: shorter, and with no "List of places" under it,
+   since the box's own rows give the place and its coordinates. */
+.infobox .gf-map-canvas { height: 14rem; }
+.infobox .gf-data-accordion { display: none; }
+.infobox tr:last-child th,
+.infobox tr:last-child td { border-bottom: 0; }
+
+/* A plain list of links in columns, for index pages (Places, Dates,
+   Occupations...): one column on phones, up to four on wide screens. */
+.link-columns {
+    list-style: none;
+    padding-left: 0;
+    /* As many 12rem columns as fit, so a list beside an infobox gets fewer. */
+    columns: 12rem;
+    column-gap: 2rem;
+}
+.link-columns li { break-inside: avoid; margin-bottom: 0.25rem; }

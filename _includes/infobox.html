@@ -1,0 +1,24 @@
+{% comment %}
+  A facts box, as on Wikipedia: on the right of an article on wide screens,
+  at the top on phones. Put it first in the article's content. Params:
+  title (optional heading), image (site path or full https address), alt,
+  href (where the image links, such as its gallery page), caption, media (HTML to show in place of an image, such as a map) and
+  rows (infobox-row.html output, captured by the caller).
+{% endcomment %}
+<aside class="infobox" aria-label="{{ include.title | default: 'Facts' | escape }}">
+  {% if include.title %}<p class="infobox-title">{{ include.title }}</p>{% endif %}
+  {% if include.media %}
+    <div class="infobox-media">{{ include.media }}</div>
+  {% elsif include.image %}
+    {% if include.image contains "://" %}{% assign infobox_src = include.image %}{% else %}{% assign infobox_src = site.baseurl | append: include.image %}{% endif %}
+    <figure class="infobox-media mb-0">
+      {% if include.href %}<a href="{{ include.href }}">{% endif %}<img src="{{ infobox_src }}" alt="{{ include.alt | escape }}" loading="eager">{% if include.href %}</a>{% endif %}
+      {% if include.caption %}<figcaption class="img-caption mb-0">{{ include.caption }}</figcaption>{% endif %}
+    </figure>
+  {% endif %}
+  {% if include.rows %}
+    <table class="table table-sm mb-0">
+      <tbody>{{ include.rows }}</tbody>
+    </table>
+  {% endif %}
+</aside>
