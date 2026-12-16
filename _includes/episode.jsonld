@@ -14,5 +14,5 @@
         "@type": "PodcastSeries",
         "name": "The GovFresh Podcast",
         "url": "{{ site.url }}/podcast/"
-    }
+    }{% assign transcript_key = page.audio | remove: ".mp3" %}{% include transcript.jsonld key=transcript_key %}
 }
