@@ -1,6 +1,6 @@
 # Plan: transcripts for GovFresh videos and podcasts
 
-Status: Approved (2026-12-15). Steps 1 to 3 built; step 4 waits on the YouTube caption text.
+Status: Approved (2026-12-15). Steps 1 to 4 built. Next: step 5 (podcast audio to text).
 
 Answers: 1 Yes (local Whisper), 2 Yes (leave out NotebookLM audio), 3 Yes (dropdown in govfresh-ui), 4 No (no download button), 5 Yes (keep out of site search).
 
