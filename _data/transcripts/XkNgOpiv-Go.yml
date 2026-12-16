@@ -1,0 +1,76 @@
+- speaker: Luke
+  text: "All right, welcome, Artem Khomishen, AKA Art. Art, you are a, what is your title? Your title is UX design and web development manager for the State of California, and you work on CA.gov. What all can you just talk about your job, your [inaudible], like what you do on a day-to-day basis?"
+- speaker: Art
+  text: "Yeah. Good to see you, Luke, as always. So I am the web design development manager here at Office of Digital Services under CDT. But CDT, or Department of Technology, is sort of like a control entity or department that partners a lot with other state entities, and a lot of our work is really geared towards statewide initiatives. And so CA.gov is one example. I'm the product owner for the state's homepage, being CA.gov. We work on other initiatives like web standards and statewide templates and things like that. So all of it is interconnected. And what we do is really enable other digital teams across the state to build and design better digital services for their constituents, essentially, in a nutshell."
+- speaker: Luke
+  text: "Yeah. And how long have you been working with the state?"
+- speaker: Art
+  text: "Too long. Going on almost 20 years, I guess."
+- speaker: Luke
+  text: "Wow. All right, so a lot of stuff has happened with CA.gov, and you are going to demo these changes. So why don't you give us an overview of what's been happening?"
+- speaker: Art
+  text: "Yeah. So CA.gov has been a product that we've worked with for many years, and we've had several iterations on this. Let me go ahead and share my screen and show you our latest release. All right, let me see. So this is what the homepage currently looks like now. So this is essentially the state's flagship website. This is, in other ways, the state's directory of all of the services that are available to constituents. This is also essentially a platform, right, for digital service delivery."
+- speaker: Art
+  text: "So the goal of this website is to make services easier to find. We want to align with the state's digital strategy and web standards. We want to improve digital access, right, by making all these services easily findable and discoverable. And we want to connect people to government services. That's really the vision for this website."
+- speaker: Art
+  text: "Great. So I suppose I can kind of, to know where we're going, we can quickly talk about where we've been. I would say the last revision to this product or website was back in 2017, where we really wanted to sort of create, make CA.gov a much more intentional platform, right, and really connect all the state's different services in one place and help Californians make sense of it. This recent revision is really geared towards bringing us up to that latest design standard. I've talked about how we also look at statewide web templates. Our team's actually working on a design system, and so we really wanted CA.gov to sort of be the flagship website for that."
+- speaker: Art
+  text: "And then we really started paying attention to things like SEO, you know, looking at information architecture, things like that. We wanted to lead by example and really highlight the latest web standards and practices, and we wanted to simplify the content design and have a mobile-first approach. I could just kind of jump into and show you some of the main features."
+- speaker: Luke
+  text: "Yeah."
+- speaker: Art
+  text: "So compared to the last version, the information architecture navigation is much more simple, and we're really focusing on sort of popular topics and high-level information and services that people are searching for. As always, our search is very prominent, and this search is actually kind of unique. When we search for anything here, it not only searches the structured data that we have on the website, and actually searches all of CA.gov websites. So that's really kind of neat. It's the only website that is able to do that. And what's nice about that is, instead of having a user try to figure out which department or state entity delivers a service, this kind of brings all that together and gives you one dashboard to search everything."
+- speaker: Art
+  text: "And what's kind of a quick feature I want to talk about, a quick improvement on the search here, is that when we have structured data, and meaning like a digital front door for some of these services, we actually highlight them here, in addition to regular Google search results. So that's kind of nice, a nice feature there, as far as what we can offer. And some of these services, digital service front doors, can give you additional information on how to consume the service, who provides the service, and that type of information."
+- speaker: Art
+  text: "But yeah, going back to the homepage, the information architecture is really simple. We've got, you know, essentially all the services that the government provides, and we're adding these all the time. And then we're definitely highlighting, based on analytics and research, like, what are some of the more popular government services. And then we've got these topical areas as well, and just really trying to connect with constituents and really target different mental models and how people are looking at services. And of course we've got our search, where services can be found through different topics, whether it's, you know, business services, health and wellness, things like that. You can quickly search, you know, like \"job,\" and then you can get all the different services related to that term."
+- speaker: Art
+  text: "So yeah, that's, I would say, one of the main features. Also, one of the difficult things for California is to try to make sense, I mean, being fifth largest economy, I don't know if we're still that, but there's just so many departments, right, in the executive branch, and just making sense of that, which services they provide, is also another feature that has been popular. So we're definitely highlighting that as well. Yeah, and you could see, really, it's the popular services, service categories, and then sort of like these areas of focus or topical areas."
+- speaker: Art
+  text: "Now, one other use case is, other than just being a directory of services, we really wanted to make CA.gov a digital service front door and platform for more digital services, right? And these are things that can happen on a website very quickly. So one example is, we've, you might be aware of all the LA fires that have been happening, and so we were able to very quickly put together a whole topical area on this topic, or on the fires, and really have a disaster recovery or disaster response, like a digital response portal aimed at helping fire victims and all that information. We even were able to put together very quickly and rapidly sort of like a Recovery Services Finder, which is, you can think of it as like a digital service looking at what kind of needs people may have. And so really we want CA.gov to follow a GOV.UK model as much as we can and be a platform for digital services."
+- speaker: Luke
+  text: "Yeah, this looks really great. I mean, I hadn't seen this part of the site, but I mean the way that this one, I think just top level, the aesthetic, I really like. You know, it's got a little bit of embellishment, but not too much. And I think that this tool that you're showing right now, really, like, helping folks find the services quick, and it just feels like an elegant tool. So that's really great. I think overall it just seems, it's funny because you forget what it used to look like, right? But, right, overall it just looks and feels so much better. It looks accessible, it seems like it's much more performant, and just, you know, really easy to use. So a couple things: what's the technology stack? What are you using to run all this?"
+- speaker: Art
+  text: "Yeah, so it's evolving. We really wanted to prioritize searchability, structured data. We really wanted a lot of control on the site because it is a flagship website, and so performance, accessibility, all that's important for us. SEO. Yeah, so we're really just using front-end technology. I mean, we're using Eleventy and, like, Nunjucks as a compiler, but it's really, at the core, CSS, JavaScript, right? And so that's really it. It's just a front end, very light front-end type of a framework that we're using."
+- speaker: Luke
+  text: "Yeah. And you had mentioned you've got a, are you working on a web design system, or do you have one?"
+- speaker: Art
+  text: "Yeah, so this current release uses essentially our latest, you can call it a design system, our latest statewide web template. We call it just the State Web Template, and that's what it's using. But yes, we are working in partnership with the Office of Data and Innovation, sponsored by Government Operations Agency, on a design system. And really the point here is that a website like CA.gov can really be the model, right, for the rest of state CA.gov state websites. So that's really the goal, is to have it be a flagship site for other departments to follow."
+- speaker: Luke
+  text: "Yeah, I mean, you know, big shout-out to ODI. But it really, like, I think that, you know, moving that way, moving towards that model, I imagine will save, you know, a lot of money on development costs for the state. And sure, so Eleventy and the CSS, is that something that y'all are building, or use an open framework?"
+- speaker: Art
+  text: "Yeah, no, I mean, it's, yeah, we're just using open-source stuff. I mean, the whole project's on GitHub. And really, you know, we're putting together sort of a publishing pipeline, and we're doing certain things and checks when we're doing that and compiling the product. There's also, one of the key features is, all of these services that you see here, right, other departments own them. And so what we're trying to do is essentially establish a partnership with all these departments to where they can actually own the content on CA.gov. So we have a proprietary CMS system that connects to this and provides all the data dynamically. And so we're providing a method for other state entities to keep all of their service information up to date and fresh, and add more as we go. One of the things that we're excited about is, for example, local government services, and we've got some features on the road map that we want to build out, and just really extend those type of partnerships."
+- speaker: Luke
+  text: "Yeah, I think that would be, you know, super helpful. As a resident of California, and I live in the Bay Area, in a town in the Bay Area, to be able to use CA.gov as the single source of truth would be, for, you know, from state to my town, would be really amazing. All right, you mentioned sort of moving to local. Is there anything else that you have planned on the [inaudible]?"
+- speaker: Art
+  text: "Yeah, so I mean, we definitely want to improve on some other aspects of this. Like, we understand that making government information, especially critical government information, more accessible, that means better translations. So we're experimenting with how we can leverage automated AI translations but also have human curation in the mix to make that more accurate and trustworthy. The other thing we're looking at is sort of that local government partnerships and adding things like services or government services near me, so location-based type services. Yeah, so if you're in LA or you're in Sacramento or other places across the state, you can get access to government services that [inaudible]."
+- speaker: Art
+  text: "So we're definitely looking at that as one of the things on the road map. Of course, AI is a big factor, so we're going to see how we can leverage that where it makes sense. I know we're collecting a lot of user data and feedback. As you can see, essentially every page has this aspect here that says, \"Did you find what you were looking for?\""
+- speaker: Luke
+  text: "Yeah."
+- speaker: Art
+  text: "And we get a lot of comments on this, so just being able to get that sentiment data and make sense of it. So we're really trying to innovate and be more responsive in that respect."
+- speaker: Luke
+  text: "That's great. And so are you getting feedback on that? Is there a lot of yes, no responses?"
+- speaker: Art
+  text: "Yeah, yeah, there's a, in fact, we're getting so much feedback that we're overwhelmed. And so this is where we really need to find a more efficient way to sort of process that feedback and be able to respond to it."
+- speaker: Luke
+  text: "Yeah, that's really great. And just one last thing, this is like the design, the design hat. I see you're using Public Sans as the font, is that right?"
+- speaker: Art
+  text: "That's right. Shout-out to the team at the US federal government for building that."
+- speaker: Luke
+  text: "For sure. Open source, open font."
+- speaker: Art
+  text: "Yeah, by open source, for, yeah."
+- speaker: Luke
+  text: "Okay, well, appreciate you sharing this. I'll put some links into the notes. But if folks want to go to one place, where would they go to see what's going on with the work that you're doing?"
+- speaker: Art
+  text: "Yeah, I mean, I would just say go to the website itself and check it out. We're constantly pushing new iterations and releases. We've got a way to connect with us. You know, I'm trying to think of other places. Yeah, that's probably the best way, is just get a hold of us through the website, follow us on, or go to cdt.ca.gov and see, go to our newsroom, see what we got going there as well."
+- speaker: Luke
+  text: "Okay, great. All right, well, thank you. As a resident of California, thank you for your service. You've always been, I know you think about this stuff a lot, and you're sort of building these things behind the scenes, and a lot of folks don't see that. So I just want to acknowledge that and express my gratitude. So thank you for your service."
+- speaker: Art
+  text: "I really appreciate it, Luke. It's always, sort of, this type of work is always rewarding, especially when you can improve just these fundamental things that help people every day. So yeah, and we've got good support. You know, this administration has sort of been at the forefront, right, as far as, you know, allowing us to sort of improve and innovate, right, as far as how we can deliver better digital services. So, and then just working closely with all the partners. So yeah, just looking forward to more releases and having more time to innovate."
+- speaker: Luke
+  text: "Great, thank you."
+- speaker: Art
+  text: "Awesome. Good to chat."

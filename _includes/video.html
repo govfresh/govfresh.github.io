@@ -1,11 +1,16 @@
 {% if page.video %}
+  {% comment %} Demos show the transcript under the title (jumbotron.html), so its heading follows the h1. {% endcomment %}
+  {% assign has_transcript = false %}
+  {% if site.data.transcripts[page.video] and page.layout != "demos" %}{% assign has_transcript = true %}{% endif %}
+  {% assign transcript_level = 2 %}
   {% if page.layout == "events" or page.layout == "orgs" %}
     <h2>Watch</h2>
+    {% assign transcript_level = 3 %}
   {% endif %}
   {% if page.video-description %}
     <p>{{ page.video-description }}</p>
   {% endif %}
-  <div class="ratio ratio-16x9 mb-4 border">
+  <div class="ratio ratio-16x9 {% if has_transcript %}mb-3{% else %}mb-4{% endif %} border">
     <iframe
       src="https://www.youtube.com/embed/{{ page.video }}?rel=0&modestbranding=1"
       title="{{ page.video-title | default: page.title }}"
@@ -14,4 +19,7 @@
       allowfullscreen>
     </iframe>
   </div>
+  {% if has_transcript %}
+    {% include media-transcript.html key=page.video level=transcript_level %}
+  {% endif %}
 {% endif %}

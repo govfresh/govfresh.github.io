@@ -107,6 +107,11 @@
   {% include author.html %}
   {% include date.html %}
   {% include duration.html %}
+  {% if site.data.transcripts[page.video] %}
+    <div class="demo-video-wrapper mt-3">
+      {% include media-transcript.html key=page.video %}
+    </div>
+  {% endif %}
 {% elsif page.layout == "news" %}
   <div class="container hero-xs hero-divider">
     {% if page.title %}
