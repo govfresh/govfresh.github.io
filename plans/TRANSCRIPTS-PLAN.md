@@ -1,6 +1,6 @@
 # Plan: transcripts for GovFresh videos and podcasts
 
-Status: Approved (2026-12-15). Steps 1 to 4 built. Next: step 5 (podcast audio to text).
+Status: Approved (2026-12-15). Steps 1 to 4 built. Step 5 started with one episode (govfresh-podcast-14) to measure usage before the other 14.
 
 Answers: 1 Yes (local Whisper), 2 Yes (leave out NotebookLM audio), 3 Yes (dropdown in govfresh-ui), 4 No (no download button), 5 Yes (keep out of site search).
 
@@ -47,8 +47,8 @@ Make the existing skill work for both sites instead of copying it.
 ### 2. Getting the raw text
 
 - **Videos:** download each video's auto captions from YouTube Studio (Subtitles > Download .txt). Three files, done by hand. No scraping.
-- **Podcasts:** run Whisper locally on each MP3. Nothing is sent to an outside service. Install `whisper-cpp` with Homebrew and use the `medium.en` model. Neither Whisper nor `yt-dlp` is installed now; `ffmpeg` is.
-- Get the MP3s with one `git clone` of `govfresh/podcast-archive` (Git LFS), outside the site repo. Never fetch them one by one from `media.githubusercontent.com`.
+- **Podcasts:** run Whisper locally on each MP3. Nothing is sent to an outside service. Build whisper.cpp from source for Apple silicon (Metal) in `~/tools/whisper.cpp`, since this Mac's Homebrew is the Intel build under Rosetta, and use the `medium.en` model (checksum checked against whisper.cpp's models README). Build with `-DCMAKE_OSX_ARCHITECTURES=arm64 -DGGML_METAL=ON -DGGML_NATIVE=OFF`.
+- Get the MP3s from one sparse, shallow clone of `govfresh/podcast-archive` in `~/Git/govfresh/podcast-archive`, outside the site repo, pulling only the needed files with `git lfs pull --include`. Never fetch them one by one from `media.githubusercontent.com`.
 - Raw text is saved to `data/source/transcripts/raw/<key>.txt` with a `manifest.json` (source, date, tool, model), per the rate-limit rule. It is never re-made on build.
 
 ### 3. Data format
@@ -100,7 +100,7 @@ Per the gf-ui rules, the component lives in govfresh-ui and is vendored into gov
 2. Build `media-transcript.html` in govfresh-ui with styles and a browser test. Pass axe and keyboard checks. About 2 hours.
 3. Vendor it into govfresh.github.io and wire up `video.html` and `audio.html`, with one sample transcript. About 1 hour.
 4. Add the 3 demo video transcripts (YouTube captions, then cleanup). About 1 hour.
-5. Install whisper-cpp, clone podcast-archive, and transcribe the 15 episodes locally. About 2 to 4 hours of machine time.
+5. Build whisper.cpp, clone podcast-archive, and transcribe the 15 episodes locally. Start with the newest episode, check usage, then do the rest.
 6. Clean up the 15 podcast transcripts with the skill, in batches of 3 to 5 episodes per pull request, with a quick read of each for names. About 3 hours.
 7. Add the JSON-LD `transcript` property, the template note and the README section. About 30 minutes.
 
@@ -123,7 +123,7 @@ Steps 1 to 4 ship first as one pull request per repo (govfresh-ui, then govfresh
 
 ## Questions
 
-1. Use local Whisper (`whisper-cpp`, installed with Homebrew) for the podcast audio? (recommendation: Yes)
+1. Use local Whisper (`whisper-cpp`, built from source for Apple silicon) for the podcast audio? (recommendation: Yes)
 2. Leave the 25 NotebookLM research audio overviews out for now? (recommendation: Yes)
 3. Put the shared dropdown in govfresh-ui, not only in govfresh.github.io? (recommendation: Yes)
 4. Add a "Download .txt" button under each transcript? (recommendation: No, keep it the same as ScanGov for now)
