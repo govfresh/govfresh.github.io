@@ -1,0 +1,485 @@
+The government we need is a government that engages genuinely and consistently with its community.
+The Government We Need is a podcast exploring the government of the future and how it can
+best serve everyone hosted by Jessica McLeod and Luke Fretwell.
+Sustainability is a top priority for environmentally conscious global leaders
+and it's an issue we're all faced with on a daily basis. But what roles should local government play
+in mitigating the climate crisis? In this episode we talk with environmentalist and local government
+leader Rick Cole. Rick served as city manager of Santa Monica from 2015 to 2020 where he spearheaded
+ambitious initiatives on climate, homelessness, mobility and the well-being of all residents.
+Prior to Santa Monica Rick served as the deputy mayor for budget and innovation
+for the city of Los Angeles where he was responsible for a budget of 8.6 billion dollars
+and oversaw five city departments. Rick also spent 15 years as a city manager of two southern
+California cities Ventura and Azusa. He has been recognized as one of America's public officials
+of the year by Government Magazine and one of the top 25 doers, dreamers and drivers by Government
+Technology Magazine. Rick talks with the government we need about creating a climate conscious city
+from policy to business and organizational collaboration
+and how local governments can foster a more sustainable planet.
+Rick thank you for joining us. Just to set the context for our climate challenges can you talk
+about the big picture environmental problems we face today
+particularly for those who may not see this as an issue? Sure I started my public service
+career almost 40 years ago first as an activist then as an elected city council member
+then as a city manager and that's what I've been doing for much of the last 25 years is working to
+operationalize the vision and the policies of elected officials and the communities that they
+represent. Look this is a polarized issue in our country. We have unfortunately made
+environmental issues into a red-blue divide. That doesn't make sense. It was under the Nixon
+administration, Republican administration that the Environmental Protection Act got passed,
+the Clean Water Act got passed. It was under a Republican governor here in California that
+the California Environmental Quality Act was passed. So today it's challenging and a community
+like ours in Santa Monica the environment is one of the most important issues to to our community
+and aggressive environmental action and aggressive climate action is strongly supported and it's not
+controversial either on the council or in the community. Sometimes some of the dimensions of
+it can be but it's challenging I think in the national context because of this partisan divide
+over environmental issues and I think we have to bridge that gap because we only have one planet and
+it isn't reserved either for Republicans or Democrats.
+Yeah that's such a good point. I mean this is something that's going to affect all of us
+and before we get into kind of the really meaty issues and the details of all the amazing work
+you're doing for the city of Santa Monica I just wanted to kind of start by setting a little bit
+of context that you and I know each other because we work together a bit on open data and performance
+analytics during your time at the city of Los Angeles and then also at the city of Santa Monica
+and I was absolutely thrilled this week when I saw an article come out about some very interesting
+climate related policy recommendations the city's making based off of the city's open data. That was
+really exciting to me and just to summarize it basically there's various changes that have been
+occurring in Santa Monica such as the rise of ride shares and scooters and protected bike lanes
+and changes in parking costs that have basically created these behavioral nudges to residents in
+Santa Monica to reduce their amount of driving downtown and it's provided the city an opportunity
+to reimagine what you can do with city land. Can you tell us a little bit about this initiative
+and how it can positively impact the city's climate goals and then just on a personal note
+I'd love to hear a little bit about the role that open data played in helping the city get to this
+point. Well first of all let me credit the visionary Solita Reynolds who heads up the
+Department of Transportation and not just because I recommended that Mayor Garcetti hire her
+but rather she's really risen to the expectations that Mayor Garcetti had. He originally had
+recruited Jeanette Sadiq Khan who did such a remarkable job in New York and when Jeanette
+said no she was going to continue to work with Bloomberg Associates we were able to persuade
+Solita Reynolds to come down and it's Solita that's really worked on this MDS, this
+mobile data system set of standards that are now being adopted by city governments and so
+some very talented folks in the city of Los Angeles have worked very closely with our data people
+to pioneer a way in real time to gather trip data that we've demanded of all of the participants in
+our mobile dockless mobility device pilot. So that's about 3,200 vehicles we have four
+scooter companies and an electric bike operating in our city and we're able to track where people
+go and that raises some privacy concerns and of course that applies both to the corporations
+aren't wild about sharing their data and because they're not wild about sharing their data they're
+trying to appeal to the paranoia of their riders to say you don't want the government to know
+what you're doing of course we have no interest in individualized data and in fact because these
+are tech companies I'm actually a little bit more concerned about them having the data given the way
+tech companies have monetized that kind of information about their users but going to
+the thrust of your question I think that we've long lived with government by anecdote and we
+all have our anecdotes we all have our stories and it's much more powerful to actually be dealing
+with aggregate data. One of the things that you know is driving some decision making on our part
+is we were the first in all of southern California to pioneer a bike share system. We did that back
+in 2015 just ahead of the extension of light rail to Santa Monica first time in 60 years we've had a
+train and we were very concerned about first mile last mile and our bike share system was a
+tremendous success from day one and it changed a lot of behavior patterns in terms of first mile
+last mile people getting off the train and jumping on one of our bike share bikes and then being
+able to get around the whole city and beyond we have more than a million rides in the first year
+in a city of 8.3 square miles that's really quite remarkable yeah but today when we look at the data
+our bike share is now three percent of the paid ridership the five devices that are deployed out
+there are 97 percent of the trips that represents that that knowledge is really valuable to us on a
+number of levels first of all although our ridership has shrunk on our bike share system
+what it means is that tens of thousands of rides are taking place each week that weren't taking
+place before and at least half of them our survey data shows are replacing car trips so that
+definitely has an impact on our carbon footprint and it's toward our goal of eventually having half
+the trips that happen within our city not be people driving alone in their cars that's absolutely
+crucial to us meeting our our 80 reduction of greenhouse gas emissions by by 2030 and
+and being carbon neutral by 2050 can't do that without changing behaviors in the transportation
+sector so data is helping us make decisions and it's also helping us make financial decisions
+we actually were in the black with sponsorship money in our bike share system debuted
+now we're four years later and given the competition we are actually having to make
+decisions about whether this is something we want to subsidize or whether we're prepared
+to turn this over to the private sector and and have them provide the first mile last mile
+solutions oh interesting yeah rick you talked about government by anecdote and i i know that
+you and it looks like other cities are doing the same thing working on or have passed a climate
+action and adaptation plan and basically you know making commitments around carbon neutrality
+and greenhouse gas emissions reductions can you talk a little bit about what santa monica's done
+and how you got this implemented and what it's going to look like when it's
+uh success of successfully implemented well successfully implementing it is a heavy lift
+and i think we need to be realistic about that but we set some ambitious goals we think they're
+realistic but it will require tremendous changes in how we do business and how businesses in our
+community operate and how residents make lifestyle decisions we think we'll all be better off for
+that we'll have much less waste we have to dump in the landfills we'll have we won't have to import
+water from the high sierras in the colorado river we'll be getting 100 of it locally even in a dry
+climate and we also think that we'll save money and pollution by switching to clean and renewable
+sources of energy so we think we're on the right path but it's it's not a hop skip and a jump to
+get there let me let me start though with one of the most significant and sticky challenges
+that we face and that is diverting waste out of the waste stream into into recycling we were
+chugging along very proud of ourselves at 79 percent of of our waste being diverted out of
+landfills some of it going to compost some of it being recycled the changes that have happened
+in the recycling market have really exposed that much of that was frankly green washing
+wasn't intentional but in shipping so much of our recyclable material over to asia which was cheap
+because they're sending us their products and the packaging that uh that it comes in and we're
+shipping empty containers back to them so why not put some of the waste in there and then they
+recycle it and make it back into more products and more packaging and we'd have our virtuous circle
+well as it when got to asia it turned out that a much of it was contaminated and therefore
+unusable and b much of it was simply not economically recyclable and so in countries
+like china and the philippines and malaysia and vietnam much of the material that we were
+virtuously thinking was being recycled was ending up in their landfills rick do you just
+i'm i'm just so curious like what based on what you're describing because we have that problem
+now um i mean we experience a you know appeared in northern california and southern california
+i'm sure all over the country but what's the relationship now between um the city and sort
+of waste management services and kind of campaigns to promote recycling given those changes you've
+seen around waste and and recycling not being accepted um when we you know ship it over to asia
+like it used to be well i think um it's illustrative of the kind of pivots we will continue to have to
+make to achieve our other goals of water self-sufficiency and of 100 clean energy and of
+a much more a carbon neutral transportation system um it's it's not it's easy to pass
+uh goals uh the challenge uh is the public and a private partnership to actually achieve them
+right and uh that that's that's what i actually am in government to do um i was an elected official
+for 12 years i i certainly enjoyed passing resolutions and and ordinances and new policies
+and i'm proud of the the work that i did in pasadena that that set that city on a different
+course but as i but as i served uh over three terms i became more and more interested in so
+what happens after we pass the ordinance and the policy um how does this actually get done right
+and my city managers um of course at first found that unusual in an elected official
+that i became so curious and so committed to figuring out how we do what we're going to do
+not just what we're going to do and he actually is the one who who encouraged me to think about
+a career in city management um and uh as it turned out um through a long chain of events that's how i
+ended up doing it but to your point about about how do we do this we've had to pivot uh in fact
+we're going to city council um on tuesday um we are going to be um doing much more hand-holding
+because we've actually gotten to the point where people put everything in the in the recycle bin
+because i think well this is this you know my my used starbucks uh cup is recyclable because it's
+made out of paper excuse me um but in fact that there's a thin liner of plastic that makes it
+unrecyclable at least today so there's kind of an education oh right between what people think
+they can recycle yeah and people were throwing their um their used pizza boxes in with um
+perfectly good cardboard and you spoil a whole bunch of cardboard when that when that grease
+leaks in when it's all compacted and put in a container so um so education is a huge big
+piece of this but it's also um opening up we're very proud of what we do in our little 8.3 square
+miles we we like to be leaders we like to um to believe that we can make a difference in global
+climate change um with our 93 000 consumers um but the reality is is that the way americans today
+um consume products we are not going to get to 100 of that we're we are going to have to change the
+way we design products we're going to have to change the way we package products and that's
+going to have to be a combination of consumer choice corporate responsibility and government
+regulation yeah ideally it would be corporate responsibility um the next best is is consumer
+choice but if if neither government exists when those things don't work perfectly and they often
+don't and they certainly are not working perfectly now we're we're going to be back in a landfill
+crisis we're going to we're of course have a climate crisis and unless we begin to change
+some of things as an environmentalist throughout my life i've never um believed that the way you
+achieve those kinds of goals is to tell everyone you're going to shiver in the dark right um in
+fact i think the the very nature of the policies that we've crafted in uh in santa monica lead to
+better outcomes uh more prosperity in the long run uh longer lifespans um for for people in our
+community that we can live healthier and more prosperously and and certainly um leave a better
+our planet in a better shape for our children and our grandchildren yeah if we pursue these things
+and that government ought to regulate um as as a last resort um and ought to to um be as light
+touch and as unbureaucratic uh as we can be but we also have to be tough uh and sometimes
+um that the government does have to step in um one example that isn't an environmental
+issue that's a social issue in our community is because we're a very attractive community and an
+increasingly an expensive community to live in um i call it the santa monica paradox the nicer
+we make the town um the more difficult it is for for people of ordinary means to to afford to live
+here right so one of the big impacts on us was um the arrival of airbnb and i just paid a whole lot
+you could make a whole lot more money renting out your place um than people who work for a living
+could afford to do it by by renting month to month so renting out to visitors was more lucrative
+and we were beginning to see a rapid hollowing out of of apartment buildings being made into
+into hotels and we took on airbnb and we went all the way up to the ninth circuit court of appeals
+um and won at every level but it was a protracted uh up against some of the best lawyers in the
+country hired by airbnb so i'm not you know i don't think the government ought to step in
+unless it's needed but when it's needed we have to step in and we have to step in
+aggressively and we have to be tenacious because um some of these some of these economic forces
+are very very powerful particularly when it's local government up against them
+yeah i'm curious um in terms of the the goal being zero waste uh with your climate plan
+can you give me just some specific examples specifically for you know our listeners that
+also work in city government across the country that are looking to do something similar
+what have you done in santa monica to encourage um residents to basically stop consuming disposable
+things thinking more about shifting consumer habits and then how have you also maybe one
+example of uh you know working um with the private sector or with um industry to to improve um uh
+some of the some of the waste reduction goals that you have as a city well i can give you a
+couple of examples um and and we don't um our goal is never to to win awards or pat ourselves on the
+back or or um you know engage in municipal one-upsmanship um we don't have any illusion
+that we can solve these profound challenges in 8.3 square miles so we we work very closely to
+partner with and to learn from and to play off of our partners we're surrounded on for example
+three sides by the city of los angeles which has a population of four million people and the other
+side of course is the ocean so we work very closely with city valley where i have the
+honor and privilege of being deputy mayor before i took this job as city manager four years ago and
+and it's when cities band together and collaborate with each other and learn from each other uh
+rather than seeing themselves as in some kind of competition we we achieve great things so we were
+not as we often we often are the first to pass some of this legislation but when we're not we
+try to learn from from the cities that that are so we were not the first to ban straws our neighbors
+in malibu were ahead of us by about a year but as we watched what they did and then we looked at the
+science we developed in collaboration with with industry and our local businesses and our
+compatriots who are doing environmental regulation in other cities we developed the most comprehensive
+and we think toughest legislation on on the food industry frankly while a styrofoam container or
+or plastic takeout container has a has a recycling number on it that is not going to get recycled
+that is going to go to the to the to the landfill maybe if oil were not as cheap as it is today
+and maybe if um the the industry the recycling industry were able to adapt
+there may be a way to get those materials recycled in the future but right now there's
+not an economic market for it so we work closely with our local restaurant industry to to not only
+devise our tough law but also to realistically phase it in because literally there are some
+products that you just can't get today there's not a replacement for the plastic lid on your Starbucks
+cup coffee cup that's marine biodegradable and that's our standard is that that it's all the
+takeout whether you're you're coming in to buy your food or whether you're eating in and then
+taking home the leftovers all of that material under our law needs to be marine biodegradable
+within 60 days so that means if it ends up in the ocean in 60 days it will it will be gone
+or dispersed in a non in a way that doesn't last you know in the ocean and so there there we looked
+for the for the ways in which we could specify products and we and we realized that there's
+some things that we're not ready for so we phase that in and that's where we we collaborate with
+business it doesn't make any sense to to impose things that can't be achieved because then you
+just end up tied up in the courts so we've we've worked hard just to say look this is what we're
+going to do and we're going to work with you to to see how we can achieve it that's one example
+but another example is we work very closely with with our non-profit allies
+on this particular set of issues on zero waste we work with a local group called sustainable works
+they they do some of our outreach they do some of our events they do some of our educational uh
+activities on our behalf and we pay them to do that we don't not all of the things that uh that
+we want to accomplish in the environmental realm need to come from from city government they can
+come from the non-profit sector and whether we're contracting with the non-profit or whether we're
+simply collaborating with a non-profit there are ways in which we can work with the business sector
+with the non-profit sector and directly with our residents and and this isn't in the waste arena
+but it's it's in the environmental arena we contract every summer with um climate action
+santa monica which is a grassroots group that got started on its own um to to advocate for
+for climate change and in meeting with them um four years ago when our new train was about to come
+we said and said what a great opportunity to to to change people's baked-in habits of
+i want to go to downtown los angeles to see a laker game i'm going to go to downtown los
+angeles to the music center i'm going to get in my car i'm going to pay for parking i'm going
+to drive back um why don't we use this as a teachable movement the coming of the train
+so um climate action santa monica hired a dozen high school and college students many of them
+going to our local santa monica community college um for the summer at uh your basic minimum wage
+and they went out as die-hard environmentalists and buttonhole people on the third street promenade
+on the santa monica pier at our local farmers markets and said hey can we take a few moments
+how did you get here today did you know you could take our big blue bus did you know that the train
+is only three blocks away did you know that um there are we now have a new bike share that will
+get you to the train if you're six blocks away um it was enormously successful and we've been doing
+it every summer since so there are ways in which government can can leverage its activities we can
+regulate but we can also collaborate yeah definitely rick so you know a lot of the work
+that you do is you know at the local level and a lot of what you've talked about is local i'm
+curious to get your perspective on the national front you know there's we see policy uh solutions
+like the green new deal and other frameworks um what what do you think should be done at the
+federal level what should the federal government be doing to setting a tone for you know environmental
+friendly policies so um when i was uh in 2008 in the summer of 2008 in july i i paid to go to
+a fundraiser for um then senator barack obama because his campaign manager david plouffe was
+the speaker and i handed him a memo a three-page memo and i said uh the stock market is at uh
+12 000 and um by the time the bush administration is done i predict it will go below seven thousand
+as you know it it went um down below uh five thousand before before um we hit rock bottom
+and in that memo i said the the economy is going to um to be hit i didn't know it would be as hard
+as it was but you could see it coming um and i advocated um for a green new deal uh literally
+um with a picture of uh of fdr's inauguration and well not my idea uh really thomas friedman
+uh at the national level i thought had really encapsulated why it made sense not just nationally
+but internationally for us to lead on green energy um and on and on green policies across the board
+but that would be the that would not only solve some of our environmental challenges
+but it would build an industry that the whole world would need whether it's delivering clean
+water whether it's eliminating the need to bury or burn trash whether it's you know powering
+our our transportation system i think it's been clear and it's been out there
+that we we need to do that um we've had an eight year um you know that i don't think um in in the
+obama administration climate climate legislation stalled um presidents make choices about what
+they're going to put their emphasis on uh we focus in instead of the national level we focus
+with the international we've got the paris peace accord or paris um climate accord and and that's
+a good thing but as we know that that lasted uh less than a year before the trump administration
+came in and announced its decision to to withdraw from that so i think we need to make the case um
+locally uh at the state level in california i think um we've had exemplary leadership from
+from former governor brown on this we need to to not just say well we need to reduce
+greenhouse gas emissions we need to think about what's the what's the um way to put people in
+america to work and what can we export in the way of of green technology and where can we collaborate
+with with the japanese or the french or the germans or the chinese um on these these global
+challenges and end up again not with with sacrifices in our quality of life but with
+actually better quality of life um because we've used technology and we've made products that are
+far less damaging to the environment in the long run i think we're all better off for that and
+i think sometimes the the the view by by right-wing voices that the environment is is
+against the economy and sometimes an antagonism on the part of of fervent environmentalists
+having well-justified but still i think counterproductive distrust of the of the
+corporate sector and of business in general and of markets we live in a world where we need to be
+sustainable economically environmentally and socially and when you try to to force
+policies that only meet one of those goals down the throats of people they don't work politically
+and and they don't really work in the long run so i think it's really important that that national
+policies be framed around an environmental agenda an environmental agenda that will put people to
+work and that would produce exportable products and services yeah um so do you are there any
+examples of by the way that memo went exactly nowhere right but um you know i'm sure he got
+lots of unsolicited advice yeah um uh you um meant you you several times you've talked about
+corporations and companies i'm just curious as to what companies you see and maybe you don't name
+them but what companies do you see that are being really proactive um and integrating environmental
+practices into their business operations um i'm just really curious just to hear you know from
+your perspective who sees leading on that front well i'm not gonna um weigh in um on brand names
+at the national level because i'm not in a position to to judge between green washing and and genuine
+commitment but i can tell you it's a local level um we in santa monica and of course this precedes
+my leadership role here over the last five years we've been doing a green business award in
+conjunction with our chamber of commerce for for over 20 years and so at the local level
+we see dry cleaners we see hair salons we see locally owned restaurants
+a dance studio we see them doing remarkable things around the environment that's really
+extraordinary and and really committed to to to doing things at the local level in collaboration
+with us so we have a new council member in part motivated by his experience trying to to green
+our pier he he has a a restaurant on the pier and food waste is one of the the biggest uh sources of
+of waste in our society and he was just determined to use environmentally sustainable products rather
+than have them uh you know go in the dumpster and then end up in the ocean um and to recycle the food
+waste that these customers were leaving and it's been remarkable um won all sorts of awards um we
+are just finishing uh we're going to open it on earth day um an annex to our historic city hall
+it was built in the last new deal uh in 1939 with uh work projects work projects administration
+money wpa money and this one uh we're financing ourselves it's an 85 million dollar all-in project
+it'll be the first public building in america that meets the building the living building challenge
+that's beyond lead goal that's beyond lead platinum um the requirements for the living building
+challenge are that you can't import any of your energy you can't import any of your water and you
+can't export any waste and we've designed this building to meet that challenge and it's being
+built by a construction company it was designed by by a private sector architect so i think we
+need to challenge and push our businesses and i think there are people in business
+who want to do this and they want to do this not just because they think it's going to bring them
+more environmentally conscious customers or because they think that that they'll look good in the media
+i think it's just good business not to waste for us we we didn't do this just because we're
+environmentally oriented over the 30 years of the of the financing of this building we will save
+money because we won't have any utility bills right we won't be paying for electricity because
+the electricity will be coming from the solar on the roof we won't be paying for imported water
+coming from 400 miles away because we're going to be collecting rain water and and locally sourced
+water so there are smart ways in which being environmentally sustainable makes you economically
+sustainable we ought to be making that case more often and sometimes you have to be an industry
+leader sometimes it may take some initial losses in order to to scale some of these things we're
+often in santa monica willing to do that is let's see if we can be the first to to push the market
+we just joined last year and i should say we took i guess about three years of of planning
+and meeting to to pull this off but officially we just launched last year
+we're actually right the beginning of this year a clean power alliance we're we're in partnership
+again with our fellow neighboring municipalities including the county of los angeles and and other
+cities in in los angeles and ventura county in california cities are allowed to to aggregate
+and to offer their residents and their businesses essentially a joint buying a consortium
+so we formed the clean power alliance and we are providing to 91 percent of our businesses
+and residents 100 clean power and that that's an overnight success that's one where we took
+customers away from the private utility but the private utility is is still in business because
+they're they own the wires that they go into people's homes so we still use them to deliver
+clean power but we're buying the clean power and delivering it directly to them through the clean
+power lines yeah that's great um do you mention the green business award can you talk a little
+bit about how you know specifically about that and how you're measuring or awarding you know
+what's the criteria for being a green business and is it um and and how have you seen it incentivize
+or galvanize people within the business community to sort of you know say i want to get that award
+or how are you communicating to them like is it impacting people to you know start integrating
+those practices in or is it just simply awarding the green businesses that have always been been
+green an award and and you know how are you sort of what's the criteria for that award but also
+i'd love to hear examples of how it's inspired businesses who are not green or what you're doing
+to educate them to kind of go green and then you know perhaps win that award so um i think the word
+you use last uh is is the right one um it really is a regimen that inspires people and if it just
+happened once a year and if you as you suggested it just went to the the folks who were already
+committed um we're not really in the award is not really an incentive there's no cash money
+attached to it right um i'm not sure it galvanizes people um day to day to think oh you know if i
+keep doing this for the next three months i'm i'm gonna award and you know next april excuse me but
+it is clearly inspired because it's part of a of a green business program that's year round
+and that gives people the opportunity to certify so and it's more than one award we have a it's
+a set of awards um that uh that go to small business and new business and um and the criteria
+is a little bit elastic because businesses differ dramatically but to be certified as a green
+business that's not elastic there's a whole set of criteria and it's a checklist and it is um
+it's not a gotcha it's a let's work together to make your business greener so
+we we have a checklist and and then we we sit down with folks who want to get certified as a
+green business and you go through uh what about energy what about water what about waste what
+about your lighting uh what about how people are getting to work um are you incentivizing people
+to get here other than by driving a car and parking in your parking lot so all those things go into
+the green business certificate certification which we literally have hundreds of businesses
+now that have qualified for that and we continue to raise those standards um and people are proud
+of that and then consumers are are attracted to the businesses that that are certified in that way
+and so it's a friendly competition people of course are honored to get the award
+but people come because they're cheering on each other um it's uh it's not like um people are it's
+not like the academy awards where we have four losers um for every winner um people really feel
+like the whole room uh is winning and that Santa Monica is showing that uh the business is
+compatible with the environment i like that obviously that's been a theme in in in in our
+discussion um on this podcast it's by no means our our only focus um we're in a very um
+environmentally oriented part of the the country we're on the coast um people care deeply about
+this um at the grassroots level we had several hundred um high school and college students
+participate in the climate strike and and they came to city hall not to protest but out of pride
+of this is who we are and and and our local city hall is it should be an inspiration for for the
+white house that's great rick i want to ask you a little bit about climate equity um and for those
+who are kind of unfamiliar with this term it's basically the concept that outlines how low income
+communities and communities of color have disproportionately been impacted by pollutants
+and other environmental harm um how do you think about climate equity in the city of Santa Monica
+but i'm curious really about how you think about it in the larger la region which is so large and
+so diverse um and where this certainly i'm sure comes up across the cities that uh that you that
+you've worked in and that you um you know partner with to get some of these bigger initiatives done
+yeah then there's no simple um response to that profound question let me start by saying that
+last year in adopting our framework priorities the city council
+enunciated that they were interested not just in what we were going to do but how we were going
+to do it and out of that conversation they landed on six values that will guide what we do
+and and one of those was equity um and it's it was unspoken over the last 30 years just a word
+on the history of Santa Monica government which is unusual we're one of 482 cities in California
+we're the 14th largest in population in la county where there's 88 cities
+where less than a hundred thousand people were a classic city manager council formal government
+we're not as affluent as people assume who don't really know the community we're 70 percent renters
+we are our population demographically is wider than Los Angeles county as a whole
+but that's because it's a beach community and it is as i mentioned earlier increasingly
+expensive just because it's a very very attractive place to live but we're highly conscious of
+equity across all issues and it's something the council talks about virtually on every issue and
+virtually at every meeting and and it goes beyond talk so let's let's let's try to unpack what that
+can mean um in in the environmental arena um sometimes uh equity is is viewed as a way of
+essentially pegging environmentalism as elitist or you know kind of uh not in my backyard
+environmentalists will be happy to say well i don't want any density near me but because that's you
+know anti-environment but of course that means that the density then gets spread out into
+environmentally sensitive areas along the urban fringe or it gets pushed into low-income
+communities and they have displacement so um for us equity comes to bear on on virtually every
+issue it comes to bear on when we think about raising water rates in order to have more
+environmentally to have cleaner water and to have more environmentally sustainable policies
+we think about how does that impact a 70 year old renter on a fixed income how does it
+affect a low-income family of four that are struggling to get by on a retail or hospitality
+industry set of salaries so we we take a look at we look we call it the equity lens we try to look
+at everything we do through the equity lens we also try to think about not just within our 8.3
+square miles but how does it impact the larger region one of the places that that's going to be
+absolutely at ground zero is the whole question of congestion pricing
+new york is is following the lead of cities like london internationally and experimenting with the
+idea of charging people to drive into congested areas at certain parts of the day it can generate
+enormous amounts of money that can be channeled into improving public transit
+improve improving bike lanes make it easier for people to to to get around other than than driving
+cars but the equity issue gets raised by critics to say well yeah but what about the impact on
+poor people and how do you how do you account for that those are real questions they're not glib easy
+answers we absolutely should be tackling them but there's no question that if we moved to a
+congestion pricing regime on the west side of los angeles and genuinely plowed that money into
+public transit and better ways of getting around that that would have a net equity benefit
+getting there would be challenging and there's always going to be some inadvertent winners and
+inadvertent losers but right now one of our biggest challenges is that because of the housing prices
+on the west side people are commuting in their car an hour and two hours from from more suburban
+housing or lower income neighborhoods in the los angeles region that's not environmentally
+sustainable that's not economically sustainable and it's also inequitable it's just plain wrong
+the people of color and lower income people are consigned to those kind of of commutes and having
+to pay for the car and gassing the car and repairing the car cheering the car when when
+there should be public transit options and when there should be more density and more housing
+on the west side so people don't have to to drive and can live in attractive and successful
+and prosperous communities yeah rick so just to end this off want to hear kind of your high level
+pitch on you know the government we need when it comes to the environment what so what would you
+say is your climate call to action for other cities and local government leaders how do they
+get started and where do they turn for help well let me answer the question directly but broaden
+it beyond just the government we need for the environment because i think i emphasized before
+we view sustainability as not just environmental sustainability we're not just a city that believes
+in in being green we believe um our motto is a city that works for everyone that means it works
+for people of all incomes people of all ages people of all abilities and disabilities it works
+for people who live here and have lived here for 30 or 40 or 50 years or grew up here their whole
+life but it also should work for for the newcomer who moves in or who visits and not just people who
+come and visit to our restaurants and our and our stores and and our pier but but international
+visitors who come and and are drawn by a place where in in one of the few places in the los
+angeles region where you can stay in a hotel and never get in the car we have a robust
+public transit system including our own bus system which carries 14 million passengers a year so
+things have to be not just environmentally sustainable they have to be socially and
+economically sustainable and and the government we need is a government that that engages genuinely
+and consistently with its community i'm a city manager i believe in the city manager from the
+government but i think the city manager from government sometimes views itself as a priesthood
+that we we have our degrees that we have our our our by the book rules about how things are supposed
+to be and we sometimes think of ourselves as a as a professional commissary that know better
+than our communities about about what those communities need i don't think that's true
+and maybe it's my background as an activist and my background is an elected official i actually
+trust our community members yes as human beings they and we the working government can be
+short-sighted but in the long run working together people get the government they deserve
+uh and we don't get in as those of us who work in government we get the community we deserve
+we need to work together the public sector in my view is in deep trouble
+20 million americans work for for state and local government 24 hours a day seven days a week
+you can watch on the news corruption incompetence waste and stupidity on fox news that's that's
+their view of government and you know that among 20 million of us there are stupid and corrupt and
+lazy people but the vast majority of people who work in public sector and public service are
+incredibly hard-working incredibly smart and incredibly dedicated to doing a good job certainly
+that is the case among the 2300 people that work for me in the city of santa monica who work with
+me and who work with the community they're incredibly dedicated to pushing the envelope
+on the environment yes we're aiming at zero waste we're aiming at water cell sufficiency we're aiming
+with climate neutrality and every day we're working hard to implement that uh edison said
+you know genius is one percent inspiration and 99 perspiration i think in government it's one
+percent inspiration and 99 implementation and what we're dedicated to the call to action is
+let's roll up our sleeves whether we have children who will have children or whether we are the
+children of our parents we all have an obligation to leave not just our planet but our city better
+off than we found it that's what the athenians swore when they became citizens in the first
+democracy in the first city in the world they swore to leave their city greater better and more
+beautiful than they found it that's the call to climate action that's the call to improving local
+culture that's the goal to to reaching out and taking care of our most vulnerable citizens that's
+the call to making sure that that women can walk safely through a park at midnight all of those
+things are what we in public service are dedicated to that's the call to action and i think you know
+in today's world the the glamour is in sports it's entertainment it's in tech public service
+used to be viewed as an incredibly high calling you didn't make as much money perhaps as you made in
+in the private sector but you could dedicate a life and a career to it
+and and your children can be proud of it i'm certainly proud of it i'm proud of the people
+that work here i know they're making their children proud but i think our call to action
+is everybody all 20 million of us need to be dedicated to raising the bar and i think we've
+been beaten down i think we've been discouraged i think we've been bludgeoned and i think we
+need to lift ourselves up and say we can do this we can we can do great things back when i was
+growing up the president said government could put a person on the moon we achieved it now you
+know the average citizen sometimes doubts whether we can fill the potholes we can do great things
+and in santa monica we are doing great things and i and we're inspired by other cities that are doing
+great things and we learn from them and we hope that we'll inspire other cities to do great things
+not just to set great goals but to actually do the hard work the smart work the long-term work
+that can achieve those goals well that's so inspiring rick and thank you so much for your
+decades of public service and for being such an incredible role model not only to us but to all
+of our listeners in government and those who work with government i i think there is a real opportunity
+here to take action and to um you know make government in a very attractive place for people
+to work and to take on these big challenges and uh it's just been wonderful to get your
+perspective today on what we need to do as a country and uh what you've been so successful at
+there in santa monica and in the la region so thank you for sharing
+well keep up the good work jessica and luke and maybe we'll get the government we deserve
+the government we need is a podcast exploring the government of the future
+and how it can best serve everyone hosted by jessica mccloud and luke fretwell
+visit the government we need online at thegovweneed.com
