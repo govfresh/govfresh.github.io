@@ -1,6 +1,6 @@
 # Plan: transcripts for GovFresh videos and podcasts
 
-Status: Approved (2026-12-15). Steps 1 to 4 built. Step 5 started with one episode (govfresh-podcast-14) to measure usage before the other 14.
+Status: Approved (2026-12-15). Steps 1 to 5 built: all 14 episodes transcribed raw (2026-12-16). Next: step 6, starting with one episode to measure usage.
 
 Answers: 1 Yes (local Whisper), 2 Yes (leave out NotebookLM audio), 3 Yes (dropdown in govfresh-ui), 4 No (no download button), 5 Yes (keep out of site search).
 
@@ -17,7 +17,7 @@ Every GovFresh video and podcast episode has a cleaned-up transcript in a "Trans
 In:
 
 - 3 demo videos (`_demos`): data.gov metrics dashboard (`V_q2ga7SA_I`), CA.gov (`XkNgOpiv-Go`), Project ScanGov (`hNXllQR_pTk`).
-- 15 GovFresh Podcast episodes (`_podcast`), audio in the `govfresh/podcast-archive` repo.
+- 14 GovFresh Podcast episodes (about 10.5 hours) (`_podcast`), audio in the `govfresh/podcast-archive` repo.
 
 Out:
 
@@ -100,8 +100,8 @@ Per the gf-ui rules, the component lives in govfresh-ui and is vendored into gov
 2. Build `media-transcript.html` in govfresh-ui with styles and a browser test. Pass axe and keyboard checks. About 2 hours.
 3. Vendor it into govfresh.github.io and wire up `video.html` and `audio.html`, with one sample transcript. About 1 hour.
 4. Add the 3 demo video transcripts (YouTube captions, then cleanup). About 1 hour.
-5. Build whisper.cpp, clone podcast-archive, and transcribe the 15 episodes locally. Start with the newest episode, check usage, then do the rest. Run whisper-cli under `caffeinate -i` so the Mac doesn't sleep mid-run; awake, a 92-minute episode takes about 6 minutes.
-6. Clean up the 15 podcast transcripts with the skill, in batches of 3 to 5 episodes per pull request, with a quick read of each for names. About 3 hours.
+5. Build whisper.cpp, clone podcast-archive, and transcribe the 14 episodes locally. Start with the newest episode, check usage, then do the rest. Run whisper-cli under `caffeinate -i` so the Mac doesn't sleep mid-run; awake, whisper-cli runs about 17 times faster than real time (52 minutes of audio in 3 minutes).
+6. Clean up the 14 podcast transcripts with the skill, in batches of 3 to 5 episodes per pull request, with a quick read of each for names. About 3 hours.
 7. Add the JSON-LD `transcript` property, the template note and the README section. About 30 minutes.
 
 Steps 1 to 4 ship first as one pull request per repo (govfresh-ui, then govfresh.github.io). Podcasts follow in batches.
