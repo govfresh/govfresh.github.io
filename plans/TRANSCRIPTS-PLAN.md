@@ -1,6 +1,6 @@
 # Plan: transcripts for GovFresh videos and podcasts
 
-Status: Approved (2026-12-15). Steps 1 to 5 built. Step 6: 1 of 14 cleaned (govfresh-podcast-11), to measure usage before the rest.
+Status: Approved (2026-12-15). Steps 1 to 5 built. Step 6: 4 of 14 cleaned (govfresh-podcast-11, govfresh-podcast-12, tgwn-7, tgwn-2). The Government We Need episodes label host turns "Host" where the raw text does not show which co-host spoke.
 
 Answers: 1 Yes (local Whisper), 2 Yes (leave out NotebookLM audio), 3 Yes (dropdown in govfresh-ui), 4 No (no download button), 5 Yes (keep out of site search).
 
