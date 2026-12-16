@@ -1,0 +1,510 @@
+I'm Luke Fretwell and this is the GovFresh Podcast.
+In her book, "Hack to the Future, How World Governments Relentlessly Pursue and Domesticate
+Hackers," Emily Kroes offers a cultural, historical, and legal schooling on government's
+approach to hackers and hacking.
+The relationship between hackers and the government has evolved over the decades from combative
+to somewhat congenial, but it's continuously complicated.
+In this episode, Emily and I discuss the evolution of hacking and how governments can better
+work with hackers, particularly in recruiting them for public service.
+My big takeaway from talking with Emily is that hacking is not about just one person
+or group, but a community built on creativity and joy, of people who are artists who also
+happen to be technologists.
+If government can better grok this, we'll have a more symbiotic and productive relationship
+between the bureaucracy and hackers that better serves us all.
+It's funny, I found the book, I was looking at my library website and it was featured
+on the homepage and I'm like, "Why haven't I heard of this?"
+So I got it and I was just like, "This is amazing that you wrote this."
+And I always tell, I always like, how much I like a book is determined, one, whether
+I take notes, and I usually take notes on like index cards, so it's like, one, do I
+take notes, and two, like how many index cards do I use?
+And these are my index cards.
+So I've got like, you know, seven index cards.
+But it was awesome.
+It was, you know, it's nice to kind of, I'm a fan of sort of internet history and hacker
+history, but it was nice to see that you had like packaged it up all in one neat package.
+So why was that important to you to write this book?
+Yeah, I've been working with a colleague on a project, a side project, after I left government,
+I kind of took on a lot of little side projects, it was around 2017, 2018 timeframe.
+So I took on all these little side projects, and one of them was a project that we called
+Hacking History, it's working with another person who submits freedom of information
+requests to the government, so I was working with them to do that.
+We're trying to pull together as much information about these old pieces of malware and hackers
+and events to sort of like figure out what the hacking community looked like through
+the eyes of a government employee from decade to decade.
+So the initial conceit of the book was, it's an interesting, well, the initial conceit
+was you had this group in the 1970s, this weird little group of tech nerds who spent
+all their time trying to figure out how the phone system works, and they're always on
+the fringes until they weren't, and how did they go from being these fringe tech fanatics
+to being a lever of government power in the space of like 40 years.
+You don't see that really with subculture groups like this almost ever.
+I mean, there weren't pilots, before there were pilots really, the government started
+investing in flight almost as soon as flight was discovered, so there wasn't like a huge
+span of time where the technology existed and the government just didn't take interest
+in it, but that is sort of the case with phone technology not as much, but like internet
+technology and the people that built it took very different tracks and bringing those hackers
+into the fold was not something that the government was really well primed to do, especially in
+the Cold War.
+So I thought that would be an interesting question to explore, and it kind of became
+more than that, actually.
+It also became a question of how did we in the United States and the Western world end
+up doing this in a way that the major, the global power in the East didn't, and is that
+assumption even correct?
+Was there actually an underground sort of subculture like the phone freakers in the
+Soviet Union and how did they contribute to that environment at that time, and so I spend
+time in the book talking about that as well.
+- Yeah, so in the book, you talk, you sort of have, I don't know if it's cringe is the
+right word, but when you talk about hacker or hacking as a term, how do you see that?
+What do those mean, and how do you see those terms, and what do they mean to sort of the
+generic person who may have kind of a, you know, hacker is bad, and there's all different
+sort of flavors of hacking, but just be good to understand sort of your perception of the
+term, and also kind of like what does hacking and hackers mean, you know, broadly?
+- Yeah, that's a question I struggled with when I started writing the book, 'cause I
+wrote the intro for the book probably two and a half or three years ago at this point,
+and I'm sitting in a park in Delaware trying to figure out how do I, I'm going to have
+to use a term, I can't just avoid using a word to sort of generalize this community,
+so what do I use, do I say hacker, or do I say, you know, technical people, or like what's
+the best term to use there, and it's really, it was a bit of a struggle for me to figure
+out what made the most sense at the time, so I landed on hacker as a broader term, which
+I think is probably closer to the taste of a lot of people who have been critical, including
+myself over the years, to describe like somebody who's just involved with technology, the development
+of radio, and the story of Neville Maskell in, and how he, you know, had the same sort
+of back and forth with Marconi that we would, like you could, you could translate that story
+to 10 years ago, and it feels very much like a story that would have come out of a message
+board, you know, like a something awful type forum type of like feud that happened, so
+you see these contour, I use the word contours through history a lot, so I'll probably say
+this again, but you see that contour early on, and I brought up that story to say, this
+is, this is the type of hacker I'm talking about, like this person is not necessarily,
+you know, breaking computers, because they didn't exist at the time in the same way that
+we understand them today, but we're talking more about an ethos, we're talking more about
+a mindset, a thought process, when I use that term, so I thought that worked well, it didn't
+feel as fringe as the book went on.
+Yeah, yeah, I mean, I think it's, it's funny to say that, because I, like, I guess I've
+just become so used to saying it that it doesn't bother me, I think that more, you know, when
+I say it, sometimes people sort of perceive it not in the way that I perceive it, whereas
+I think, are you going to hack around, or you know, just hack at it, or whatever, and
+I think people, you know, perceive it as being something negative, especially when you're
+talking to government, and it's, oh, am I going to get, you know, ransomware, what do
+you mean, you're gonna, you know, like, there's this, generally, there's this term we use,
+you know, civic hacking, which is, I guess, sort of a white hat type of hacking, although
+not as, you know, professional, but, or professional-ish, and, you know, I think with government, you
+know, you sort of have to clarify it's civic hacking, so then it kind of makes it, you
+know, not evil, yeah, but, but yeah, I, you know, I never had really thought about it
+until you brought it up, and sort of a struggling with what to call it, but it's hard to find
+another term for it, it's like, you can't say, you know, sort of technology people,
+because that doesn't roll off the tongue, yeah, I think you'll find that you have to,
+if you don't use the word hacker, you're gonna end up with a combination of two words, which
+I just wasn't gonna write that every time.
+>>Yeah, and even sort of the black hat, gray hat, white hat, you know, get lost on people,
+and I liked your, your comment about sort of the white hat, and the, you know, sort
+of cowboy hero, you know, is the good, the good guy, and that, that actually helped me,
+because sometimes I'm like, which one is it again?
+I know what the gray is, but is, is it the black hacker, the good, or, you know, but
+that was actually super helpful, so I appreciate that.
+You know, one of the things, I think like, there's like these hacker personalities that
+are out there, that we sort of become decent, you know, hacker is like this generic term,
+but there's definitely, you know, personalities that have shown up throughout the decades,
+that I think you've talked about throughout the book, but I would love to hear, you know,
+sort of a few that really stand out to you, and why.
+>>Yeah, well, I already mentioned the Neville Masculine one.
+I thought that was an interesting story, because I, what is another one of those technical
+challenges of trying to figure out how to structure a book like this, and when you are
+asking that question, you have to kind of figure out, like, especially when it's history
+related, where do you start the timeline, and where do you end the timeline.
+So I tried to, you know, like, what, like, let me, let me backtrack just a second.
+Another challenge with writing this book is, try, I didn't want to write something that
+was too much like any other history that's been written before, and I had written a revision
+of the book where I got up to chapter four, and I was like, I feel like I'm just rewriting
+somebody else, something that somebody else had written some other time.
+It's a very bland rehashing of a lot of the same stories that you would read, you know,
+about, like, any given history of hacking or the hacking community was reading, like,
+the first four chapters of the original draft that I'd written.
+So I tried to go back to a different place mentally, like, how do I, if I can draw a
+line from somebody historic, that demonstrates that this idea of a hacker is not necessarily
+a new thing in the way that we think that it is, because a lot of these histories will
+start around the 1970s, you might get one in the 1950s, if you have somebody who dug
+deeper on, you know, the way the government had developed computers in the post-war era.
+So I tried to find a story that linked the same type of person, like, they had this,
+the kids would say, "I have the same aura as a hacker today," but was 150 years ago,
+you know, or 125 years ago, or however long back.
+And so that story, I thought, was an important one to tell.
+And I'm actually, I'm still really glad that I started with that one, because it helps
+to broaden the idea of what we think of when we discuss hackers.
+But yeah, that's one of the ones that I really like in the book.
+Even though it is the first example, it's kind of like the easiest one I can point to.
+- Yeah, I think that, like, you know, as someone who has kind of, you know, read some of the
+deeper books on hacking, the Stoll book, The Cuckoo's Egg.
+I think that is, it's just, it's such a great story.
+And I think that, like, 'cause I think for him, he was curious, and it was funny, and
+it wasn't, you know, it was just sort of a great cat and mouse story.
+And he actually lives not too far from us.
+And he, what's funny is, I was looking, I was like, "What is he doing now?"
+And apparently he's, like, making these sort of Klein bottles, which I'm not smart enough
+to understand what they do.
+But they're these glass sort of bottle, and he makes them at his house.
+And he has, you know, if you want to come over and check them out, you can check them
+out, email me.
+And I emailed him, and I said, "Hey, I loved the book.
+I loved your TED Talk.
+Just curious."
+You know, and within like 15 minutes, he responded back and said, "Can you follow back up with
+me in June, and, you know, we can meet up?"
+So that was kind of been a hilarious sort of response I wasn't expecting, but maybe
+we'll end up meeting Cliff sometime in June.
+- Yeah, that's cool.
+I liked that.
+That is one of the iconic stories, obviously.
+I don't want to tell that one too much in my book, because Cliff already had done such
+a great job of telling that story.
+But there's an interesting addendum to that one, and I wish I would have been able to
+follow up on a little bit better, which is the story of the, I think his name was Karl
+Koch, who's one of the hackers in that story, a German guy, and his death was so weird.
+And I would have hoped that at this point we would have more information about that
+whole situation.
+I think there's, I try not to be too conspiratorial, because I think that's a little, I think it's
+very old hat now to be conspiracy-minded like that, but I just think it's a very interesting
+end to that whole story, as somebody who had this sort of trouble ended up, you know, his
+body was burned, his shoes were taken off, nothing around the vehicle was really burned.
+Just a lot of weird questions I think still remain about that story.
+But I think that's kind of what you get with hackers over the years, especially in the
+era before what I call hacker rehabilitation in the book.
+Before companies started looking for hackers and seeking them out for recruitment, you
+had a lot of stories that had interesting twists and turns in the way that that story
+did.
+And another one of my, I hadn't asked the question yet, but just kind of going back
+to the last question I guess, another one of the hacker stories from the book that I
+really like, I'd found through some other sources as well, is a guy named Stafford Beer
+who worked in industrial applications for computers back in the 1960s.
+We think of the term cybernetics as kind of a weird generalization now, but it actually
+had a very specific application in those days, a very specific connotation with regards to
+the convergence of technology and, you know, biology.
+And so the story of him going down to help the Allende government in the 1970s is a really
+interesting story that I just didn't know.
+Going into this book, there's some other really good sources on that story that I used for
+this one as well, including How Not to Build the Internet or How Not to Build, I'll have
+to look up the specific title of it, but it was also a really good book that told the
+entire story rather than just a distilled version that I have in my book, but a really,
+really interesting story of a government trying to build the internet in much the same way
+that the United States did, but then also having their efforts undermined by the United
+States for political reasons I thought was a really interesting story to tell.
+>> Yeah.
+So, you know, more broadly, you know, from the individual, there's a number of sort of
+hacker groups that have become popular or at least, you know, popular amongst the tech
+crowd.
+You know, we have, like, Anonymous, of course, Cult of the Dead Cow.
+Is it Loft?
+Is that how you say it?
+>> Yep.
+>> Loft.
+What are the groups, you know, that are out there, whether past or current, I don't even
+know if there are any more current, maybe there are, but what are these sort of groups,
+these hacker groups, and how do they differ in how they operate?
+>> That's a question that I think you have to answer generationally, because the groups
+that you tend to see now are not the groups that you would have seen 30 years ago or even
+really 15 years ago.
+They've changed so much over time from the very old groups of phone freakers in the 1970s
+to the groups that you tend to see more now, which are financially driven, a lot of them.
+So that changed the most recent iteration I think happened probably around the 2015
+timeframe, somewhere in there, 2014, 2015, which is about the place where I end the book.
+And so if I were going to write like a part two to this book, I would probably try to
+focus on those types of groups, these independent groups that, it would be hard to write a book
+about those groups today because they aren't nearly as vocal about what they're doing as
+groups 15 years ago or 20 years ago would have been.
+So the golden age in the 2010s of the post 2000 sort of golden age of hackers were using
+Twitter all the time and talking about what they were doing.
+And you just don't see a lot of groups anymore that are really verbose about that, doing
+it for non-financial reasons as much as it used to.
+And there are still some obviously, but your ransomware groups are all very focused on
+making money and they are making a lot of money.
+So you can almost track that arc of the introduction of money to this entire enterprise of breaking
+computers.
+You can track that from recruiting and hiring to independent groups making money off of
+the same sort of idea.
+So there's a lot of questions I would have about how that operates today, but I do think
+that's an interesting evolution.
+>>Yeah, it's interesting that you mentioned that and how they're less quiet, more financially
+oriented.
+Whereas early on or earlier, like the cult of the dead cow, it seemed like they were
+much more focused on exposing issues and trying to make for improvement purposes, not for
+nefarious purposes, maybe to some degree.
+But and then like anonymous sort of was vocal, but questionable on their motives or their
+political stance.
+And even, I don't know if you would consider WikiLeaks a hacker group, but just sort of
+focused on a different approach, but the evolving into kind of post 2015 and really thought
+about that.
+They're much more, most of the hacking community or hacker groups are much more business minded
+and have a financial strategy.
+>>Yeah, well that actually is a sort of interesting confluence with what I track in the book because
+the subtext to the stories that I tell or the, I guess the thing that binds the entire
+timeline together is this idea that hackers used to have, I think a better sense of humor.
+There was more art involved in what we did.
+And so when you, and when to introduce the idea of money, there's a sort of professionalism
+that sort of creeps in and I think that it sort of waters the experience down a little
+bit.
+It's, it doesn't seem as fun anymore.
+It feels like work now.
+>>Yeah, that's a good point.
+>>It's unfortunate.
+>>Yeah, that's a good point.
+I mean, I think that's why I love the, I can't remember who wrote it, but the history of
+Health of the Dead Cow, it just definitely felt like there was a sense of joy underlying
+all of the work and you start reading books after kind of that and it's definitely a little
+bit more dark.
+And I think this gets to sort of related to that, you write about how the entertainment
+industry has influenced sort of awareness around hacking and hackers through media or
+through movies, through TV and also kind of influenced sort of public policy or government
+officials waking up to the fact that there's this thing, that there's this hacking and
+the potential for it and we have like war games, hackers, even Ferris Bueller and Mr.
+Robot of course.
+But if you look at those, I guess it's interesting that if you map those out to what you're saying
+with sort of the evolution of hacking and sort of the beginning it was fun and now it's
+more serious and dark, you could almost map the entertainment related to that in the same
+way where it was Ferris Bueller hacking into his school computer to get an A or eliminate
+his absences and then hackers was a little like a blend, it felt sort of, there was like
+this joy with that group of people or sense of camaraderie and purpose and then you get
+to like Mr. Robot and it's like completely dark and so what has entertainment industry's
+influence been on kind of hacking and the perception that folks have both generally
+and I know that you mentioned in the book that after, was it Ferris Bueller, that somebody
+in Department of Defense or somebody was like is this possible and then the answer was yes
+it is.
+So what is the influence that entertainment industry has had on kind of public perception
+of technical people, right, I don't even know if they were calling it hackers then but maybe
+but also government, you know, real sort of seriousness of like we need to start paying
+attention to this.
+Yeah, it definitely mattered more in the 1980s and early 1990s I think that it really even
+does now.
+I think that the public has a better idea of what a hacker is now just from the experience
+that we have with technology being as pervasive as it is these days but back in the 80s it's
+hard to understate how much a movie, like I think you were talking about War Games,
+the one that really had a heavy influence on the way that the government understood
+its own computer systems, computer networks for things like nuclear control, command and
+control and how that sort of had a confluence into the news that was happening at the time.
+It is hard to understate how impactful that was when nobody knew what a hacker was.
+So defining this group happened in those early days in the 1980s when nobody knew what a
+hacker was and it changed in the 1990s.
+I think hackers was a really important piece of media that happened in 1992 or 1993 that
+I kind of mentioned this in the book but the importance of that was not just in defining
+hackers to the public with hackers, it was the importance of that one to me is that it
+actually helped define hackers to themselves so I was trying to think when I started writing
+the book how do I make a comparison of can I tell a story of life imitating art and then
+vice versa or strike that and reverse it.
+The idea that hackers were defining the way that hackers looked before the movie hackers
+and then after the movie hackers came out you started to see I think like the new generation
+of people coming into the community had a somewhat different attitude about themselves
+like we felt cooler, we looked cooler, this idea that you could be like a sexy hacker
+was something that I don't think anybody really conceived of before that but then after hackers
+that was fully a part of the scene for a very long time and now I think everyone just wears
+a suit and tie, so goes the degradation of the humor but that was a fun time to observe.
+Yeah well and I know you talk about kind of identity and gender as part of that in reference
+to was it hackers it was hackers and you talk about how the characters in that particular movie
+definitely countered sort of the white male hoodie that the narrative that we hear about
+which you know it was that in the 80s I mean it was and that was almost ahead of its time.
+Oh yeah well I think we still have that you know I think we still have that to a certain
+extent that there's this assumption that all hackers are one type and I think anybody who's
+been to a conference knows that's true and I tried not to I tried not to lay that on
+too thick because you can read a lot of books about you know individuals who don't fall
+squarely into that that one stereotype for any given thing but the story of like Susie
+Thunder comes to mind when I asked and asked this question and she was a phone freaker
+who made that jump between phone freaking and hacking in the early 1980s and she was
+right in the thick of it with some of the best of them like she was very much a part
+of the Kevin Mitnick story and especially in early days someone who just dropped off
+the map you know at a certain point but yeah it's unfortunate that we have lost those stories
+but I think everyone who's involved in the scene I think understands that dynamic exists
+so I didn't want to completely not write anything about that.
+- Well I think it's important right and you talk about it in the book you know there are
+women who have played a role in hacking that sort of you know it hasn't been acknowledged
+as much and I know like Grace Harpopper you know there's the women who are managing the
+phone lines you know early on when the telephone and they were the switch the operators and
+it definitely you know I don't I can't and I think like I've never been to a you know
+sort of a hacker conference but I'm on the disk the Def Con discord so you definitely
+see there's like you know it's it's varied and you know I'm curious to hear what you
+have to say about it's kind of moved towards suits but you know who are the women you feel
+like have played key roles whether it's a person a specific person or generally like
+with the phone operators who have played a role that has sort of been undervalued or
+under covered?
+- Yeah so I kind of have to be really careful with this question because a lot of those
+stories have been told in better ways than I could tell them you mentioned Grace Hopper
+is another one I mean phenomenal individual and I mentioned Susie Thunder just a minute
+ago but they're the most important if we're talking women and I think this includes also
+people of color those are those most the most important people who define these eras I think
+are the people around us and I didn't want to write a book just about one specific person
+or a few isolated people like this book is really meant to be a reflection of a community
+and we have a tendency I think to fall into this idea that rock stars define everything
+and I think that does a disservice ultimately if we if we just have a short list of women
+who have been in tech over the years and of course I think we should know you know we
+should know some names but if we if we spend too much time making a big deal about a few
+of them we kind of lose sight of people around us in a weird way and we kind of we make it
+feel like we have to try too hard to promote people who are really doing the exact same
+thing as everybody else you know like I don't I don't want this book to be seen as a promoting
+one specific you know sub-genre of hacker this is this community has always defined
+itself for the most part except for when we've been defined by by the media in ways that
+you know I try to combat a little bit in the book but we're all working in the same way
+toward a lot of the same goals and I think if we start singling people out it kind of
+it almost waters down the experience a little bit to to make it seem like well we've underserved
+one specific group we should definitely talk about that group I think but you don't want
+to spend all your time thinking about this group is we're all we I think we lose track
+of what binds us together as hackers yeah that's not to say that they aren't important
+I just I think everybody everybody does phenomenal work and if I if I lose track of the fact
+that the most impactful women and people of color who are hackers to my left and to my
+right are the ones who have mattered the most in my journey and I don't want to like I don't
+want to say their names without asking but yeah those are the ones who have made the
+biggest impact on me yeah that's fair that's a great that's a great answer so thank you
+for that you talked about you talked about this at the beginning that the hacker rehabilitation
+and it's interesting to me you know I think we've seen it to some degree maybe and you
+talk about sort of examples of you know hackers doing bad things and governments for sort
+of try to you know bring them into the fold can you talk about what hacker rehabilitation
+is and you know what government's approach has been to it and I know there's in this
+in like what's great about your book is you're not specific to the US it's global and there's
+different approaches that have been taken rehabilitation is a really interesting concept
+that doesn't get applied to a whole lot of other areas it ultimately what it is is it's
+spending and breaking rules so that you can hire somebody who has like a criminal record
+and there was definitely a need for that especially in the early years I describe it as a in the
+book as a sort of bridge between two generations the generation of the 1980s and early 1990s
+where you have a criminalized group of hackers who that generation the biggest names of that
+generation are arrested or they find justice one way or another and the next generation
+of hackers which is less overtly criminal but still dabbling in the gray areas around
+the computer fraud and abuse act so there had to be a bridge for the government for
+the US government at that time that was starting to realize how deep in it they were yeah how
+behind the times they were with understanding the importance of protecting computer networks
+and that the crucial time period for those individuals was 1996 and 1997 which is when
+the government started to do they took on a couple of projects that were the crucial
+in defining our understanding from the government's perspective our understanding of how well
+protected we are so the the two projects that they did in 1997 were one was called the eligible
+receiver that one was is very well known by people who have been doing this work cybersecurity
+work for decades and this is kind of another one of those regret moments for me which was
+trying to figure out this is a regret moment for me and I didn't get as much information
+about this as I would have liked to which was a project called evidence surprise I found
+a reference to this in the eligible receiver documentation and my request to the joint
+chiefs of staff is still processing now after I think four or five years and so eligible
+receiver just briefly is the project that the government undertook to figure out how
+well protected we are from international cyber crime and evidence surprises the flip side
+of that coin it's the how well can we attack and that's the story that hasn't really been
+told publicly but there is definitely more to come on that I think maybe in the next
+20 or 30 years maybe sooner maybe tomorrow I mean they could get back to me tomorrow
+and we could totally retell the story of how this whole thing works with a lot more detail
+but that's kind of the exciting part of doing FOIA work yeah and so on the hacker rehabilitation
+is there any other examples like how U.S. is different from sort of France or how they're
+doing it are they still doing it you know what's worked what hasn't worked you know
+I'm just yeah the one thing that I think everyone can say pretty categorically has worked is
+getting to these communities early so you get a lot of recruitment today that comes
+from capture the flag events at conferences throughout the United States that's a very
+easy one you can you can talent scout really easily at those types of events because the
+people who are scoring highest probably have been spending a lot of time doing this sort
+of thing so that is definitely a career path for people if you're looking for government
+work and in years past you know these people were still doing all of this with this capture
+the flag tournaments aren't new um they've been around for a very long time but they
+just weren't paid attention to in the same way that they have been probably in the last
+20 years yeah so so that has helped um that has helped get people into the pipeline without
+generating a commensurate criminal record okay and you know how you you touched on this
+a little bit but how would you what would you recommend to government as far as recruiting
+you know technology people hackers into government work because you know we hear um you know
+there's a need for government to have technologists math you know stem into public service so
+what's your recommendation to government and specifically around how do you recruit yeah
+uh well certainly don't fire the hackers i think that's kind of the big one right now
+especially uh don't fire your staff uh for for new recruitment like there's another part
+of the book i think i kind of tell the story a little bit the fbi has had a really hard
+time recruiting and retaining staff specifically in stem and i actually have heard uh past
+fbi directors talk about this directly where uh you know we can't hire anybody who's smoked
+weed um we can't uh we can't pay as well as any of the big companies can so that right
+there are is two major limitations the government has um i keep going back to this but this
+community is is so unlike so many other skill areas that the government needs that you have
+to find a way of doing outreach to a group of people that does not at all fit the mold
+of what you expect the government employee to do and to be so they they if you're if
+you're from the government you're looking to recruit people you really have to start
+with that mentality of hey let's just loosen up a little bit let's let's lighten up let's
+have fun keep in mind that that is the group of people who you are ultimately trying to
+recruit yeah as a as a group of people with a good sense of humor uh who is very skeptical
+of government work largely at least historically has been um so yeah it's uh it's challenging
+but there's there are ways to do it right yeah i mean i think that there's you know
+it's interesting because it's a totally different culture right you're talking about um a bureaucratic
+culture that's trying that there's a lot of you know and once you get inside i mean i'm
+sure it varies based on you know agency but once you get inside there's technical things
+that you are able to do or can't do inside like deploy this technology easily because
+there's you know um bed ramp or fisma or whatever that you know that stops you from being a
+hacker um but also on the on the flip side the culture is very much an artist community
+in the broader sense and you talk about it in the book with these kind of collectives
+these creative collectives with like ghost is a ghost ship um and some of these other
+ones where you know fundamentally it's not just hackers you know technical people in
+a room together it's technical people and artists and you know they're sort of blended
+together so there's that sense of being an artist so when you have your recruiting mindset
+is like how do we get people into this institution and we've got to you know recruit them with
+that mindset and then you think about sort of a creative collective and it's just like
+two different worlds you know so it's interesting what you say about you know letting your hair
+down be more fun um do you feel like that's happening do you feel like government's starting
+to do a a job of that a good job well this is an opinion that's been shared by other
+people who i talk to for the book but yeah i think that they definitely started down
+that pathway uh or at least the fbi did when they when they started to better understand
+what they should and shouldn't pursue um yeah prosecutorially so that that built up a lot
+of goodwill that was then almost immediately thrown out the window with uh with other actions
+that have happened in the government so so that's another one of those those contours
+that i mentioned is uh the the government sort of figures something out with regards
+to outreach and recruiting maybe and then they they almost immediately make the situation
+harder for themselves by going too hard on hackers or putting their foot too much on
+the gas on prosecutions or interpretation of of law and so you have almost like a two
+steps forward one step back sort of event happening over the last maybe 20 years yeah
+i don't really know where we are right now it's a very weird time with the with the relationship
+but i i don't think it's because the agencies themselves aren't doing a good job i think
+the whole government is just generally very much lost its way in lots of different areas
+yeah well you have some great examples of like it was a keith alexander who went to
+defcon and like didn't wear a suit um you know years ago um which was like the first
+time that you know that happened and i know that there were you know spot the fed um and
+it was it was kind of it started to be fun um and then it wasn't then it was or i don't
+you know it kind of varied because of like you said something happened and it wasn't
+fun anymore it was yeah um but it it definitely seems like you know with the voting village
+and defcon and i keep coming back to defcon because that's like my you know only reference
+to sort of the hacker the deeper hacker but it seems and i and i kind of pay attention
+to what comes out of there but it seems like defcon which is sort of the event you know
+for hackers that's you know sort of been around a long time um and has got cred street cred
+um you know it seems like there is some sort of blend between government work and people
+who government agencies who are showing up there and not just performative ways like
+i'm not and not that that was a performative way but like not just to give a talk and then
+leave or whatever yeah they're much more entrenched and kind of voter village or voting village
+and other ways can you talk a little bit about that and how that yeah i i yeah we can't have
+the conversation without me specifically calling out rob joyce uh who has been uh i was pleased
+to see him casually at the at the last conference i went to in dc and uh he he uh he actually
+came from a national security agency i believe he's retired from from government work now
+but he um he gave a talk at schmook on this year okay um back in january about uh christmas
+lights doing christmas light shows uh which is something he's just has that classic uh
+nerd mentality about so he he worked in the offensive area national security agency has
+a fantastic sense of humor as an individual just a very affable guy you can very easily
+run into him in a hall at one of the conferences and even when he was working for the for the
+government even before anybody in the public really knew about him i had been having good
+interactions with him him in the halls at at the national security agency so he was
+a a major uh loss when he retired from government service for this uh this sort of outreach
+that you're mentioning right now and i big shoot really big shoes to fill his his pedigree
+is you know uh back back when back after uh rudy juliani who i think was our first cyber
+czar uh retired rob joyce uh stepped into that role and or it may have been the other
+way around brought a a sort of serious more serious face to that that government position
+than i think has ever really uh probably the only really credible one that we've ever had
+if we take that that job seriously so so rob is is a fantastic person to have uh as a representative
+of government work but how they're ever going to replace that i don't know i mean maybe
+there will be another character that comes around to who is uh can fill those shoes so
+i think it's going to be hard yeah yeah um i think that it's it is interesting to see
+you know when i saw the um the stuff coming out of the voting village you know there was
+in like darpa like there was some big releases big so it's clear that they're like engaged
+so it's nice to see um both from how it impacts how they actually work do their work um but
+also you know generally recruit or specifically recruiting and showing up in a way that's
+um you know not as as you said sort of hot cold two steps forward one step back um and
+i mean i think with the fbi and you talk about this in the book there's a couple of times
+where they sort of dropped the ball or missed you know just missed the didn't read the room
+and you know um and i maybe by the nature of that agency it's always going to be that
+way um whereas with darpa it's sort of they can be the fun the fun kids and you know um
+generally you know when it comes to government and hackers we talk specifically about recruiting
+but generally when it comes to government and hackers what's your recommendation to
+government it can't it can't go without saying that a large part of this is continuity um
+and and this is going to be the big problem i think in the next probably 10 years is having
+people who have that ability to do that sort of outreach but also are in the scene already
+yeah um we i don't know what the exact number is of people who have left government service
+uh in the specific area of cyber defense and cyber offense or or any other co-related area
+but my uh my fear is that it's a lot and it's it's not just hard to replace those people
+as people it's hard to replace those people as representatives of legacy knowledge and
+when those people are gone you have to you have to backfill people who have as much of
+that knowledge as you can possibly get who can do outreach to communities like this one
+that are very sensitive to do's and don'ts of things like following the letter of the
+law so i kind of worry that maybe in the next uh five to ten years we're gonna see old mistakes
+being made with regards to how the government you know enforces policy on people who work
+in this area i mean i really hope that that's not gonna be the case but a lot of the people
+who we're talking about right now are people who have learned these lessons the hard way
+yeah and uh when when they're gone they're gone so yeah i don't know what the institutional
+knowledge even looks like internally anymore
+thank you for listening to this episode of the gov fresh podcast to subscribe and hear
+past episodes visit podcast.gov fresh.com
