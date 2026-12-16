@@ -6,11 +6,15 @@ modified:
 author: GovFresh
 video: lm0oV4aV8Dg
 video-title: ".gov review: census.gov"
+duration: "22:59"
 category:
   - Accessibility
   - Customer experience
   - Data
   - Design
+img-feat: demo-census-gov-feat.png
+img-og: demo-census-gov-og.png
+img-alt: "Text: .gov review, census.gov"
 ---
 
 A GovFresh review of [census.gov](https://www.census.gov).
