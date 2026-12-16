@@ -525,6 +525,31 @@ strong {
 .gf-data-accordion .accordion-button { font-size: 1rem; }
 .gf-data-accordion .accordion-body { overflow-x: auto; }
 
+/* Bootstrap swaps an accordion toggle's outline for a box-shadow, which
+   high contrast mode drops. Use the site's outline, inset so the box
+   doesn't clip it. */
+.accordion-button:focus-visible {
+    outline: 0.125rem solid var(--bs-link-color);
+    outline-offset: -0.25rem;
+}
+
+/* A closed transcript under a video or audio player (media-transcript.html).
+   Long transcripts scroll inside the box; the box takes focus so keyboard
+   users can scroll it. */
+.gf-transcript { margin-bottom: 1.5rem; }
+.gf-transcript:last-child { margin-bottom: 0; }
+.gf-transcript .accordion-header { margin: 0; }
+.gf-transcript .accordion-button { font-size: 1rem; }
+.gf-transcript-body {
+    max-height: 24rem;
+    overflow-y: auto;
+}
+.gf-transcript-body p:last-child { margin-bottom: 0; }
+.gf-transcript-body:focus-visible {
+    outline: 0.125rem solid var(--bs-link-color);
+    outline-offset: -0.125rem;
+}
+
 /* bar-chart.html */
 .gf-chart-canvas {
     position: relative;

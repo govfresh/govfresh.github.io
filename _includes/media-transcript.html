@@ -1,0 +1,36 @@
+{% comment %}
+  A closed "Transcript" accordion for a video or audio player.
+  Params:
+    key    site.data.transcripts key: a YouTube ID or an audio file name
+           without .mp3. Reads _data/transcripts/<key>.yml.
+    level  heading level of the toggle, 2 to 6 (default 2). Use one level
+           below the heading the player sits under.
+    id     optional id prefix, for two players on one page.
+  Each paragraph is a string, or { speaker, text } for interviews.
+  Draws nothing when there is no transcript.
+{% endcomment %}
+{% assign gf_tr_paras = site.data.transcripts[include.key] %}
+{% if gf_tr_paras and gf_tr_paras.size > 0 %}
+{% assign gf_tr_level = include.level | default: 2 %}
+{% capture gf_tr_id %}gf-transcript-{{ include.id | default: include.key | slugify }}{% endcapture %}
+<div class="accordion gf-transcript">
+  <div class="accordion-item">
+    <h{{ gf_tr_level }} class="accordion-header">
+      <button class="accordion-button collapsed" type="button" id="{{ gf_tr_id }}-button" data-bs-toggle="collapse" data-bs-target="#{{ gf_tr_id }}" aria-expanded="false" aria-controls="{{ gf_tr_id }}">
+        <i class="fa-solid fa-file-lines me-2" aria-hidden="true"></i>Transcript
+      </button>
+    </h{{ gf_tr_level }}>
+    <div id="{{ gf_tr_id }}" class="accordion-collapse collapse">
+      <div class="accordion-body gf-transcript-body" role="region" aria-labelledby="{{ gf_tr_id }}-button" tabindex="0">
+        {% for p in gf_tr_paras %}
+          {% if p.text %}
+            <p>{% if p.speaker %}<strong>{{ p.speaker | escape }}:</strong> {% endif %}{{ p.text | escape }}</p>
+          {% else %}
+            <p>{{ p | escape }}</p>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+{% endif %}

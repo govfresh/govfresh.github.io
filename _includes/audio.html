@@ -21,6 +21,8 @@
           </a>
         {% endfor %}
       </div>
+      {% assign transcript_key = page.audio | remove: ".mp3" %}
+      {% include media-transcript.html key=transcript_key level=3 %}
     {% endif %}
     <script src="{{ site.baseurl }}/js/plyr.js" defer></script>
     <script src="{{ site.baseurl }}/js/audio-init.js" defer></script>
