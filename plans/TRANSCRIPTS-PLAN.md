@@ -100,7 +100,7 @@ Per the gf-ui rules, the component lives in govfresh-ui and is vendored into gov
 2. Build `media-transcript.html` in govfresh-ui with styles and a browser test. Pass axe and keyboard checks. About 2 hours.
 3. Vendor it into govfresh.github.io and wire up `video.html` and `audio.html`, with one sample transcript. About 1 hour.
 4. Add the 3 demo video transcripts (YouTube captions, then cleanup). About 1 hour.
-5. Build whisper.cpp, clone podcast-archive, and transcribe the 15 episodes locally. Start with the newest episode, check usage, then do the rest.
+5. Build whisper.cpp, clone podcast-archive, and transcribe the 15 episodes locally. Start with the newest episode, check usage, then do the rest. Run whisper-cli under `caffeinate -i` so the Mac doesn't sleep mid-run; awake, a 92-minute episode takes about 6 minutes.
 6. Clean up the 15 podcast transcripts with the skill, in batches of 3 to 5 episodes per pull request, with a quick read of each for names. About 3 hours.
 7. Add the JSON-LD `transcript` property, the template note and the README section. About 30 minutes.
 
