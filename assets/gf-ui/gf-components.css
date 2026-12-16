@@ -538,8 +538,13 @@ strong {
    users can scroll it. */
 .gf-transcript { margin-bottom: 1.5rem; }
 .gf-transcript:last-child { margin-bottom: 0; }
-.gf-transcript .accordion-header { margin: 0; }
-.gf-transcript .accordion-button { font-size: 1rem; }
+/* Sites pad headings inside an article (article h2 { padding: 1rem 0 });
+   the toggle's heading is part of the box, so it gets none. */
+.gf-transcript .accordion-header { margin: 0; padding: 0; }
+.gf-transcript .accordion-button {
+    font-size: 1rem;
+    padding: 0.75rem 1rem;
+}
 .gf-transcript-body {
     max-height: 24rem;
     overflow-y: auto;
