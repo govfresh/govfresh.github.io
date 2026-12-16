@@ -1,0 +1,17 @@
+{%- comment -%}
+  Adds a schema.org "transcript" property when _data/transcripts/<key>.yml exists.
+  Use as the last property of a JSON-LD object: {% include transcript.jsonld key=... %}
+  Prints nothing when there is no transcript.
+{%- endcomment -%}
+{%- assign tr_paras = site.data.transcripts[include.key] -%}
+{%- if tr_paras and tr_paras.size > 0 -%}
+{%- capture tr_text -%}
+{%- for p in tr_paras -%}
+{%- if p.text -%}{%- if p.speaker -%}{{ p.speaker }}: {% endif -%}{{ p.text }}{%- else -%}{{ p }}{%- endif -%}
+{%- unless forloop.last %}
+
+{% endunless -%}
+{%- endfor -%}
+{%- endcapture -%},
+    "transcript": {{ tr_text | jsonify }}
+{%- endif -%}

@@ -7,5 +7,5 @@
     "uploadDate": "{{ page.date | date_to_xmlschema }}",
     "contentUrl": "https://www.youtube.com/watch?v={{ page.video }}",
     "embedUrl": "https://www.youtube.com/embed/{{ page.video }}",
-    "url": "{{ site.url }}{{ page.url }}"
+    "url": "{{ site.url }}{{ page.url }}"{% include transcript.jsonld key=page.video %}
 }

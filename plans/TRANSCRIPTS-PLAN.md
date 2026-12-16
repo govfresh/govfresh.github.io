@@ -1,6 +1,6 @@
 # Plan: transcripts for GovFresh videos and podcasts
 
-Status: Approved (2026-12-15). Steps 1 to 5 built. Step 6: 4 of 14 cleaned (govfresh-podcast-11, govfresh-podcast-12, tgwn-7, tgwn-2). The Government We Need episodes label host turns "Host" where the raw text does not show which co-host spoke.
+Status: Done (2026-12-16). Steps 1 to 5 and 7 built. Step 6 is on hold with 4 of 14 episodes cleaned; the rest moved to `PODCAST-TRANSCRIPTS-PLAN.md`.
 
 Answers: 1 Yes (local Whisper), 2 Yes (leave out NotebookLM audio), 3 Yes (dropdown in govfresh-ui), 4 No (no download button), 5 Yes (keep out of site search).
 
@@ -101,7 +101,7 @@ Per the gf-ui rules, the component lives in govfresh-ui and is vendored into gov
 3. Vendor it into govfresh.github.io and wire up `video.html` and `audio.html`, with one sample transcript. About 1 hour.
 4. Add the 3 demo video transcripts (YouTube captions, then cleanup). About 1 hour.
 5. Build whisper.cpp, clone podcast-archive, and transcribe the 14 episodes locally. Start with the newest episode, check usage, then do the rest. Run whisper-cli under `caffeinate -i` so the Mac doesn't sleep mid-run; awake, whisper-cli runs about 17 times faster than real time (52 minutes of audio in 3 minutes).
-6. Clean up the 14 podcast transcripts with the skill, in batches of 3 to 5 episodes per pull request, with a quick read of each for names. About 3 hours.
+6. (On hold, moved to `PODCAST-TRANSCRIPTS-PLAN.md`; 4 of 14 done.) Clean up the 14 podcast transcripts with the skill, in batches of 3 to 5 episodes per pull request, with a quick read of each for names. About 3 hours.
 7. Add the JSON-LD `transcript` property, the template note and the README section. About 30 minutes.
 
 Steps 1 to 4 ship first as one pull request per repo (govfresh-ui, then govfresh.github.io). Podcasts follow in batches.

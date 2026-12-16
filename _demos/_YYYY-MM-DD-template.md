@@ -27,6 +27,8 @@ img-og: .png
 img-alt: "Text: "
 ---
 
+<!-- Transcript: save the cleaned-up text as _data/transcripts/<video id>.yml (see README, Transcripts). -->
+
 Related:
 
 - []()
