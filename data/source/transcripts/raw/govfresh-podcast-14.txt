@@ -1,0 +1,1083 @@
+I'm Luke Fretwell and this is the GovFresh Podcast.
+In this episode, we dive into a bold state-sponsored experiment that reimagined how government
+can build digital services.
+In 2019, the state of California launched California Alpha, a three-month prototype
+that challenged the status quo and showed what's possible when you start from scratch
+with a small, focused team and a clear mission.
+You'll hear directly from the people who built it, the early hurdles, breakthrough moments,
+and lessons that could reshape how public services are delivered.
+Whether you work in tech, policy, or public service, this is what it looks like to build
+government differently.
+Why don't we start off, everybody introducing themselves, what their role was in the project.
+And, Angie, do you want to start off and just sort of pass it to somebody else?
+Hello, my name is Angelica, most people know me as Angie, and I was the lead of Alpha,
+and I will pass it on to Kimberly.
+Hello, so I'm Kimberly Glenn, and I was the team success manager for Alpha, and I'll pass
+it on to Aaron.
+Hey, I'm Aaron Hans, and I was the tech lead for Alpha, and pass to Art.
+Hi, my name is Art, I was the interaction designer and UX lead for the project.
+And I'm Carter Medlin, I was one of the technical engineers for Alpha.
+And I'm Luke, and I was a product designer and also helped kind of coach on working in
+the open.
+Angie, why don't you start, for those people who aren't familiar with what Alpha was, why
+don't you sort of set the context, what was the impetus for it?
+Why it took, why it was three months, and what the expectations were for it?
+Sure, so at the time, I was serving as assistant secretary for digital engagement at an agency
+called Government Operations, which was championing the redesign of CA.gov, which was owned and
+for the most part operated by the Department of Technology, where I got to work and get
+to know Art and Carter and team very closely.
+It had been essentially a series of initiatives that we had led over the years, including
+improving the domain name system, which at the time I joked and called it the Carter
+system because it was, he was the primary technical lead that built it.
+And Art and I had been working closely on the redesign of CA.gov.
+And we got to a point where we had a new governor that was interested in kind of seeing a better
+iteration and we wanted to think and imagine a new way in which we could actually deliver
+services for California on a technical platform and more as an actual approach, and so that's
+how Alpha came to be.
+I was given the blessing and the permission to build a team to help me reimagine that
+experience of how Californians interact with the California government, and was given about
+three months to help redesign that experience.
+And so the idea was that we had this time box window where we could be bold and iterate
+and innovate and experiment and learn, and after those three months, we would determine
+what lessons learned we could actually apply to a longer term strategy of what we could
+do, not just with CA.gov, but more with the broader digital strategy for the state.
+Okay.
+And it was a cross-functional team.
+I think there, you know, we had technical, project management, design, development, it
+was like content design, user experience.
+And you talk about what the roles were, why they were selected, and how you assembled
+that, how you assembled this team.
+And I guess as for, you know, Kim, I know you were involved in that, and Angie, if y'all
+want to talk to that.
+Yeah.
+I will point to Kim and also Art at some point and help answer this response, but initially
+we knew we wanted to build what I call the multidisciplinary hybrid team.
+So until that moment, there wasn't a dedicated digital service team that included the traditional
+like roles for service delivery, including obviously a technical lead, but also a content
+designer, a user researcher, a product designer.
+And I wanted to make sure that it was both including the involvement of the folks that
+had already been working in this, so that's where like Art and Carter came in because
+they clearly knew the limitations and the potential that we could apply for building
+the new ca.gov or like a new phase of ca.gov.
+And then obviously like we wanted to have folks like Erin and Hillary and Rebecca that
+brought in, and obviously you, to bring in the external expertise from the private sector
+industry to really bridge those two approaches and build one unified team that brought in
+all of those skills to experiment on what it would look like for us to come together
+and redesign that experience.
+And Kimberly was the first person that we actually brought on the team because I knew
+I needed a right hand that also just knew how to navigate relationships with our stakeholders
+under the CDT really well.
+And she just brought on such a sense of innovation and optimism that I knew we definitely needed
+for us to be successful in this endeavor.
+I don't know if Kim, you want to add to that?
+No, when I got this opportunity, I had to reflect back, I can't believe how many years
+have passed and what an amazing experience.
+But I do recall looking for where we were going to structure and guide.
+And I know we'll get to it later talking about the physical space, but just wanting to create
+this open, flowing environment, more than just a team that would ultimately work and
+operate kind of more in a family environment, leaning on each other's skillset, being able
+to leverage from our own experiences and opportunities.
+I felt more like my role, kind of what Angie said, I have been around the state for a while
+and navigating some of the control agencies and other departments that we had to engage
+with.
+It was kind of in my wheelhouse to work through them and work through those pieces in addition
+to whatever else needed to be done.
+So when I think back to that time, I can remember anything from picking up furniture to filing
+reports to buying stuff.
+Yeah, I mean, I think it's interesting, Angie, to note that there were people on this team
+that worked in government and there were people who did not work in government.
+And like for me and maybe Hillary, we had like folks who had never worked in government.
+Aaron never worked in government.
+Aaron, I don't think, so it was interesting that it wasn't just all government people
+on this team.
+You pulled people from the outside, as they say.
+I think, Kimberly, to riff off of what you're saying about the physical space, that was
+important.
+And I think that I kind of underscored the importance because it didn't seem to matter
+to me because working in environments that weren't sort of bureaucratic, it just seemed
+like standard.
+But can you talk about the space that was selected, why you selected that space and
+why that was so important?
+And I guess, Kimberly, Angie, Art, I think y'all were involved in making those decisions.
+I think you touched on a big point.
+We wanted to find a space that was, of course, close enough to the Capitol.
+The folks that were sponsoring this effort so they could drop in, we could have transparency,
+but also to get away from some of that government, right?
+We didn't need, you didn't need badges.
+We didn't have cubicles.
+We didn't have, we didn't want to have walls.
+We wanted that experience of being kind of at a big table together and interacting, which
+is not a normal kind of environment that you would see for government staff.
+You know, they have an office or a cubicle.
+They work in a silo and not get that opportunity to engage.
+So location, openness, and together was really important for us.
+Yeah.
+Art, do you have any feedback on the comments on that?
+Yeah, I really wanted napping pods, you know, the ones at Google where you can get in there
+and just, you know, take a nap, but never got those.
+But we got really close as far as all the other tools.
+And it really was neat to sort of like work right across, you know, as a designer working
+right across an engineer and being able to like in real time collaborate.
+That was really exciting.
+And then we had, I think we had like whiteboards and then we paint, we painted the wall, you
+know, so we could, you know, use sticky notes or just literally right on the walls.
+And so, yeah, I think that was pretty exciting.
+And you know, also looking at just like the setup of working online remotely together,
+but also working in the office together, there's definitely something to be said when you're
+working along sort of a multidisciplinary team.
+Just magic happens.
+Yeah.
+And it was fun, right?
+It was a lot of fun.
+Yeah.
+Yeah.
+You know, two things.
+There were two rooms, right?
+They were connected.
+One room was a little bit smaller, but there was basically like a big, biggish community
+room with the table, you know, tables put together to feel like this big table that
+we all worked at mostly.
+But there was a side room where, you know, Aaron camped out to hide away from us and
+art, you know, hid away from us.
+I don't know if Carter, Chad, I remember being there a little bit, but kind of bouncing
+back and forth.
+But there was definitely like, I think it was appropriate to have that for the to give
+head space to people who just needed to be heads down and focused and not distracted.
+And you know, designers and developers, you know, need that.
+And I also think like to our, to your point around sort of remote, you know, I know, I
+think I can't remember what the dynamics were, but I think I was onsite two days a week and
+offsite one day a week, and I really wanted to try to push the bounds around working async
+which, you know, I think it did provide some challenges, but I think it also kind of helped
+people exercise muscles that had never been exercised.
+And did anybody, did we, did other people start to work remote regularly?
+Maybe Hillary or I feel like, was it just me?
+I think that most, we pivoted to remote once COVID happened, but for the most part during
+the alpha three month engagement, I want to say 90% of the team was definitely 90% of
+the time in person.
+And it became particularly valuable too, when the team would put together a prototype and
+then Hillary organized a gorilla user testing series where like the team would just run
+into the park and grab random people walking by so they could do some, some user testing.
+I think we learned too though.
+I think we learned through your struggles.
+I think for me, it was an education, how to make sure that people who were remote were
+involved and that we were engaging you and I, to me, which ultimately we led into this
+remote working world, but it was the first time where we had to really step back and
+make sure, you know, we have somebody on the line or they can visually see what's going
+on and create a different type of engagement.
+So I think it was another thing we learned.
+Yeah.
+And I remember when the, when COVID happened and there was a huge, there was a bunch of
+people, I don't know, in my head, I was like a hundred, but maybe it was like 25 and Angie,
+you invited me to the call.
+Kimberly was on the call.
+I think you were leading it.
+And then, you know, you said something, Kimberly, you said something like, Luke, are you on
+the call?
+And I was like, Oh no, I don't know any of these people in my trouble.
+And you said, you know, you always told us to learn how to work remote and you said,
+well, we're going to learn, but yeah, I mean, it definitely, I think there was, it's funny
+how it's less of a thing now, but you know, we're starting to see more RTO and kind of
+becoming more of an issue or more of a thing to work, you know, in person together.
+Or did you have something you wanted to add to that?
+Yeah.
+I, I just wanted to say that, like, I really appreciate having had to sort of like deal
+with that situation and flex those muscles if you will, because it really actually informed
+how we work remotely during COVID.
+And like one of the big takeaways for me was being a lot more intentional with the, with
+how we work remotely and, and just, you know, and then also inversely being more intentional
+how we work together in the office.
+Right.
+So when we went from like fully remote to hybrid, that was the, I would even say more
+critical being very intentional how we come together, right?
+And I just like to check a box, Oh, like, you know, I just showed up into my cube, but
+like actually leveraging the best aspects of working in person.
+Yeah.
+I definitely felt like when we were together, it was very intentional and focused, or at
+least when I was there.
+I mean, I think everybody else was kind of working full time and I was kind of part time.
+So the two days I was there, it definitely felt very focused and intentional.
+So let's talk about challenges and breakthroughs early on.
+You know, we, when we started, there were certainly challenges and adjusting both to
+each other as a team, but also just kind of that style of work.
+Can you guys talk about what were the challenges that you encountered in your roles?
+And what you thought, what was like really overwhelming or seemed insurmountable?
+And Carter, you want to start off, you've been quiet.
+Challenges, yeah.
+Well, certainly the in-person, deliberate in-person was something that was kind of unusual
+for state employees for as long as I can remember, it was individual cubicles, so large office
+spaces and putting us all in one deliberate space with no privacy.
+That was very alarming at first, but ultimately resulted in being able to work closer together
+and deliberate and working on the same projects, working on the same sprints.
+That was kind of unusual for state work.
+So just the challenge as far as learning how to work in those environments where you don't
+have the privacy and you're in each other's face, but you're all working on the same thing,
+so it doesn't matter.
+Yeah.
+Erin?
+Oh, sorry.
+You want to go, Kimberly?
+Well, I was going to add, because I think when I was thinking about the space and one
+of the things that was very important to Angie and I is that to be open and not be government,
+I mean, we went for free space.
+We didn't want this experiment to be some costly endeavor that would cost the government
+a lot of money.
+So we used free space that was just sitting there that the state owned.
+We got repurposed desks and the tables all came from surplus, stuff that had been donated
+from other offices so that we truly were kind of giving a free experience.
+So that was just something that I think to me when I think back to Alpha and think about
+how we're delivering stuff to California that was really setting that pace that we were
+here doing that.
+Yeah.
+Erin?
+One of the funny things, there were limitations on what we could pay for, and so we couldn't
+like pay for user testing services.
+So Hilary's like, "Take the phone out to the park, get some feedback.
+There's government employees and regular people walking around right there."
+And it was funny.
+Like that was really intimidating to me at first, but Carter was just the best.
+He was just so suave, walking up to people.
+That was a lot of fun.
+That was fun.
+That was slick.
+Yeah, the live user testing, just going out and finding some person on the street because
+we were downtown.
+There's a lot of traffic and we're just standing in front of a government building and we have
+a couple of teams going throughout the park, showing off an interface and sort of watching
+what they click on initially and like, "Why did you click there?"
+It's like, "Well, I thought that was the button for this."
+And having that back and forth with an actual person who hasn't seen the interface is pretty
+enlightening and pretty instant and pretty cheap.
+I mean, it didn't take much.
+We went right back and fixed the thing and went out again.
+So that was a great experience.
+So I'd love to see more of that, but it does require you to be on location in a fairly
+well-populated area.
+Downtown is perfect for that.
+Yeah.
+Art, what were your challenges other than dealing with me?
+What challenges do you have to deal with or felt like were overwhelming to you?
+Everything else was smooth.
+No, I'm just kidding.
+I'm just kidding.
+No, it's definitely figuring out that workflow because when you look at more of a structured
+legacy type approach to the projects or building anything digital, it's like you have this
+either waterfall approach or you have these handovers that go from one site to the next.
+So just really getting comfortable with establishing that assembly line, if you will, and going
+from research to content design, and then the experience and testing and having that
+be a smooth experience, but then also building in this concept of iterations and being able
+to pivot and change and be flexible in that respect, and then finding the sweet spot of
+like, let's not invest too much into this direction or design because it just might
+not make sense.
+I'm just going to have to pivot or trash it.
+In fact, I think one of my big takeaways was like, don't fall in love with your designs
+or whatever you're building.
+Be ready to trash it, right?
+Yeah.
+Yeah.
+Angie?
+Yeah, I do have a point.
+I actually think it was a miracle that the whole thing even happened because they asked
+me to put together this team, find the space, they get all the equipment they needed in
+the span of just a couple of weeks, and somehow I had to convince all of you to work on this
+crazy thing that may or may not work in the span of a holiday period, and we don't quite
+know what we're going to deliver.
+And I think it was an exercise of trust, really, of our sponsors trusting me, of us learning
+to trust each other, I think that was like the craziest thing about it, the risk and
+the challenge, but also I think it was the success of it.
+We all fully leaned into the approach and the principles that we embodied and adopted
+very early on as a team, and I think it's not just shut up in the way that we worked,
+but also in the product and the prototypes that we developed that made Alpha more than
+just a platform.
+It was an approach and a success, and Alpha was the team, right?
+This was the team.
+This was the brand, and so yeah, that felt good.
+Yeah, I would say for me, right, the challenges were the remote stuff that we talked about,
+the distributed stuff, working in the open and adjusting to that, understanding that
+people weren't familiar with working in the open, and we'll talk about that in a little
+bit.
+But I think the big thing was the context.
+I remember there were external consultants or consultants that were advising on approaches,
+and the context I felt like was different, and we all started talking about where the
+conflict was, and we really started to gain confidence within ourselves and as a team.
+Our context was our context, and we would take input from external consultants using
+their context, but I think once we all started to understand we have a different context
+and we are going to work based on that context.
+I think that was a challenge initially because I felt like we were thinking about what the
+external consultants were saying and applying that and not just stepping back and going,
+"Wait a minute.
+This doesn't layer 100% on what we're doing.
+We need to set our own context."
+And once we did that, I felt like it opened up a lot of the challenges around the work
+went away.
+- Angie, when we talk about these challenges, can you talk about what the success expectations
+were?
+Like how were you and the powers that be defining success or even the team, what were the success
+metrics?
+- Well, there's symbolic ones and practical ones, right?
+So I symbolically, I think we wanted to reinstate trust in some of the other stakeholders, including
+folks in the legislature, that the government still had the ability to try out new things
+and experiment because this was around the same time that we had just established the
+Office of Digital Innovation and its Office of Data Innovation.
+And so we wanted to make sure that we got on board folks that could continue to support
+the momentum if this initiative actually led anywhere.
+More broadly, I think we wanted to, whether it, quote unquote, succeeded or failed, right?
+That depends on who's asking the question.
+Overall, the point was that we were going to try something different and depending on
+the result, we were going to learn from that and that will then inform the next step that
+we needed.
+Right?
+Like, we need to build a different team, do we need to build a new team, do we need to
+reorganize, do we need to fund different types of projects?
+The whole experiment was going to inform that strategy.
+And so that was an itself success, really, being able to actually give California leaders
+the chance to iterate and experiment through this process by trusting the team to try out
+new approaches and see which approaches succeeded.
+I think another thing I was going to mention that was also a risk but I also see as a success
+is that we wanted to make sure that whatever we built was built with the consent and with
+the input from the state partners and department leaders and program folks that are managing
+those programs and those services.
+And so I think that's also surprising that we were able to quickly engage with a lot
+of those leaders as we were creating and building prototypes to test and gauge our assumptions.
+We were humbled in how we approached each prototype, understanding that we were not
+the program experts of those services, but we wanted to make sure that we were working
+with them to enhance the delivery of the services that they were responsible for and managed.
+And so I think that basically, again, symbolically, can we build and keep trust so we can continue
+to do this thing?
+And more practically, can we get people on board to actually continue to fund this project
+and these type of engagements?
+Yeah.
+Yeah, I think with challenges and success right there, both encompass moments of realization,
+like aha moments.
+And can y'all talk to those moments for yourselves?
+What was, Cardi, you mentioned going to the park and prototyping.
+Can y'all speak to aha moments that you had within the project?
+And Carter, maybe you just can you start with the live prototyping?
+Right.
+So live prototyping.
+So because we're downtown, we're able to go out and utilize the best number of people
+walking around to interview them on the spot and find their honest input on new interfaces.
+So we literally hand them the phone and say, "See if you can search for a service or search
+for whatever service you're looking for."
+And we'd instantly find out that, oh, they didn't go to the right icon or they would
+scroll or they would do something that we didn't expect.
+And that was hugely enlightening.
+So we'd be able to take that back, run that back through user research and immediately
+make the change and go out and try it again.
+So it was a really quick way to get real human interactions.
+And it didn't cost us anything, just a little bit of walking around and having some face
+time with some people.
+So that's absolutely something that state agencies, other states, you get the chance,
+go ahead and just go find people on the street and try your own faces.
+Yeah.
+Yeah.
+Kimberly, what about you?
+I think it was a complete different experience, right?
+We were kind of co-mingled together, usually work with people with similar roles.
+So learning to engage and figure out, you know, best place for different types of conversation.
+I think back, I think my most memorable moment when I actually think of you, Luke, I think
+about when we were probably a couple of days in, I don't know, Aaron can help me out and
+we didn't want to be open.
+We'll talk about that.
+Yeah.
+And I'm like, oh, that is like one of my fondest memories.
+And it's something that has kept me pushing that envelope and transparency.
+So to me, I just like Carter, the experience that actually get out there and work with
+the people who are providing the service for what was amazing experience, right?
+Because today we work in buildings and we don't get to engage with the people who get
+these services and really understand their needs.
+So, yeah, yeah, that to me is big.
+Yeah.
+Aaron, any aha moments?
+A critical thing is the efficiency, like we weren't wasting any time.
+Like it's really demoralizing if you're doing some tech work and you're building something
+and then, you know, the strategy changes and we don't ship it or you spend a lot of time
+on something and then you realize it doesn't work.
+And so these fast feedback loops just prevented all of that.
+We didn't like spend a lot of time building something and then go, oh, that was wrong.
+We wasted that effort.
+And so just in everything that we did and we shipped a ton of stuff and we shipped a
+ton of stuff several times because we learned while we were building it, it was just really
+fulfilling to get that high speed feedback loop.
+And, you know, even if you had to rebuild it, you didn't waste hardly any time in each
+step.
+Mark, yeah, I think I've had several, you know, talked about a little bit about sort
+of like being more intentional and working together and finding like a good, a smooth
+transition and handover type of process and just working on that multidisciplinary team.
+The other thing, too, was like focusing too much, maybe on getting like not focusing too
+much on getting like the code perfect or like the how but really focusing on the what, if
+that makes sense.
+So, you know, being able to like what Aaron's saying, iterate quicker and just not spending
+a tremendous amount of time and making like the code perfect and taking advantage of like
+existing frameworks was another thing, right, is instead of reinventing the wheel, taking
+advantage of what's out there, best practices, you know, whether it's design systems or templates
+and just being able to like build with that more rapidly.
+Yeah.
+Angie?
+I was actually just going to go back to you, Luke, say thank you, played a critical role
+in really helping and encouraging the team to embrace openness.
+Yeah.
+That I think it was an aha moment for the entire team.
+It was a pivotal moment for the team to have, I think, a sense of relief and realizing that
+it's OK, we can do this.
+Yeah.
+We'd love to get your take and thoughts on why you thought it was important, why you
+pushed us and what we did to get there.
+Yeah.
+Yeah.
+I mean, I think like, you know, this gets into kind of like how we developed, how we
+designed and how we developed.
+And I remember Angie, you and I worked on a project, Code California, and we built it
+in the open.
+You know, I think two people in the world saw it.
+Maybe there was somebody I think we demoed that was a senior leader that was like, wow,
+this is amazing.
+The transparency and, you know, project management.
+But it was kind of under the radar.
+But it helped.
+You know, I think you understand what it meant to work in the open, but it also kind of gave
+cover for it wasn't super public, so it was safer.
+And you know, just being somebody who is a fan of open culture and it's kind of my default.
+I think my expectations for everybody else feeling, you know, comfortable.
+I didn't realize, you know, it's all being open, working in the open is relative.
+And you know, when you reached out to me, you asked like, look, I need a product designer,
+but what I really would like for you to do is help coach on working in the open.
+And you know, there were two aha moments related to that one.
+I remember y'all came to my house and we had dinner here.
+Well, not everybody, but several folks did.
+And I made a comment about we need to launch a webpage.
+We need to launch something by the end of the week.
+And everybody was like, what?
+And I said, you know, even if it's just one page.
+And everybody was like, okay, you know, like it wasn't a problem.
+So for me, that was sort of like, okay, this team is, you know, they're not, it's to Aaron's
+point, they're not messing around, right?
+Like they're going to be okay with shipping.
+And then the other thing was, you know, the open, right?
+And the story is, I know it, right?
+Like we put everything in the open.
+And then I remember getting a call from Angie, I think it was when I wasn't there and said,
+I need to talk to you.
+And I was like, what, you know, what's happened?
+This is, you know, what emergency has happened?
+And then you told me that we, you had every, all the repos had been put to private.
+You know, we had a conversation about you and I did.
+And then I think I was going, I went into the office the next morning, you know, because
+that was my day to go in.
+And I remember we all sat around the big table.
+It was, you know, we had our family meeting and we had a really good conversation about
+like working the open, what that means.
+And to everybody's credit, you know, it was just sort of like, okay, let's do it.
+And I know, you know, there were folks that it was just like something different, but
+to me, the aha moment and just sort of like working in the open, you know, which is something
+that we adopted as a principle when everybody was bought, like it was a very constructive
+conversation.
+It wasn't an easy conversation and there was definitely anxiety from certain people, different
+levels of anxiety.
+But I think like once everybody was like, okay, let's do this, we're going to do it.
+It just felt like it was an aha moment for me, like, okay, we can have these real tough
+conversations and we're going to work in the open.
+And so it was just sort of like, I mean, I think, you know, as we talk about like our
+development and design process, I think that conversation was, you know, an important conversation
+and I think it helped us how we worked and how we made decisions.
+And I don't know, like just in general, in the working and open, does anybody have any
+thoughts, or I know, Kimberly, you made some comments, but maybe you can expand on sort
+of where you were with that and how things evolved for you, but I would love to hear
+from folks on, you know, working in the open, how it started, how it went, how it's going,
+and just any, you know, issues around it.
+Kimberly, you want to?
+Okay.
+Basically, the state of California, all of our projects have been behind closed doors,
+you know, the code being kept secured as default.
+And so I remember when you mentioned default open, I just thought it was insane.
+And, you know, because that's what we've been doing.
+We've been doing, you know, what do you mean share your code, someone might find a problem
+with it.
+And that would be an issue, obviously.
+But you convinced me and then default open sort of became something I've been sort of
+pushing everywhere I go.
+It's definitely there are some things to think about, especially from a technical standpoint,
+making sure that you have good practices with regards to keeping your password secure, and
+it ends up being just good practices in general.
+But the result is your code, your processes being out there, the public looks at it.
+It's not you're not having all these vulnerabilities that are being exposed.
+You have people actually looking at it and potentially commenting on it.
+We did have one experience.
+I got to kind of talk about this in one of the presentations where one of our builds,
+we just had something not configured properly.
+And some random person from the public saw it on our repository and create a pull request
+with an update to it, describe what was going on.
+I looked at that as like, okay, this is an opportunity here.
+We're going to take what this person has found and go through the process of getting it included
+in the build and deploying it and sort of giving them credit.
+And so we were able to do that.
+But that kind of sold me on, get everything out there, and if there are problems, more
+people are willing to comment about that and make the fix and be part of the process.
+And therefore, you know you're doing it right.
+So going forward, yeah, default to open has sort of been the way to go.
+>> Yeah.
+>> Yeah, I think there was great fear and anxiety people were feeling, I think, like
+Carl said, about being open, right, the judgment for what people will say, and I still kind
+of giggle.
+I remember the first time we got a comment, you know, into we're like, what do we do with
+this?
+You know, what do we do?
+It's like respond to the person, right?
+>> Yeah.
+>> But it is something that I've carried with me.
+Now in every role that I take, I really push people to be open and transparent.
+So but yeah, it does still make me laugh sometimes.
+How we were so used to being closed off.
+>> Yeah.
+>> And you don't even realize it, I think, to me, you kind of just do your thing and
+just creating the open space like we talked about earlier.
+>> Yeah.
+>> It was a new way for people working, right?
+>> Yeah.
+>> Yeah.
+>> Aaron, any comments on open, working in the open?
+>> It was really cool when we carried that forward into the COVID project and did everything
+in the open there.
+>> Yeah.
+>> And Qatar had some cool services that were riding the data into (inaudible) and so people
+could just glance at the data and see the number change the data more easily with people
+outside of the government and it was extremely useful in that.
+>> When you plan on real quick, when you plan on default to open, then that sort of changes
+how you set things up so that your comments and your language that you use are more public
+friendly.
+If you do it from the beginning, it's much easier as opposed to trying to open up something
+that has had private work done.
+>> Yeah, that's a good point.
+Bart, anything?
+>> Yeah.
+Yeah.
+I think it also underlined how if we were sort of like under this mindset, right, when
+we had to like sort of get out of our bubble or our government box, right, endorse box,
+that really underlined or underscored how other digital teams across the state were
+probably doing the same and the issue of that interoperability and like we could do so much
+more.
+I remember one of the use cases was we were working with Caltrans, right, for like different
+events, right, on the road conditions and things like that and just like realizing we
+could build so much more, right, if they had exposed, like for example, the data that they
+were already having and making it available and just being even open inside of the state,
+right, between the different state entities and things like that and the need for such
+a framework.
+So yeah, it really, really underlined that point that for government, there's a lot of
+inefficiency in government.
+There's teams like all over the place reinventing the wheel almost, right?
+>> Yeah.
+Yeah, and kind of playing into the open, right, like we worked in GitHub, we had public repos,
+we had a project board, right?
+And I know like, especially for you, Kim, right, like, not only like, as you mentioned,
+like working in the open, but the tools, so you had to learn GitHub.
+And it's not easy, I mean, it's easier now, but then it was not super intuitive.
+We worked in open, but also in an agile framework.
+And that also, especially at that time, I mean, I think it was post healthcare.gov,
+so people were adopting agile, but still relatively new to government.
+Can you talk, Kim and Angie, can you talk about the agile project management, how we
+worked with respect to agile and any sort of challenges and how you overcame those?
+>> Well, I know for me, it was an incredible learning experience, because I hadn't really,
+as being actually a traditional project manager within the state, had, you know, we read about
+agile, we talk about agile, but the state really hadn't been doing what I now understand
+as the agile methodologies and the ceremonies and, you know, the weekly touchpoints or even
+for me, I remember just even learning, you know, the check in in the morning, you know,
+one to two minutes, like, here's my issue here, you know, those activities were something
+a new experience that really wasn't in our daily work that I was used to.
+And just how we track things or discuss things or how we move things around.
+So for me, it was a new experience to truly do what I would call today agile activities,
+creating the ceremonies, learning to sprint, learning to, you know, deploy, right?
+I think a lot of times we just iterate, even in the best project, we keep trying to get
+to this best thing instead of just shipping, I think is the word that's better that we
+would ship and move and be able to openly show something that wasn't done.
+I remember the first couple times, we're bringing in the executives that just talk to them and
+walk through what we're doing, transparently, that is not something that traditionally would
+happen, right?
+Yeah, you know, you'd have to have this polished product.
+And so really cool with those are amazing experiences.
+So I'll leave to Angie.
+I think Kim, you've covered it beautifully.
+I think something that I realized about that process, too, is because it was technically
+my first time also one of the product manager, and you realize you make it up as you go,
+like you build trust with the people that you have.
+And you follow your intuition, and you're going to learn from the process and delivering
+and you build trust with the right stakeholders to make sure that you have that support.
+And if you mess something up, you fix it, and then you move on.
+And I think about Alpha specifically, we were able to essentially do like three quick shipments,
+like we've shipped three times within that period of time and several products within
+each time.
+And I think what was important to me was, and we haven't quite talked about this and
+we'll probably lead into it in some moment is we're still capturing what the baseline
+was around how are we actually improving the service that we're assuming through like accessibility,
+readability, or performance, like what was the before and after, and what are we actually
+learning as a team and then being very vocal in communicating our assumptions and what
+we're learning in the process as we are in the actual iterative agile cycle.
+I think the retros and all the ceremonies were really, really helpful.
+I think that's also what helped about being in person is because we could quickly resolve
+things in time, like in real time, as opposed to having to schedule a meeting for us to
+talk through like problems and then some of those lines.
+So there was a lot of learning that took place during this process and being able to practice
+agile delivery, agile development with a team that was brand new team, multidisciplinary,
+but also hybrid was a challenge, but it was something that we clearly, we pulled it off
+really well.
+And I think because we built a really solid team.
+>> Yeah.
+So related to development, and I think similar to kind of open and being agile, it was also
+sort of an accessibility.
+Accessibility is obviously big in digital services, but I think that there was also
+kind of, everybody was kind of learning.
+I mean, even back then it was still kind of a newish thing to kind of really get your
+head around.
+And we talked a lot about accessibility and inclusion and California has a lot of different,
+is a very diverse population.
+So we definitely had a lot of conversations about that.
+Aaron, Art, others, can you talk about the work that we did around accessibility and
+how that fed into the development, the design development and just the work in general?
+>> What I noticed since this was my first job in government is I was just extremely
+impressed by the dedication of almost everybody I met to delivering highly accessible stuff.
+And there's a lot of barriers and different priorities that people are juggling.
+And so it doesn't always work out, but the desire is there from so many government employees
+that really want to make things work for everybody.
+And that's in contrast to my experience prior to that in the private sector where the work
+on accessibility stuff and you just get blocked and you have to go to legal and say we're
+exposed here, put this on the road now.
+But government employees just have this kind of selfless desire to put the work in to make
+it work for all the people in the state of California and everywhere.
+And so that was just really refreshing and awesome to see.
+And then in terms of what we were doing, we were building automated accessibility tests
+into our deployment pipelines.
+Performance, in my mind, is a huge aspect of accessibility because if someone has a
+device with a slower CPU, it's going to drive them crazy if their benefits portal takes
+60 seconds to load.
+And so we're making tech choices to make sure that things are fast.
+We're using web components instead of some heavy framework.
+We're putting the compute into the API so we don't have a huge client side dependency
+chain and Carter did some really cool stuff with translations.
+>> Yeah.
+Yeah, Carter, you want to talk about the translations?
+>> Oh, yeah.
+So we had part of the build process, we were using static site generation, which we continue
+to use at a lot of other projects.
+That's a huge improvement in performance.
+But we would actually put out translated versions of every page and we would have basically
+had a spreadsheet that had terms in English and then in Spanish, and we would translate
+those into all the other languages.
+We also discovered that if you start with Spanish as a source language, because it's
+more precise in its translation, you're going to have better results as opposed to using
+English.
+That was a huge discovery.
+So we would translate starting with Spanish, we had a couple of Spanish speakers on the
+team, they would translate everything to good Spanish and we would take that and use that
+to inform all the other translations for all the products.
+That is a huge win.
+But like Aaron was saying, I remember Aaron would always talk about how we need to make
+sure we're targeting the slowest, slowest boost to the minimum to make sure it works
+on whatever network they're using.
+And fortunately, everything you do to improve performance on the slowest mobile devices
+improves everything else.
+It makes the performance better for every other aspect of it.
+And all of our work to improve using the proper accessibility tag has now led to improved
+reading.
+So basically, whatever we figured out is assisted with the ability of AI scrapers to understand
+our content.
+So that's a huge win going forward.
+Yeah, I remember, can't remember who it was, another agency came in and gave a presentation
+on JAWS and showed the site in JAWS and it helped everybody kind of understand what accessibility
+was.
+And it wasn't just sort of fonts and colors, it was the structure at HTML.
+And I think that was like an aha moment for a lot of us and aligned us on accessibility.
+I think that was really helpful.
+Aaron, do you have anything on accessibility you want to add?
+Just to underscore what you just said, I think Angie got the Department of Rehabilitation
+to come in.
+And they weren't just showing screen readers, they were showing us all kinds of different
+tools where they would have to interact with voice, so many aspects to keep in mind when
+you're shipping stuff.
+That was really helpful, Angie.
+Yeah, I think that that was, I would say bringing them in and maybe it was, I can't remember
+when you brought them in, but the sooner you can bring somebody like that in after you
+ship something to kind of get everybody aligned and see, I would say the better, because I
+think it really helped everybody align around what accessibility meant and what content
+design meant and how those different devices work.
+Art, anything?
+Just underscoring the point of how aspects you wouldn't traditionally think about, like
+being blockers for accessibility or access, right?
+Whether it's performance, whether it's good content design, plain language, the way you
+do translations, like whatever it may be, it actually all plays an important role in
+overall experience, right?
+And just making things more accessible.
+So, yeah, that for me, that was like, traditionally, it's like, oh, yeah, let's make this accessible
+and add some alt text, but even like that's a whole science, right?
+Like there's the right way to do that and there's a bad way to do that, but there's
+just so many other factors, right, that play a role.
+Performance is another huge one, right?
+Compatibility with devices.
+It's easy to just pull up your latest iPhone and be like, oh, yeah, this works great, but
+like, well, not everyone enjoys a state of the art device.
+There's a bunch of people on different types of devices.
+Some people are maybe on a shared computer in the library or whatever that may be, right?
+So.
+Yeah.
+Aaron, you talked about, or Cardi or one of y'all talked about the components and building.
+Can you talk about kind of the technical approach that you were advocating, you took just generally,
+maybe sort of the stack, but also how you were thinking about delivering the components
+and things related to that, both iterative and making sure that you were moving fast
+and not breaking things, but still just kind of building and being and building fast and
+being intentional, but also kind of what was the, what's under the IT hood and maybe, Aaron,
+you and Carter can talk to that.
+Yeah.
+So, I mean, one of the things we did, we had the end to end tests built into the deploy
+pipeline along with the accessibility tests and we cut regressions when we changed code.
+And one thing that was really fun is we had these great presentations that were set up
+over sharing our techniques with everyone in the government.
+And after one of those, Chad had people huddled around his desk and he's demoing the end to
+end test showing how it's catching stuff for us and how to run them and how they can take
+this back to their departments and do something similar.
+And that was just a really cool moment of kind of sharing that little tidbit with people
+who just weren't aware of it before.
+Yeah.
+And the tech stack, we're trying to make it easy.
+We're not creating a production maintenance burden for ourselves.
+So we're using Lambdas for APIs, we're using static site generation.
+The static site generation, we took immediately into the COVID project and then they shut
+the state down.
+And then the traffic on our sites just went through the roof and everything was...
+We didn't have any kind of high server processing bills.
+Nothing went offline because a lot of that processing was done at the deploy time.
+And then I talked before about web components, lean front end, just to have a high performance
+site and yeah, what else Carter?
+Going to the .NET or sorry, going from what state service usually uses, which is .NET
+Microsoft to the Node.js JavaScript stack was a great jump because the skills, the JavaScript
+skills go from client to server.
+So that was an excellent choice and we've been using that going forward.
+That was certainly huge.
+Carter, did you want to say something about that?
+>> Yeah, just, I think like figuring out a framework and establishing some patterns that
+are reusable or components, right?
+Just this notion of building blocks.
+We started scratching at the surface of that.
+We didn't really quite get matured where we wanted to be, but it definitely at least made
+me realize that how useful frameworks are, how useful design systems can be, and different
+components that are reusable in different scenarios for more rapid prototyping.
+So that was definitely something I would have liked to work on, but we're working on it
+now.
+It's definitely a lot of projects that are an extension of this.
+>> The latest CA gov build has benefited tremendously from our research from Alpha.
+It is pretty fast because of the static site generation, a lot of the tools and techniques
+we use.
+So we're able to serve up some pretty fast pages, make it very accessible, all because
+of what we learned from Alpha.
+>> Amazing.
+>> Yeah, I mean, it's interesting that you guys also talk about how that impacted
+COVID, and we can get to that because the timing of the end of Alpha and the beginning
+of COVID was, I don't know if serendipitous is the right word, but it just sort of coincided
+at the same time.
+And a lot of that stuff from the project management to the technology implementation, it sounds
+like it influenced it a lot.
+And it would be good to get back to, we talked about successes and defining success.
+I think like understanding kind of from you, but everyone, what were the sort of key takeaways
+on the success, the things that made this project successful to you?
+And do you want to start and we can just sort of, everybody can kind of chime in.
+>> Yeah, I mean, I think the attributes that made this successful were we had sponsorship
+from the top, and the sponsorship enabled us to have their trust.
+So we could ask for the resources that we needed when we needed them, and most importantly,
+we were given discretion and trust to work together as a team to determine what we were
+going to be shipping.
+And I think that's incredibly important that if you're sponsoring anything like this, that
+you're able to give the team that you're empowering that trust for them to be able to come to
+you with potential solutions or even challenges so that you're just redefining the problem
+and solving for the right problems.
+I think that was one of the critical things.
+The second thing was really just literally having the team, right?
+Like I think the mix of skills that we were able to bring together, as well as the expertise
+that we had from the folks that had already been working on these issues for years, was
+critical, right?
+Like it takes a village, that was one of the mottos that we had on the wall, rather than
+just on your own and in a silo.
+I think we were very intentional in adopting principles, which I think would be like one
+of those factors.
+I would say that was critical to the success, that as you were defining what those principles
+are that enable how you work as a team and the products that you produce is critically
+important.
+For us, that was, as we've talked about, working on the open and accessible first is two key
+examples.
+Last but not least, just shipping things, literally just doing something.
+I think the most, my aha moment, the most exciting thing was when we actually just launched
+our hello world page and literally it was just a page.
+But I think it really practiced, it gave us like muscle memory for us to begin to work
+together at like shipping more often, more quickly and on harder things.
+This was alluded to earlier in the conversation, but I think had we not exercised this muscle
+as a team, I think we would have had a much harder time at them being tasked as a team
+to put together covid19.ca.gov and that response effort.
+We learned a lot from this experience and being able to apply those lessons learned,
+not just in the COVID response, but as Carter just mentioned too, like throughout other
+products that the state has delivered, has paid dividends and that shows that you have
+made an impact in some way and so if you're going to be building things like this, like
+make sure that what you're building is both iterative, but it also takes into account
+the ecosystem that you're building into so you're going to bring it along the way.
+Yeah, anybody else have any thoughts on critical factors that made this project a success,
+whether in the moment or as some of y'all have alluded to, the impact that it's had
+longer term?
+I'd like to comment.
+So I kind of define a successful project as a project we'd want to do again in the same
+way and certainly the alpha, the three months that we spent, I feel like there'd be value
+in even repeating this at this point because of what we were able to learn, but we did
+do a lot of work on setting up the team for in-person work which is something that's hugely
+important right now and unfortunately I believe that a lot of what we learned through that
+process was sort of lost in the years and I think as we're returning to work, I don't
+think we're taking what we learned from alpha and applying it so I guess I would like to
+see a do-over for that to see if we can get in-person work to be a little better now that
+we're all, at least state employers are required to work in person so I think in the next couple
+months we're going to see reverting back to old inefficient in-person work and we had
+it really figured out during alpha so that's going to, we learned the tech that came out,
+we have all sorts of best practices and ways to do projects that are great and have certainly
+carried forward but the in-person work I think we lost.
+I would say I think one of the first because we had the ability to bring yourself in, right?
+Bring in experts to assist, people weren't working in a position number or a position
+title, we were working together as a team, we weren't putting each other in boxes if
+we found a gap, one of us just figured out how to fill it so to me that's more that open
+that kind of free-flowing is missing, I would agree with Carter that a lot of that kind
+of team dynamics and being together is kind of at a loss right now so people are going
+to struggle, they're going to come back to a cubicle or four walls and not be able to
+think outside of the bigger picture so people let us do it, we said we need this person.
+I'll just add you can have all these different project frameworks, even agile, big A agile
+versus a small letter A agile and just being flexible and you can have the rituals but
+then just seeing like you know what, this isn't really working for this spring, let's
+change something, let's pivot where we need to make what we're doing work for that particular
+goal but I had the privilege of in fact right after this project ended I ended up being
+able to manage a team back at the Department of Technology and I had the privilege of almost
+doubling the team and establishing the states, one of the states first like UX teams or at
+least for that department right and I mean this project served as a blueprint for me
+to help establish and cultivate like an award-winning team and a lot of the work that we've been
+doing is yeah I mean I would say it's like directly correlated related to the success
+that we've had here so and then to quarters point yeah starting to kind of remember those
+lessons again as we're coming back full time and once again being a lot more intentional
+in how we work together that is going to also benefit us.
+Okay Aaron any thoughts from you?
+I like Andy's point about the velocity that was critical you know once we got going we
+started shipping tons of stuff I think we've gone for like 20 applications in a three-month
+period and you know and we rebuilt a lot of those you know several times when we were
+learning as we were building them so that was critical it was also so cool to have partners
+in the different agencies that were helping us understand you know what they really needed
+like people at the water board were hilarious like Greg and Rafael coming by and just explaining
+all the data but you know that was just so enlightening and helpful fun process.
+Yeah I would say like everybody like this this level there was not a lot of ego right
+I mean there were definitely certain people who had opinions or were anxious and sort
+of wanted to hold on to like a way of doing things or preconceived notions that they brought
+from their previous work but I think like the willingness to sort of let go of that
+and embrace something new I think was hugely critical and you know there were several folks
+in different areas that that did that and that were very effective and I think that
+was huge but I also think that a good project a great project is only as good as the project
+the product owner and I think Angie you know the the humility and the emotional talents
+intelligence that you had and have generally I think were hugely critical in managing kind
+of me but like all everybody and everything that was going on in such a short period of
+time especially me but but I think that those were to me like those are things that you
+know I think were hugely critical in a project like that.
+Anybody want to comment Art you want to comment on that?
+I was just saying you know managing contributors like you was was really awesome yeah I know
+yeah there was definitely you pushed us you pushed us as well Luca yeah there's yeah there's
+definitely a lot of work I would say you know if I can just like go ahead Art yeah I'll
+just add that like yeah having having a such a fresh perspective from people like you and
+pushing us right that was super awesome because we were being pushed in all different ways
+you know like pushing our understanding pushing how we work like just the whole thing was
+a really great experiment.
+Yeah you know it's I mean when it retrospecting it after you know it's just it's the the people
+dynamics is is fascinating so one of the things and I wish JP was here to join us we you know
+we shared the work early and often and Angie do you want to talk about you want to share
+like how we did that and I mean I can chime in as well but I think that you know there's
+working in the open and then there's the narrative in the open and I think like we did both of
+those and a lot of that like both of those were you know uncomfortable and different
+in their own right but Angie do you want to talk about like how we did that?
+Yeah I think that was a critical part of the approach to and our process both like in the
+sprint cycle but also what we shipped because in it capturing what we were learning our
+assumptions and then we were planning on prioritizing next in our sprint was a way for us to self
+organize around those shared goals to capture those assumptions so that we could also communicate
+them with a broader audience and blogging about it I think it also held us accountable
+to others beyond just ourselves and like our sponsors like I think there were at the time
+other digital service teams that were getting spun up that would read up on every blog post
+that we would have and they would take inspiration from that to then apply it to their teams
+which they think was really really awesome to see I think we would do our weekly done
+doing essentially that we embodied so at the end of every week JP and I would sit at that
+big table and basically talk through what did we do this week he would talk to all of
+you individually to get a specific like understanding and a take around how did you build this on
+the technical side but also like what about the stake stakeholder side so there was an
+intention around making sure that the voice of each of the team members was captured and
+what we were writing yeah and we would also again basically project the things that we
+were hoping to learn from our next sprint and what we actually have learned from the
+previous one so this was a process that I think really helped gel the team again align
+around those specific goals and be able to translate for the stakeholders or the project
+folks that wanted to follow along their progress but maybe didn't quite understand how to navigate
+github like it gave a translated version of the work that we were doing in a more consumable
+way so I think that that was also critical to to the success and the progress that we
+made through this endeavor yeah does anybody have any comments on kind of how we were communicating
+and how that might have been different or how that's different from you know previous
+work with government or even current work I can quickly mention that just the sense
+of accountability and just like putting yourself out there being vulnerable and and that and
+just being comfortable being comfortable feeling uncomfortable right yeah that was really it
+and but you know it's it's really whatever theory you may have it's really always going
+to be much more rewarding than you think and expect some something to remember I remember
+being nervous when we first were trying to craft what we were going to say and then towards
+the end it was kind of beautiful because every day it came easier and easier to talk about
+what we've done what we've accomplished even our failures yeah I think alpha was the first
+time to me that it was okay to fail and quickly pivot to something else you didn't have to
+just I will say with government work sometimes they just keep going even though they know
+they should change and so that exposure and being able to talk about when we've pivoted
+and made changes just made it easier and more comfortable for others to do that so I think
+it's that good precedent for future digital teams also experience on this so we JP wanted
+us to do to have like our own Twitter accounts and like a tweet about things and I I kind
+of resisted that I wasn't really I was thinking about the average state employee and do they
+really want to be an influencer when they're doing their development and they can still
+work in the open and let the code do the talking and so that was kind of my my what I thought
+if I was going to communicate to the rest of the state worker community what to do that
+made sense to me not good about that so I did a lot of tweeting at that time so obviously
+we would write the blog post and then we would share them through like Twitter and LinkedIn
+but primarily Twitter at the time and I remember one of the staffers from the legislature that
+like sits in the in the budget like committee literally tweeted but like I'm watching I
+have a screenshot of that picture so they were invested yeah you never know who's like
+following along and like if you read the name you wouldn't know that this was like a influential
+person I was following our work but it helps to share I think I gotta say it's shared accountability
+like in a line the team around we were working on and it also I think it was a different
+way of embodying our principle of working in the open and they can being radically transparent
+yeah yeah I mean I think that you know to that point right like you realize you get
+those bits of feedback of you know I'm watching you know you get you get those and it's encouraging
+right like it reinforces what you're doing is the right thing and I think you know when
+I first you know JP was comms right and when him and I first met to talk about like I have
+some ideas on work you know how we can be do comms and you know I think typical government
+communications right is very rigid guarded and you know formal and I just thought man
+this is going to be a tough conversation because JP is going to want to release up to a press
+release at the beginning and a press release at the end but you know we started talking
+about ideas around how could we be more you know do just like we were you know how could
+we ship light releases on comms and we started talking about the idea of like the done doing
+which is was fairly simple right and it was bullet points here's what we're here's what
+was done and bullet points and I think we linked to some in some cases we linked directly
+to the github issue so people could see what the issue was what the communications was
+when it opened when it closed and then the doing linked you know again to issues so it
+felt very you know referential so and in the context of the work and the comms and it felt
+like we were it was an embellishment and I think JP did an amazing job and helping us
+get into that flow and share that message out let's kind of wind down a little bit I
+know you mentioned that other folks are setting up digital services you know to varying degrees
+of success but this idea of alpha right is still an opportunity for whether you still
+whether you already have a digital service firm at a top level like a state agency or
+you want to do it within an agency you know this idea of like let's create an alpha and
+I think it would be interesting to hear from everyone you know if what would be your advice
+your recommendations on what you would do and what you wouldn't do when standing up
+an alpha so Kim you want to start what would I do well definitely leave behind the classifications
+and the structure and look for unique skill sets and gaps and putting people together
+government really leans to having people at certain levels and your level is really not
+important I think so that's a piece that I take with me now even when I'm working with
+teams now really leaving that I'm this classification this person behind and just taking their unique
+skills to build I personally have moved a lot of what I've learned from alpha I use
+today I'm using my agile principles running with a product team with a product director
+so I've tried to leverage every aspect that I took from being open and transparent trying
+to engage more with Californians and the users on that side so to me I think it was I think
+I think art touched on it and every aspect that I do now you know I'm still working towards
+a mission to deliver to California so I try to leverage every piece that I took as value
+from alpha I was incredibly impressed with like the ability of Kimberly and Angie to
+select projects that we could be successful on because you know sometimes it didn't work
+out I remember like Rebecca covered 15 feet of whiteboard with a float whether you had
+to pay taxes early seemed like she was being driven mad like so but sometimes you don't
+have you know a collaborative partner and there's so many things you have to deal with
+yeah in terms of finding something where you can actually be useful and so that was amazing
+you know what you pulled off there finding things that we contribute to yeah that's that's
+a good point picking the right projects Carter anything yeah I use and don'ts well certainly
+the one of the thing that makes alpha special is that we had the trust all the way up and
+then we basically didn't have to worry about executives meddling what we're doing it seemed
+like we were just doing things and they were like all right let's see what happens and
+that's pretty rare it's usually like the executive wants us okay that's what we're doing you
+don't really just for a moment you're doing user research and the products are generated
+from the research so that that's special so anybody going to do this it's like find a
+way to get as much trust as you can to do the work and then people will do the right
+thing based on what the reader says yeah ng anything on do's and don'ts don't overthink
+it do trust your team do build partnerships and bring people along don't over engineer
+do the don't doings and don't be mean just establish trust with the team I think to what
+Kim is saying earlier a culture that I think we see it in our approach was that we showed
+up share with our roles so we have been selected to do to apply in the experiment but we all
+knew like at the end of the day we're still like human and we each also does brought like
+different energy and enthusiasm and eagerness to want to learn and there were other skills
+that came into play and they were not necessarily tied back to your classification right like
+so I think it's important to just recognize the team that you have to answer your question
+my recommendation would be like you if you don't have a necessarily a dedicated team
+I would say dedicate time and empower a team to work on a select project that you're trying
+to like on time for a small dedicated period of time and give them permission and time
+and just not a blessing but literally give them the space to just ideate, iterate, troubleshoot
+and trust them to handle it and whenever you need to unblock them do that for them on their
+behalf to make sure that they have the resources and the time that they need to be successful
+I think what was made Alpha special was that we truly that was all our focus it was focusing
+on Alpha and I think for most digital service teams now and including like in California
+I think and just abroad is that we got cut up in the hot topic or priority of the moment
+and so that neglects time from actually focusing deeply and widely on like transformational
+innovation efforts and sprints that actually move the needle across the entire ecosystem
+and so if you have it within your ability to be able to create space dedicated space
+for a team and if even if it's not branded as like a full-time team but just a sprint
+team to focus on a particular issue I think and apply a lot of these principles I think
+you will see movement in that service or that problem you're trying to solve
+I would just say like I think you know obviously kind of a broken record but like you know
+do work in the open because you will learn about yourself you will it will be more fun
+and it's truly kind of connecting kind of public service in a new way that you know
+I think is important for civil society going forward so last question you know looking
+back at all of it what what surprised you the most about Alpha and how do you hope it
+will be remembered cardi you want to start well come to alpha it was surprising how we
+went in to do in-person work when we were really pivoting towards doing remote work
+at the time it was all about how many remote days we're gonna have etc this is all before
+coded and I was surprised I think it was Angie was trying to give us together and can play
+as well trying to get us to work in person and I was like this is a step backwards we
+should be working remote so there was a huge surprise that if it's done right if you have
+deliberate roles and you do what we did you can make in-person work and that was a big
+surprise to me that was my huge takeaway from that and I would love to see this kind of
+project happen again I think it's absolutely something that could be repeated and and have
+new successes yeah art I'll make a comment on last question as well just just really
+quickly that you know it's really easy to focus on like some a particular outcome or
+tangible results but I think treating projects like this is like a team culture and digital
+team culture project you're going to get a lot more out of it because all your projects
+moving forward will get exponentially better and then the team will once you change that
+culture the team can't go back to a less you know efficient way of working or anything
+like that so I think think of that is think of more of the soft outcomes if you will the
+team culture outcomes rather than a particular did you meet the deadline did you ship something
+that was just my point on that but yeah surprising yeah I mean I mean I think there's a lot of
+different learnings and and surprise surprises you know it I think one of the things that
+was a realization for me it was like you know it's a lot more difficult to deliver a digital
+service rather than I'm used to just publishing a lot of information and things but like how
+much harder there's like a really big sort of gap between putting down information and
+turning something into an actual digital service and how much more effort and partnerships
+that take it to go from just putting out information and building a digital service and how important
+partnerships are you know collaboration partnerships especially external stakeholders and and those
+digital service providers yeah that's probably yes Kimberly yeah I think I just echo a lot
+to what everybody else has said I think it was just amazing experience I think I've heard
+we're all would all open the door to doing it again and learning from it so I don't think
+it was surprising I think the big surprising thing I think back to is I think a lot of
+people thought oh they can't do that in 12 weeks you can't accomplish those kinds of
+goals or achieve these kind of processes in this short period of time and so I think to
+me it was surprising that we could easily iterate and and ship and deploy on a regular
+basis and so that was kind of an amazing experience it didn't take this long drawn out process
+so all right this was my first time working in government and I came in with this kind
+of naive expectation that government is all these resources and you know they're not doing
+it efficiently but you know it's actually full of heroic people doing a lot with you
+know less resources and you might be used to for a similar project in the private industry
+in a lot of cases and this was like seriously one of those and then this team carries that
+into you know a lot of subsequent projects and you know we were able to meet tons of
+other people throughout the state that are you know really doing a ton for the residents
+of California without a ton of resources and that was you know really really cool to see
+and be part of.
+Yeah and I think for me right like I had no expectation I thought it was just going to
+be a fun project you know hearing and seeing kind of bits of the work that we did still
+but like out there and like even like little things like I see the state using public sons
+which is something you know we wanted we implemented you know from day one and and even like the
+COVID stuff and the degree I think that like the narrative of of alpha was lost because
+of COVID and we you know everybody had to pivot to that so we lost kind of the the narrative
+that you know we're kind of doing now but I think this idea of like what a small project
+like alpha could do to help scale impact ripple impact across government is pretty powerful
+and I didn't expect that Angie I'll let you close us out.
+I'll just say that as Luke and I were preparing to talk to this this podcast I told them that
+it was it didn't feel right for me and for like for just us to like lead it like what
+made alpha special was the fact that we have the team and this is all of you right like
+and being able to capture the story through your own words and your like your memories
+and your your personal experience with it is really what was important in all of us
+for me and I hope that I know that this isn't there's so much more of an alpha that we could
+have said and we can't possibly capture in an hour and a half and like three segments
+but I hope that it is remembered by you all and like whoever listens to this that it is
+possible to try new things in a different way when you have a team you trust your team
+and you collectively tackle the problems together and that's of the culture and this approach
+that we were able to create together during that time that have now seeded in other efforts
+and initiatives that we can continue to build on that momentum and see that practice of
+working in the open and being accessible and making sure that that it's performant that
+we can continue to embody those practices across every other team that we may engage
+with and that they can like embrace it for themselves that's my hope and thank you everyone.
+Bye.

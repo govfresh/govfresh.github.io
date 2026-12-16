@@ -1,0 +1,243 @@
+Welcome to the GovFresh Podcast.
+Whether it's cultural or political, sometimes government isn't amenable to working with civic hackers.
+But as they say, hackers gonna hack.
+And designers and developers will always find a way to leverage their skills and passion
+to help fix something they see as broken.
+In this episode, citizen journalist and civic technologist Carlos Moreno
+shares his experiences and lessons learned civic hacking.
+Carlos talks about the dynamics of hacking when government isn't civic hacker friendly
+and how nonprofit organizations can be a better outlet for technologists who want to help.
+Carlos shares how civic hackers in Tulsa, Oklahoma shifted their focus from government to supporting local organizations.
+He also offers advice for how both can find and work best with one another for the greater good.
+I'd like to start off talking about your own personal civic hacking project,
+the Greenwood Mapping Project in your book, The Victory of Greenwood.
+Can you first start off talking about this work and why they're so important to you?
+So early in my career, I went to work for the Oklahoma Eagle,
+which is the oldest and the largest black newspaper in Oklahoma.
+And I was kind of dropped in the middle of Tulsa, not really knowing anyone and not having any family here.
+They really took me under their wing.
+And it was just super excellent to get to know the neighborhood, the community,
+obviously the editors and publishers of the newspaper and then and really get into some really deep,
+meaningful and important conversations about Greenwood and its history, including the 1921 race massacre.
+But even more importantly, what happened afterwards and the rebuilding of the neighborhood and just the amount of pride and the amount of accomplishments throughout the decades.
+And I kind of put all the research and and and learning that that I had done,
+including a lot of the stories that were kind of passed down to me from those elders back.
+This was back in the early 2000s. And I kind of put all that together during 2019.
+I started as it as a series of newspaper articles.
+And then when the pandemic hit in 2020 and we were all locked away for two years,
+I really kind of worked on just the book and doing more research and and published The Victory of Greenwood in 2021 on the centennial of the race massacre.
+And then kind of through all the digging and research and historical documents and stuff like that.
+A friend of mine, Jessica Shelton, shared that she'd been going through the 1910 1920 census for Tulsa County and mapping that historic census data.
+And, you know, having having volunteered for Code for America for several years.
+I immediately saw the kind of potential that having this data mapped out and and have it really through through an online map kind of tell the story of the neighborhood.
+It was just super important. We we did a little MVP of the of the online map in Mapbox using that digitized 1910 census data.
+And we we did a little talk at the Code for America summit in in 2021 in October.
+And it was just really great. The reception has been really great.
+And right now, I'm kind of in the phase where I'm kind of having conversations again with the neighborhood.
+A lot of the people that I had known are sadly not with us anymore.
+But kind of talking to some of the elders in the neighborhood now and some of the members of the community who are who are really working,
+especially entrepreneurs, really building up Greenwood again and and just kind of having new conversations about.
+What does Greenwood need to look like going forward and what can what can history tell us about about that future for Greenwood?
+What is what how can history educate us as well about kind of how to how to move forward?
+Thanks for sharing that it to me, it encapsulates a lot of the components of civic hacking and also you individually, it's sort of an amalgam of historical research,
+storytelling and journalism, designing and the, you know, the the technological component of civic hacking.
+So it's pretty amazing to see that project in its entirety and where you are, even where you are now with the MVP.
+So you identify as a designer and journalist, is that correct?
+So I'm actually going through a bit of a career change.
+OK. I have been a graphic designer for 25 years.
+My kind of first professional gig was at the Oklahoma Eagle all that time ago, and I'm really proud of what I've done in the graphic design world.
+And I am sort of hanging up Adobe Creative Cloud, if you will.
+And for you on. So I will be as of as of the beginning of October, I am joining a software development company called 9B here in Tulsa.
+And 9B provides a lot of data analysis and software development for nonprofit organizations.
+OK. And so I am kind of embarking on this new career as as a project manager, but also as a. I would say I don't know what to call this a a place based data consultant.
+Yeah, I don't know what the words are, but data around place, data around community and how does how does that data serve to to build communities up and and apply that same sort of kind of incremental improvement that we're all used to in the in the civic hacking world.
+And even in a lot of places in the design world, that sort of incremental improvement, that data, data driven policies and decision making.
+And how does that how we can how can we apply that to a neighborhood? How do we apply that to a community?
+Yeah. So, you know, in the context of your new role, but also, you know, I think once you're a designer, you're always a designer, once you're a journalist or a storyteller, you're always a storyteller.
+You know, in civic hacking, I think at least in the context of the work that that you've done and kind of the civic technology community, it's it's very much coding and developer and product, digital product focused.
+How how do you define civic hackers and what is the role that they play in civil society?
+Yeah, it's funny because growing up in Silicon Valley, hacker had a very specific connotation to it.
+I can remember hanging out with Brenton Marr and Steve Mix and getting onto BBS's and downloading stuff and Steve would be hacking into phones and Brenton would be, you know, working on how to, you know, maybe log into some website that we weren't supposed to log into or downloading some stuff that we weren't supposed to download.
+You know, so it's all very sort of teenagers being teenagers. Right. And to to have kind of grown up with that aesthetic, a sort of, you know, I mean, everybody everybody loves the movie Hackers, right.
+As kind of a capturing that that point in time in the 90s of that. And I think everybody still has that kind of mental picture of of that film. And, you know, that association with the word and the association with, you know, sort of maybe political activism or or breaking down systems in order to make a statement.
+And I think that, you know, when you when you fast forward and, you know, you're not you're not 16 anymore, you're 46.
+Yeah. The struggle for me is like, how do I remember that 16 year old and still respect and honor him? But how do I move and operate in this grown up world that we all have to live and operate in? So, you know, when I think of civic hacking, I still think that it's very much the DIY and the grassroots and taking the best parts of that and what it what it meant back then and what it still means.
+And learning how to move in spaces where those things aren't allowed, move it learning how to move in spaces where you might be criticized for being unprofessional.
+But moving in spaces where you can prove that you can get things done cheaper, faster, more effectively.
+By quote unquote, hacking the system. I think a lot of systems, governmental systems, bureaucratic systems, hierarchical systems are put into place to make people feel comfortable and not necessarily put in place to get things done and to be effective and especially not get things done for the people who need.
+You know, we can have ivory tower conversations and pontificate about homelessness or poverty or or the lack of broadband Internet or or the lack of any resources.
+And what are the things that can be done to break those siloed systems and encourage collaboration, encourage grassroots activity, encourage civic engagement?
+And I think the ways that you encourage civic engagement is you put that power back into the hands of the people and let them leverage it, let them let them go after the things that they want to go after.
+Let them access the things that they want and need to access.
+And so on that note, you were the founder, one of the founders and organizers of Code for Tulsa, and it would be great to hear you explain the political landscape of Tulsa and Oklahoma in general and how that shaped the relationship there between you civic hackers in general and the government and how you worked.
+In the context of that political landscape.
+It's a so I'll tell it through the story of one project or early on in Code for Tulsa's history, we we wanted like, you know, the idea was, what can we do that's fast? What can we do? That's a quick win for us. And what can we do that?
+That goes back to that sentiment, right, of having people access information or having people access resources that they that wouldn't have been accessible to them.
+And so back back in the day, Google was launching the Google transit data standard. And I can't remember the acronym, but it's it's the data standard for transit data. So it it's a standardization around routes and schedules using their mapping system.
+And at the time, I don't know if they still do it this way, but at the time, they had an API for Google transit data. And you could essentially you could set up your your your URL where where the transit data was being stored.
+And you would tell Google, the route and schedule data for Tulsa is at this URL, and come come here and get it and you can download it and integrates into Google Maps. So we asked and asked and asked and asked and begged and pleaded and tried to meet and tried to go to public meetings and town halls and all that stuff to get Google transit data.
+And they just kept saying, you know, nope. So we contacted one of the IT people and we're just like, dude, we're not trying to, you know, break anything. We just want this data. Can you just like download it onto a CD and we can mess with it this weekend?
+And, you know, then if we can't work with it, we won't work with it and you won't ever hear from us again. So he did he downloaded all the data onto a CD onto a DVD. That weekend over beer and a pizza, we were able to take the data and transform it into the format that was was the Google data transit format.
+And and we, we put it onto a URL.
+We went back to Tulsa Transit and we said, you know, that thing that we wanted to do, we've done. And all you have to do as Tulsa Transit is approve this URL so that Google knows that where this data is coming from is legit, that it's not just coming from some random people. It's actually coming from the transit authority.
+Right. And it took us three years for Tulsa Transit to make that approval.
+So what we finished in a weekend over a beer and a pizza.
+It took us three years to get that actually approved by the transit authority to become the official data stream for, you know, transit mapping.
+So so you go to Google Maps now and instead of clicking, you know, get get to this place with your car, you can say get to this place on a bus.
+So that was that was our sort of introduction into collaboration with government. And after that experience, it did two things.
+The first thing it did was sort of open our eyes to it didn't really matter whether we were being polite or impolite or whether we were dressing up in a suit and go into the city hall or where we were trying to.
+Pound on a podium at a town hall meeting that they that they weren't really interested in the kinds of things that we were interested in. Right. And the things that they were interested in, like KPIs for performance for such and such a department inside of city hall were not at all the things that we were interested in.
+Right. And so the first thing that we did was sort of, you know, OK, government government data. Got it. We're going to go and do our own thing.
+And the second thing that it helped us realize is that what the roles and responsibilities are in city hall aren't necessarily the things that are going to help people in communities the most.
+And what we found was that Oklahoma being primarily Republican state, the region being primarily a Republican region, Texas, Oklahoma, Arkansas, Kansas, Missouri, you know, the sort of middle of the country red state phenomenon.
+That the work that we were interested in alleviating poverty, improving access to resources, reducing reducing the jail population, helping people access their freedom.
+We really found that that work was being done in nonprofit sector. It was being done by nonprofit organizations. And so we we kind of pivoted and we were we were kind of the black sheep of the Code for America network there for a while.
+And in that most of most of the groups under Code for America were working directly hand in hand with local or county government.
+And we were doing neither of those. We were working with local nonprofits. And I think we, you know, I think we worked on some pretty awesome projects.
+And and I'd like to think we helped some folks.
+Yeah, I mean, it is interesting, you know, because I think that especially in the context of the brigades, right, it was it seemed like it was there were two dynamics, potential dynamics.
+One was governments play nice with civic hackers and to some degree and whether and then the other one was they just didn't play nice with them at all.
+And I think that the narrative that just looking on it from the outside, Code for America and the brigades really sort of tried to tell more of the former narrative.
+You know, this is how we're working together. This is positive. And there was a lot of, you know, sense that folks like you or or people who are in the dynamic that you were in were, you know, not cooperating or working in a way that wasn't productive and not really understanding that there was this other dynamic.
+And I think there's a lot of reasons why. And we can that's probably a whole nother podcast and why they, you know, why why that dynamic played out.
+But it is I think it is interesting in thinking about it from your perspective and that if government doesn't want to work with civic hackers and civic hackers are going to hack, you know, hackers going to hack.
+And so what do they do? Where do they go? You're not going to stop them from doing it. They're just going to figure out a different place.
+And it's interesting, I think, probably in a lot of the areas that you talk about, nonprofits make up the differential in public services more so than in other places that are more progressive.
+And so it does make sense that civic hackers would, if they were looking at the landscape and wanted to contribute, they would turn to the nonprofit sector and say, hey, how can I help?
+And I think that the challenge then becomes, you know, there's still the cultural dynamic between hackers and an institution that is not hacker oriented, whether it's government or nonprofits.
+So I guess in your context and working, you know, you're a hacker, you're hackers and you started working with nonprofits. If I'm a civic hacker, what do I need to know as far as nonprofits and what tech skills or tech-ish skills nonprofits need?
+From like development to developing code to something that may be trivial to somebody like you, like what does a civic hacker need to know about how nonprofit organizations work and what tech skills they need?
+In some ways, I think the nonprofit world is much more receptive to civic hackers or citizen hackers. Like you mentioned my journalism. I'm a citizen journalist. I didn't go to journalism school. I don't have a degree in communications.
+I didn't intern at a broadcasting network or anything like that. I did one audition. They liked my voice on the radio. And the next week I was writing stories.
+So I think in that same sense, what attracts civic hackers, citizen hackers is the same thing that attracts citizen journalists. You have something to say. You're frustrated about the way the world is working and you want to make a difference. You want to make a change.
+And sometimes making that change through an institution like a university, like a local government, like a giant bureaucracy, you're in it for the long haul. Like I said, it took us three years to get that project approved by the Transit Authority.
+Another project that we worked on early on, we had a hackathon, but we had a hackathon and we brought in local nonprofits. So instead of us presenting, we had the nonprofits present.
+And one of the nonprofits that presented at that really early hackathon was the local food bank. And they presented, "This is who we are. This is what we do. This is the food that we provide. Here's some information about who we provide this for and where food comes from."
+And just kind of some awareness about who they were, about who they are. And then they were saying, "You know what? We don't really understand all this data and all this technology stuff, but we're having a heck of a time and spending a lot of resources coordinating our volunteers."
+And we said, "Oh, yeah, tell us more about that." Well, we have this notebook. Oh, like a Chromebook? No, we have a notebook. Oh, you mean like a notebook app on your Mac? No, no, we have a notebook.
+And we have post-it notes. And that's how we coordinate volunteers. And we went, "Oh, well, you can do that on it." This was 10 years ago. Calendly was not a thing.
+And so we were like, "Oh, you could use a spreadsheet." And they said, "Oh, we could use a what?" And yeah, so we spent the rest of that afternoon creating spreadsheet templates for them to be able to coordinate volunteers more efficiently.
+And they were like, "Oh, this is amazing. We can do this much faster now." And I bet you that there's much more amazing, wonderful technology that you could use as a volunteer coordination platform, but it's that kind of thing.
+And I think that nonprofits, they're so strapped for cash, for resources. And every nonprofit will tell you that they wear 10 hats. There's no such thing as like this role and that role and nobody ever, you know, everyone in a nonprofit always is doing 10 different jobs.
+And so in that environment, they don't have any time to research the latest, greatest technologies. They don't have any time to build platforms and build in a more efficient system to do what they're doing.
+So I think that a hacker in this space, again, want to make a difference, want to do something, want to have an impact, want to, you know, maybe even be a little bit disruptive of the status quo.
+I think that there is a lot of really great opportunity to do that in the nonprofit world because you've got kind of a receptive audience there.
+You've got folks who are really trying to do the hard work on the ground, boots on the ground, helping people.
+We built an emergency response system where FEMA could just efficiently kind of look at a map on a mobile app and find, you know, here are the houses where folks need help.
+You know, and again, this is like this might have even either been the summer either before or after Katrina when there was some really bad tornado activity here in Oklahoma.
+And the way, you know, that first responders were going out, finding out where needs were, it was just kind of like door to door.
+And we were like, hey, we can we can maybe do this a little bit more efficiently using an app.
+And it wasn't necessarily that, you know, the fire department approved this or City Hall approved that or the county or FEMA or anybody was just like the people who were boots on the ground doing that work.
+Let's give them the tools that they need.
+We did a we did a kind of a citizen science project where we hooked up these hooked up these different meters to like an Arduino.
+And we were measuring water quality in Crow Creek, which is just this little creek that runs through a lot of different like it runs through the University of Tulsa and one of the big museums here, Philbrook Museum.
+And so we're just kind of like dipping these things in the water and like, what what is this water safe?
+You know what? What's what's in this water? We don't know.
+And it was this it was this nonprofit called Save Our Streams and they were kind of noticing what we were doing and they're like, let's teach you a little bit more about water quality and the things that we measure.
+OK, so we learned a lot from them.
+And and we it was this kind of cool little collaboration where we could say if if you could raise some money, then wouldn't this be a cool little student project to to measure water, water quality and the amount of pesticides and the amount of fertilizers that are being kind of, you know, sprayed all over people's lawns that get dumped into this creek and have the students talk about, you know, if this is what happens to the water quality.
+When summer comes around and everybody's putting fertilizers and pesticides on their lawn.
+So, yeah, it's just kind of that. What are what are what are the citizen driven things that are going on?
+Yeah, I think it's it's a testament, you know, that anecdote about the nonprofit, the food bank sharing their needs in a physical, in real life event, I think is a testament to the need for hackathons and or hackathon like events, you know,
+unconferences, because I think that it gives people space to really have conversations that can't be had in a formalized environment or, you know, a volunteer, maybe a volunteer environment where you're showing up and they're saying, do this or do this.
+It's more of a here's our problem. And you can kind of talk through those things as opposed to just somebody handing you a shovel and saying, go get to work.
+Or as a hacker, you know, you just assume, make assumptions and start building things without fully listening to the problem and then going, OK, I'm going to apply what I know to what I just learned and build something.
+And I think that it's a testament to the importance of local hackathons or meetups or unconferences to bridge that that dialogue, you know, that dialogue that really will help can help hackers and nonprofits understand each other and where they're coming from and how they can work together.
+So I think, you know, the importance of of that in real life convening, you know, it would be great. I think Covid kind of interrupted that.
+But hopefully we start to see the emergence of more of that again, because I think, you know, the magic of the hackathon is to me like none other.
+You know, when it comes to connecting people and really understanding the problems and then applying the design of the technology solutions to them.
+Yeah, there's a there's a nonprofit based in Philly, Next City, and whenever they have their annual conference, they'll go to a different city. My favorite one was a mall trail, but they'll go to a city, they'll pre-conference, they'll loop in the local government, they'll loop in local nonprofits, they'll loop in some local stakeholders.
+And the whole then the whole conference is you get to the city, you learn about kind of what's going on, you learn about some needs and you're sort of thinking and and and and networking and communicating with all your other fellow urbanist activist place making that that kind of those kind of buzzwords.
+Whole different, whole different glossary of buzzwords, right? In the urban urbanist kind of nerd crew.
+But yeah, so so and then at the end of the conference, you're presenting ideas that are going to have an impact in that place.
+And so I think that's a really awesome format. There was a Next City event that we put together in La Crosse, Wisconsin.
+And the whole thing was exactly that. It was like coming in, touring this little neighborhood of downtown La Crosse, talking with store owners, talking with teachers, talking with community leaders.
+And like what what does this neighborhood need? What can we do in this place? What can we do in that abandoned building? What can we do in this empty parking lot?
+And then by the end of the weekend, we had this big giant street party and this presentation about here's what we heard from the community about what the community wants.
+Let's start putting the resources together that the neighbors have to make these things happen.
+And look how we can put together a community gathering, all sort of grassroots with local music, local food, local, you know, just ideas and entrepreneurship and put it all together in a short amount of time and have it, you know, and just kind of see right away how this is going to help folks.
+Yeah, like I said, I mean, I hope that there's more of that. I think having, you know, a recurring schedule, a recurring date on the calendar for those things and communities, I think would be hugely beneficial monthly or every other month, something that kind of keeps that momentum going in that sense of engagement.
+And I think also giving hackers and nonprofits an understood place to where they can turn to connect with one another, as opposed to just sort of like being randomly out on the Internet.
+Yeah, I think, you know, even something at the library would be super awesome.
+And that would be ideal, right?
+Yeah, yeah.
+So on the flip side, right, there, you know, the nonprofits who aren't necessarily technically savvy, but they obviously need technology help.
+How, I guess the first thing is, what would you say that nonprofits need to know about civic hackers?
+That hackers are not scary people.
+But yeah, I think that, you know, thinking back to the times where we have kind of invited folks into our space to speak or to present or to collaborate, it's really been kind of getting to know one another on a personal level.
+I invited a friend of mine, Jill Webb, who at the time was a public defender.
+And just kind of, you know, I knew about her struggles, that she had this giant caseload as a public defender.
+And, you know, a little bit on a personal level, like what she was going through, and then, you know, inviting her in to talk about that. And I think that's an important piece of it, too, is the invitation, the relationship building, the empathy, right?
+She came in to one of those first meetings and started talking about, you know, I've got this giant caseload, I'm trying to help this person, this person, this person.
+A lot of these folks are people of color, a lot of these folks are innocent, a lot of these folks are trapped in this criminal justice system and they don't deserve to be.
+But this is what happens and how can I, as a public defender, serve my clients better? How can I help them get to court?
+How can I help them understand the things that they need to do to get through this system that we all know is unfair, we all know is unjust, but they've got to show up to court and they've got to do A, B, and C, right?
+And so we were talking, we were talking, we were talking, and that's the other thing, I think, is both civic hackers and nonprofits kind of giving that enough room and enough space.
+You may not solve everything in one conversation, and in fact, probably not gonna, but over that series of conversations and meetings, just kind of really getting to understand some of the issues and then going, you know what?
+There's this thing called Twilio and it can send text messages back and forth and you can kind of set it up a little bit like a chat system, a little.
+Can that help you? Can we try to automate the process of sending people reminders about their court case? Because you get reminders about your dentist appointment and your nail appointment and you're having to take your cat to the vet.
+So why couldn't you get reminders about your court date so that you can remember to be prepared, be prepared to read the documents and kind of make sure you have a ride and all that kind of stuff.
+And she says, yeah, let's try it out. Let's see if it works.
+We created CourtBot off of a fork from a fellowship program in Atlanta, an early Code for America fellowship program in Atlanta that was kind of doing the same thing.
+And CourtBot has been through maybe six or seven iterations between those early ideas and today, and today it's run on Lex and Lambda.
+That's amazing.
+And we turned it out to be this fully fleshed out chat system and we kind of turned it over to the University of Tulsa School of Law and the concept for it now is to, yes, be the sort of reminder system, but also kind of like how can we help people walk through the steps that they need to take in their case.
+And now that we have kind of more sophisticated chat and AI tools, we can really build that out and make it a robust tool that kind of holds someone's hand through the process.
+And so I guess to answer your question, having conversations, building relationships, knowing that civic hackers want the same thing.
+They want to disrupt the status quo. They want to do that in order to do good in the world.
+And I think it could be those could be really great partnerships.
+And how do you recommend nonprofits connecting or recruiting civic hackers?
+Yeah, try to find a local Code for America brigade, try to find a local coding school.
+Is there a local coding school where our coding boot camp where students are coming out and they have got some tech skills under their belt at that point, but they're probably needing a project or two to add to their resume before they go out and get that junior developer job.
+Right. And so it could be that could be a really good or even our local a local trade school like a vote tech here.
+It's Tulsa Tech, a local community college that has an IT program or a programming, some programming classes.
+Yeah, just kind of find find where where programmers have got the skills, but they may need some they may need a project or two on their resume to really enter in the job market.
+You know, I've always had luck there and in places where there isn't sort of this like, you know, places that may not be Chicago that has an entire civic hacker ecosystem kind of thing.
+Being able to go to to those more student oriented spaces might be a good place.
+Yeah, and on the flip of that, what is what do you recommend to civic hackers and how they can be proactive and offering up their services to the local organizations?
+The question for civic hackers is where is the change that you're wanting to see?
+Where where is that being made? So so maybe your any food, food security is a big issue for you.
+Maybe maybe you're maybe you're upset about the rate of homelessness.
+Maybe you're upset about the rate of poverty. Maybe you're upset about the rate of incarceration.
+There's certainly a lot of things to be upset about but and and and to turn that around.
+There's a lot of good in the world. So there's a lot of good people doing good work again in in the grassroots.
+So find the cause that most speaks to you.
+And then find the not, you know, it's kind of the Mr. Rogers thing, like who who who are the people who are helping?
+And hang out with them and build relationships with them and build friendships with them.
+And then, you know, what are the struggles that they're having?
+They're trying to be out here in the community doing good work.
+Where are they running into roadblocks where they can't continue to do the good work that they're doing?
+And it could be something like, you know, it doesn't necessarily have to be like sort of responding to tragedy kind of thing.
+Who's who's planting trees in your neighborhood, in your community?
+Who's who's teaching kids after school? Who's who's doing some really inspiring stuff?
+And how do you how do you help and support that work? And just how do you see it?
+How do you see that grow?
+Yeah, I think that's a great point, right? It's you can you can hack on anything, right? Like there's an there's an endless number of projects that somebody could throw at you as a developer, designer, technologist.
+And you could, you know, it's a whack-a-mole pursuit.
+But if you as a as an individual, if you start with something that you're more passionate about,
+you're also going to just likely make Connect Dots better because you're going to have more of an interest and an investment in it as opposed to just going,
+all right, let me build this website for you without like having a deeper connection to it.
+It's just going to be OK when, you know, if you have that underlying commitment or passion,
+you're going to really connect the dots and it's going to be a much more service oriented in its approach because you really care.
+So I guess the last thing kind of circling back kind of to the beginning, if you're a government
+and you're skeptical of civic hacking and civic hackers, what sort of to win them over, what's your what's your advice to them?
+You know, yeah, I think that sometimes institutions like City Hall or a chamber of commerce, you know, kind of a place.
+Tends to have this sort of institutional like, OK, the things that we're doing are this is the way we've always done it.
+And, you know, I think I think sort of realizing or taking a look at the at the kind of processes and procedures that are in place.
+Where are the things that could use some more grassroots kind of creativity and energy?
+Where are the things that a little bit of grassroots, you know, folks rolling up their sleeves and getting some work done could really help out?
+And I think that's where the sort of partnerships and relationships are going to be the most fruitful, if you will.
+We were going through a lot of changes as a city, building out new infrastructure, roads, sidewalks, you know,
+redoing some sewer and water infrastructure and all that kind of stuff, building out new buildings in the downtown area.
+And sort of everybody kind of forgot that, like, oh, there were trees here that we chopped down and nobody bothered to plant them again.
+And so I there was this sort of effort and there is a nonprofit here called Up With Trees, which is kind of cool.
+And there was an effort at one point to kind of let's create a map.
+And I think The New York Times actually had an article out that's not too long ago.
+Let's build a map of like some of the hottest parts in the city.
+And then those are the areas where we need to build trees, where we need to plant trees to sort of, you know, cool down those, provide shade, you know, those kinds of things.
+And so a project like that, I think, would be ripe for a good relationship with some civic hackers that can say like, oh, I know how to, you know, I know how to manipulate a mapping platform in this way.
+And, you know, you get you get a few people to put a few geo markers around and record the temperature in that place.
+And all of a sudden you've got a map that you can say like, oh, well, you know, we have plenty of trees in this part of town, but could maybe use some more in that part of town.
+I think that that was, you know, find the areas where you could see some really good fruits out of civic engagement, civic feedback. What are the what are the voters telling you that they want?
+I think those kind of projects can be really excellent candidates for collaborations with local government.
+Thank you for listening to this episode of the GovFresh podcast. Visit the GovFresh podcast online at podcast.govfresh.com.

@@ -1,0 +1,173 @@
+{
+  "about": "Raw speech-to-text of GovFresh Podcast audio, made locally. Not edited. Cleaned versions go in _data/transcripts/<audio name>.yml.",
+  "files": [
+    {
+      "file": "raw/tgwn-6.txt",
+      "episode": "_podcast/2019-06-19-how-government-can-make-public-budgeting-more-participatory.md",
+      "duration": "35:58",
+      "source": "https://github.com/govfresh/podcast-archive/blob/main/assets/audio/tgwn-6.mp3",
+      "source_commit": "233415ba6885bfb2abfd275ffc3f63714119fae5",
+      "date": "2026-12-16",
+      "tool": "whisper.cpp 1.9.6 (c331e9c), built from source for Apple silicon with Metal",
+      "model": "ggml-medium.en.bin (sha1 8c30f0e44ce9560643ebd10bbe50cd20eafd3723)",
+      "command": "whisper-cli -m ggml-medium.en.bin -f <16 kHz mono wav> -t 8 -l en -otxt",
+      "source_sha256": "c4c6372ae854cc16a682859fd33b72e4e9b10956140c07b3ddfbbf5c12687e99"
+    },
+    {
+      "file": "raw/tgwn-2.txt",
+      "episode": "_podcast/2019-07-19-how-we-can-bring-more-diversity-into-elected-office.md",
+      "duration": "29:14",
+      "source": "https://github.com/govfresh/podcast-archive/blob/main/assets/audio/tgwn-2.mp3",
+      "source_commit": "233415ba6885bfb2abfd275ffc3f63714119fae5",
+      "date": "2026-12-16",
+      "tool": "whisper.cpp 1.9.6 (c331e9c), built from source for Apple silicon with Metal",
+      "model": "ggml-medium.en.bin (sha1 8c30f0e44ce9560643ebd10bbe50cd20eafd3723)",
+      "command": "whisper-cli -m ggml-medium.en.bin -f <16 kHz mono wav> -t 8 -l en -otxt",
+      "source_sha256": "ff548b1c2322cc7714e9d9f68f57f8b4877fa36f3a2e5f67088a154e58d2a981"
+    },
+    {
+      "file": "raw/tgwn-3.txt",
+      "episode": "_podcast/2019-08-14-how-we-can-code-a-better-government.md",
+      "duration": "44:45",
+      "source": "https://github.com/govfresh/podcast-archive/blob/main/assets/audio/tgwn-3.mp3",
+      "source_commit": "233415ba6885bfb2abfd275ffc3f63714119fae5",
+      "date": "2026-12-16",
+      "tool": "whisper.cpp 1.9.6 (c331e9c), built from source for Apple silicon with Metal",
+      "model": "ggml-medium.en.bin (sha1 8c30f0e44ce9560643ebd10bbe50cd20eafd3723)",
+      "command": "whisper-cli -m ggml-medium.en.bin -f <16 kHz mono wav> -t 8 -l en -otxt",
+      "source_sha256": "f3b34d802787d56f9cf88bd122781e9f200bce7bdc000c51f0af7ddec132ea67"
+    },
+    {
+      "file": "raw/tgwn-4.txt",
+      "episode": "_podcast/2019-10-07-how-government-can-find-its-purpose.md",
+      "duration": "51:21",
+      "source": "https://github.com/govfresh/podcast-archive/blob/main/assets/audio/tgwn-4.mp3",
+      "source_commit": "233415ba6885bfb2abfd275ffc3f63714119fae5",
+      "date": "2026-12-16",
+      "tool": "whisper.cpp 1.9.6 (c331e9c), built from source for Apple silicon with Metal",
+      "model": "ggml-medium.en.bin (sha1 8c30f0e44ce9560643ebd10bbe50cd20eafd3723)",
+      "command": "whisper-cli -m ggml-medium.en.bin -f <16 kHz mono wav> -t 8 -l en -otxt",
+      "source_sha256": "ad097a80da6f49993e3d339359546c4794e5ec7badb8941a441b99be106ae651"
+    },
+    {
+      "file": "raw/tgwn-5.txt",
+      "episode": "_podcast/2020-07-29-how-government-can-support-climate-action.md",
+      "duration": "57:04",
+      "source": "https://github.com/govfresh/podcast-archive/blob/main/assets/audio/tgwn-5.mp3",
+      "source_commit": "233415ba6885bfb2abfd275ffc3f63714119fae5",
+      "date": "2026-12-16",
+      "tool": "whisper.cpp 1.9.6 (c331e9c), built from source for Apple silicon with Metal",
+      "model": "ggml-medium.en.bin (sha1 8c30f0e44ce9560643ebd10bbe50cd20eafd3723)",
+      "command": "whisper-cli -m ggml-medium.en.bin -f <16 kHz mono wav> -t 8 -l en -otxt",
+      "source_sha256": "99e1c0e69a89c5d8c87efdbce23c80626fc41d9a6a07471a3c8e87e373027c7e"
+    },
+    {
+      "file": "raw/tgwn-1.txt",
+      "episode": "_podcast/2020-08-05-how-government-can-secure-us-in-the-internet-era.md",
+      "duration": "35:58",
+      "source": "https://github.com/govfresh/podcast-archive/blob/main/assets/audio/tgwn-1.mp3",
+      "source_commit": "233415ba6885bfb2abfd275ffc3f63714119fae5",
+      "date": "2026-12-16",
+      "tool": "whisper.cpp 1.9.6 (c331e9c), built from source for Apple silicon with Metal",
+      "model": "ggml-medium.en.bin (sha1 8c30f0e44ce9560643ebd10bbe50cd20eafd3723)",
+      "command": "whisper-cli -m ggml-medium.en.bin -f <16 kHz mono wav> -t 8 -l en -otxt",
+      "source_sha256": "a6bee618f0237388eeb589865b14631ee04913d2d83d06ca6685916ae5ef0e2b"
+    },
+    {
+      "file": "raw/tgwn-7.txt",
+      "episode": "_podcast/2021-01-31-how-government-can-design-a-human-centered-social-safety-net.md",
+      "duration": "28:56",
+      "source": "https://github.com/govfresh/podcast-archive/blob/main/assets/audio/tgwn-7.mp3",
+      "source_commit": "233415ba6885bfb2abfd275ffc3f63714119fae5",
+      "date": "2026-12-16",
+      "tool": "whisper.cpp 1.9.6 (c331e9c), built from source for Apple silicon with Metal",
+      "model": "ggml-medium.en.bin (sha1 8c30f0e44ce9560643ebd10bbe50cd20eafd3723)",
+      "command": "whisper-cli -m ggml-medium.en.bin -f <16 kHz mono wav> -t 8 -l en -otxt",
+      "source_sha256": "539cceced5137d4ad868ac07076abbd833f55f7c5677b56c652cc49a9ac50e6c"
+    },
+    {
+      "file": "raw/tgwn-8.txt",
+      "episode": "_podcast/2021-12-20-how-government-can-bring-mindfulness-to-law-enforcement.md",
+      "duration": "56:02",
+      "source": "https://github.com/govfresh/podcast-archive/blob/main/assets/audio/tgwn-8.mp3",
+      "source_commit": "233415ba6885bfb2abfd275ffc3f63714119fae5",
+      "date": "2026-12-16",
+      "tool": "whisper.cpp 1.9.6 (c331e9c), built from source for Apple silicon with Metal",
+      "model": "ggml-medium.en.bin (sha1 8c30f0e44ce9560643ebd10bbe50cd20eafd3723)",
+      "command": "whisper-cli -m ggml-medium.en.bin -f <16 kHz mono wav> -t 8 -l en -otxt",
+      "source_sha256": "71c5c31478087fdba4c5d18dccc1c37040696744704cd4fa9eb6f6b04f28e17b"
+    },
+    {
+      "file": "raw/tgwn-9.txt",
+      "episode": "_podcast/2023-08-28-civic-hacking-steve-spiker.md",
+      "duration": "01:02:57",
+      "source": "https://github.com/govfresh/podcast-archive/blob/main/assets/audio/tgwn-9.mp3",
+      "source_commit": "233415ba6885bfb2abfd275ffc3f63714119fae5",
+      "date": "2026-12-16",
+      "tool": "whisper.cpp 1.9.6 (c331e9c), built from source for Apple silicon with Metal",
+      "model": "ggml-medium.en.bin (sha1 8c30f0e44ce9560643ebd10bbe50cd20eafd3723)",
+      "command": "whisper-cli -m ggml-medium.en.bin -f <16 kHz mono wav> -t 8 -l en -otxt",
+      "source_sha256": "fbc4b59102b5ce3e7bd70820fa3dd57a7fcf098e246f701ab07977c185b0595c"
+    },
+    {
+      "file": "raw/govfresh-podcast-10.txt",
+      "episode": "_podcast/2023-10-09-civic-hacking-carlos-moreno.md",
+      "duration": "46:25",
+      "source": "https://github.com/govfresh/podcast-archive/blob/main/assets/audio/govfresh-podcast-10.mp3",
+      "source_commit": "233415ba6885bfb2abfd275ffc3f63714119fae5",
+      "date": "2026-12-16",
+      "tool": "whisper.cpp 1.9.6 (c331e9c), built from source for Apple silicon with Metal",
+      "model": "ggml-medium.en.bin (sha1 8c30f0e44ce9560643ebd10bbe50cd20eafd3723)",
+      "command": "whisper-cli -m ggml-medium.en.bin -f <16 kHz mono wav> -t 8 -l en -otxt",
+      "source_sha256": "53fd4bf422fd650a7d1cf9e839c2295efed66d737bcbe71270a4c084b6aa77e5"
+    },
+    {
+      "file": "raw/govfresh-podcast-11.txt",
+      "episode": "_podcast/2025-04-02-california-alpha-part-1.md",
+      "duration": "31:38",
+      "source": "https://github.com/govfresh/podcast-archive/blob/main/assets/audio/govfresh-podcast-11.mp3",
+      "source_commit": "233415ba6885bfb2abfd275ffc3f63714119fae5",
+      "date": "2026-12-16",
+      "tool": "whisper.cpp 1.9.6 (c331e9c), built from source for Apple silicon with Metal",
+      "model": "ggml-medium.en.bin (sha1 8c30f0e44ce9560643ebd10bbe50cd20eafd3723)",
+      "command": "whisper-cli -m ggml-medium.en.bin -f <16 kHz mono wav> -t 8 -l en -otxt",
+      "source_sha256": "7229358a6a348dedea48109846853148d186c55c726f03941fafc91ce4d380bf"
+    },
+    {
+      "file": "raw/govfresh-podcast-12.txt",
+      "episode": "_podcast/2025-04-16-government-pdfs.md",
+      "duration": "35:21",
+      "source": "https://github.com/govfresh/podcast-archive/blob/main/assets/audio/govfresh-podcast-12.mp3",
+      "source_commit": "233415ba6885bfb2abfd275ffc3f63714119fae5",
+      "date": "2026-12-16",
+      "tool": "whisper.cpp 1.9.6 (c331e9c), built from source for Apple silicon with Metal",
+      "model": "ggml-medium.en.bin (sha1 8c30f0e44ce9560643ebd10bbe50cd20eafd3723)",
+      "command": "whisper-cli -m ggml-medium.en.bin -f <16 kHz mono wav> -t 8 -l en -otxt",
+      "source_sha256": "c241e56424530679f64965536d6d81cb026e329dfc8ee68a60cd454b9d9b8999"
+    },
+    {
+      "file": "raw/govfresh-podcast-13.txt",
+      "episode": "_podcast/2025-05-28-hack-to-the-future-with-emily-crose.md",
+      "duration": "51:39",
+      "source": "https://github.com/govfresh/podcast-archive/blob/main/assets/audio/govfresh-podcast-13.mp3",
+      "source_commit": "233415ba6885bfb2abfd275ffc3f63714119fae5",
+      "date": "2026-12-15",
+      "tool": "whisper.cpp 1.9.6 (c331e9c), built from source for Apple silicon with Metal",
+      "model": "ggml-medium.en.bin (sha1 8c30f0e44ce9560643ebd10bbe50cd20eafd3723)",
+      "command": "whisper-cli -m ggml-medium.en.bin -f <16 kHz mono wav> -t 8 -l en -otxt",
+      "source_sha256": "aa86adf1d2d4e8fbf49f04ae09aab4310b0c4c23d8ea56529e42d6cc0272810d"
+    },
+    {
+      "file": "raw/govfresh-podcast-14.txt",
+      "episode": "_podcast/2025-07-08-california-alpha-part-2.md",
+      "duration": "01:32:22",
+      "source": "https://github.com/govfresh/podcast-archive/blob/main/assets/audio/govfresh-podcast-14.mp3",
+      "source_commit": "233415ba6885bfb2abfd275ffc3f63714119fae5",
+      "date": "2026-12-15",
+      "tool": "whisper.cpp 1.9.6 (c331e9c), built from source for Apple silicon with Metal",
+      "model": "ggml-medium.en.bin (sha1 8c30f0e44ce9560643ebd10bbe50cd20eafd3723)",
+      "command": "whisper-cli -m ggml-medium.en.bin -f <16 kHz mono wav> -t 8 -l en -otxt",
+      "source_sha256": "067fd0ddbd1114fdae85de59f73d2ee4440fa74edb32699a69bad39e5c1aca07"
+    }
+  ]
+}
