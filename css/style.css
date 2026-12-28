@@ -33,7 +33,8 @@
     /* DM bubble colors */
     --dm-bubble-q-bg: #000;
     --dm-bubble-q-color: #fff;
-    --dm-bubble-a-bg: #e9ecef;
+    /* #f8f9fa, not #e9ecef: keeps the link blue at 7.2:1 (WCAG 1.4.6). */
+    --dm-bubble-a-bg: #f8f9fa;
     --dm-bubble-a-color: #000;
 
     .card-border-top-gray {
@@ -59,8 +60,8 @@
     /* DM bubble colors — dark mode */
     --dm-bubble-q-bg: #1a1a1a;
     --dm-bubble-q-color: #fff;
-    /* #262626, not #2a2a2a: keeps the link blue at 4.6:1 (WCAG 1.4.3). */
-    --dm-bubble-a-bg: #262626;
+    /* #212121, not #262626: keeps the link blue at 7.1:1 (WCAG 1.4.6). */
+    --dm-bubble-a-bg: #212121;
     --dm-bubble-a-color: #fff;
 
 }

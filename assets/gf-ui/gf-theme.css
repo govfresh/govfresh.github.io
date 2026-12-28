@@ -111,7 +111,8 @@
        using completely different class names for the same token kinds.
        Fixed dark background regardless of site theme — a code block that
        flips light/dark with the page isn't what the source theme does,
-       same convention as e.g. GitHub's code blocks. */
+       same convention as e.g. GitHub's code blocks. Every color is at
+       least 7:1 on the black background (WCAG 1.4.6, AAA). */
     --code-bg: #000000;
     --code-bg-highlight-line: #22282a;
     --code-comment: #99aa8a;
@@ -122,11 +123,11 @@
     --code-name: #f1f2f3;
     --code-operator: #e8e2b7;
     --code-punctuation: #f1f2f3;
-    --code-generic-inserted: #678cb1;
+    --code-generic-inserted: #85a6c7;
     --code-number: #ffcd22;
     --code-string: #a1d3ff;
     --code-string-affix: #ec7600;
-    --code-class-function: #678cb1;
+    --code-class-function: #85a6c7;
     --code-builtin: #93c763;
     --code-type: #83d8e1;
 
@@ -217,49 +218,75 @@ hr {
     border-color: var(--gf-field-border);
 }
 /* Bootstrap's pale blue focus border is 2:1 on white: use the link
-   colour (light 6.5:1, dark 5.6:1) with the focus ring. */
+   colour (light 7.6:1, dark 7.7:1) with the focus ring. */
 .form-control:focus,
 .form-select:focus,
 .form-check-input:focus {
     border-color: var(--bs-primary);
 }
 
-/* Light mode (default) */
+/* Light mode (default)
+
+   Every text color is at least 7:1 on the page and on Bootstrap's shaded
+   backgrounds (WCAG 1.4.6, AAA); scripts/check-contrast.js --aaa checks
+   each pair. Bootstrap defaults that fell short are set here too: muted
+   (tertiary) text, inline code, form messages, and the secondary, success
+   and danger fills that .text-bg-* badges put white text on. */
 
 :root, [data-bs-theme=light] {
-    --bs-primary: #0050d8;
-    --bs-primary-rgb: 0, 80, 216;
-    --bs-link-color: #0050d8;
-    --bs-link-color-rgb: 0, 80, 216;
-    --bs-link-hover-color: #0050d8;
-    --bs-link-hover-color-rgb: 0, 80, 216;
+    --bs-primary: #0049c6;
+    --bs-primary-rgb: 0, 73, 198;
+    --bs-link-color: #0049c6;
+    --bs-link-color-rgb: 0, 73, 198;
+    --bs-link-hover-color: #0049c6;
+    --bs-link-hover-color-rgb: 0, 73, 198;
     --bs-border-color: #e6e6e6;
     --gf-field-border: #767676;
-    --bs-secondary-color: rgb(86, 92, 101);
+    --bs-secondary-color: #4f555d;
+    --bs-secondary-color-rgb: 79, 85, 93;
+    --bs-tertiary-color: #4f555d;
+    --bs-tertiary-color-rgb: 79, 85, 93;
+    /* Bootstrap's #e9ecef leaves the link blue at 6.4:1. */
+    --bs-secondary-bg: #f7f7f7;
+    --bs-secondary-bg-rgb: 247, 247, 247;
     --bs-body-bg: #ffffff;
     --bs-body-bg-rgb: 255, 255, 255;
     --bs-body-color: #212121;
     --bs-body-color-rgb: 33, 33, 33;
-    --site-link-visited: #5942d2;
+    --site-link-visited: #5135c4;
+    --bs-code-color: #a3195b;
+    /* Badge fills under white text, the same in both themes. */
+    --bs-secondary: #4f555d;
+    --bs-secondary-rgb: 79, 85, 93;
+    --bs-success: #11613b;
+    --bs-success-rgb: 17, 97, 59;
+    --bs-danger: #9f2632;
+    --bs-danger-rgb: 159, 38, 50;
+    --bs-form-valid-color: #11613b;
+    --bs-form-invalid-color: #9f2632;
+    --bs-dark-text-emphasis: #343a40;
 }
 
 /* Dark mode */
 
 [data-bs-theme=dark] {
-    --bs-primary: #4a90e2;
-    --bs-primary-rgb: 74, 144, 226;
-    --bs-link-color: #4a90e2;
-    --bs-link-color-rgb: 74, 144, 226;
-    --bs-link-hover-color: #4a90e2;
-    --bs-link-hover-color-rgb: 74, 144, 226;
+    --bs-primary: #7ab0ee;
+    --bs-primary-rgb: 122, 176, 238;
+    --bs-link-color: #7ab0ee;
+    --bs-link-color-rgb: 122, 176, 238;
+    --bs-link-hover-color: #7ab0ee;
+    --bs-link-hover-color-rgb: 122, 176, 238;
     --bs-border-color: #444444;
     --gf-field-border: #8c8c8c;
     --bs-secondary-color: #c6cace;
+    --bs-secondary-color-rgb: 198, 202, 206;
+    --bs-tertiary-color: #c6cace;
+    --bs-tertiary-color-rgb: 198, 202, 206;
     --bs-body-bg: #1a1a1a;
     --bs-body-bg-rgb: 26, 26, 26;
     /* Bootstrap's dark shaded backgrounds (#343a40, #2b3035) are tuned for
-       its own #212529 page and leave the link blue below 4.5:1. These sit
-       just above #1a1a1a instead (link 4.9:1 and 5.1:1). */
+       its own #212529 page and leave the link blue too dark. These sit
+       just above #1a1a1a instead (link 7.1:1 and 7.4:1). */
     --bs-secondary-bg: #212121;
     --bs-secondary-bg-rgb: 33, 33, 33;
     --bs-tertiary-bg: #1e1e1e;
@@ -267,5 +294,9 @@ hr {
     --bs-body-color: #ffffff;
     --bs-body-color-rgb: 255, 255, 255;
     color-scheme: dark;
-    --site-link-visited: #a093f7;
+    --site-link-visited: #b0a6f8;
+    --bs-code-color: #e98fbc;
+    --bs-highlight-color: #ffffff;
+    --bs-form-invalid-color: #f1aeb5;
+    --bs-danger-text-emphasis: #f1aeb5;
 }
