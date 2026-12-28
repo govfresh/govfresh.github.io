@@ -85,6 +85,7 @@ Traditional [open source licenses](https://opensource.org/licenses) apply to *so
 * [Apache](https://apache.org/licenses/LICENSE-2.0)
 * [GNU GPL](https://www.gnu.org/licenses/gpl-3.0.en.html)
 * [Creative Commons](https://creativecommons.org/share-your-work/cclicenses/)
+{: .gf-targets}
 
 But because there are many moving parts to AI (code, data, models), it requires a deeper definition.
 
@@ -124,6 +125,7 @@ More:
 * [Timeline](https://opensource.org/ai/timeline)
 * [Endorsers](https://opensource.org/ai/endorsements)
 * [FAQs](https://hackmd.io/@opensourceinitiative/osaid-faq)
+{: .gf-targets}
 
 
 ## Weights 🏋️
@@ -251,6 +253,7 @@ Open source programming languages used to build AI:
 * [C++](https://isocpp.org/)
 * [Rust](https://www.rust-lang.org/)
 * [Swift](https://www.swift.org/)
+{: .gf-targets}
 
 
 ## Data 📈
@@ -267,6 +270,7 @@ Open source AI datasets:
 * [LibriSpeech](https://www.openslr.org/12/)
 * [Common Voice](https://commonvoice.mozilla.org/en/datasets)
 * [Common Crawl](https://commoncrawl.org/)
+{: .gf-targets}
 
 
 ## Models 🛩️
@@ -282,6 +286,7 @@ Open source models:
 * [Pythia](https://www.eleuther.ai/artifacts/pythia)
 * [SEA-LION](http://aisingapore.org/)
 * [T5](https://github.com/google-research/text-to-text-transfer-transformer)
+{: .gf-targets}
 
 
 ## Frameworks 🖼️
@@ -295,6 +300,7 @@ Open source frameworks:
 * [lamafile](https://github.com/Mozilla-Ocho/llamafile)
 * [PyTorch](https://github.com/pytorch/pytorch)
 * [TensorFlow](https://www.tensorflow.org/)
+{: .gf-targets}
 
 
 ## Community 🤗
@@ -316,6 +322,7 @@ Government agencies/projects on Hugging Face:
 * [NASA CISTO Data Science Group](https://huggingface.co/nasa-cisto-data-science-group)
 * [IBM-NASA Prithvi Models Family](https://huggingface.co/ibm-nasa-geospatial)
 * [NASA Goddard Earth Sciences Data and Information Services Center](https://huggingface.co/nasa-gesdisc)
+{: .gf-targets}
 
 [Kaggle](https://www.kaggle.com/) is a community “21M+ machine learners” that hosts [competitions](https://www.kaggle.com/competitions), [datasets](https://www.kaggle.com/datasets), [code](https://www.kaggle.com/models) and [models](https://www.kaggle.com/models).
 
@@ -344,8 +351,8 @@ Related:
 
 
 * GovFresh [Public AI research](https://govfresh.com/research/public-ai)
-* [Public AI Network](https://publicai.network/)
-* [Public AI: Infrastructure for the Common Good](https://drive.google.com/file/d/1BPonjBZllV9O5OTLYPQdz3KL1a7kjtWN/view)
+* [Public AI Network](https://publicai.network/){: .gf-target}
+* [Public AI: Infrastructure for the Common Good](https://drive.google.com/file/d/1BPonjBZllV9O5OTLYPQdz3KL1a7kjtWN/view){: .gf-target}
 
 
 ## What they say 💬 

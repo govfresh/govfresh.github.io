@@ -29,4 +29,4 @@ The Almanack is a product of Franklin, a joint project of [DEF CON](https://defc
 
 - February 6, 11:00 a.m. - 1:00 p.m. ET
 - 1730 Pennsylvania Avenue NW, Suite 275, Washington, D.C.
-- [RSVP](https://docs.google.com/forms/d/e/1FAIpQLSddYa5sBmsEgaML7LJ7KL4-TBRqt5QCK_ONUe6zlWE_H5lLjg/viewform)
+- [RSVP](https://docs.google.com/forms/d/e/1FAIpQLSddYa5sBmsEgaML7LJ7KL4-TBRqt5QCK_ONUe6zlWE_H5lLjg/viewform){: .gf-target}

@@ -30,6 +30,7 @@ We built a re-imagined version of USAJOBS using the USAJOBS API. This includes:
 Data used for this project:
 
 * [USAJOBS API](https://developer.usajobs.gov/)
+{: .gf-targets}
 
 ## Kudos
 

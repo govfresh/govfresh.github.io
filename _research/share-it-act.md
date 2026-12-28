@@ -95,3 +95,4 @@ The SHARE IT Act was introduced in the Senate on January 16, 2024, and in the Ho
 * [Sens. Cruz, Peters’ SHARE IT Act to Require Government Agencies to Share Code Pa...](https://www.commerce.senate.gov/newsroom/press-releases/sens-cruz-peters-share-it-act-to-require-government-agencies-to-share-code-passes-committee)
 * [Text - H.R.9566 - 118th Congress (2023-2024): SHARE IT Act](https://www.congress.gov/bill/118th-congress/house-bill/9566/text)
 * [Source Code Harmonization And Reuse in Information Technology (SHARE IT) Act](https://www.commerce.senate.gov/services/files/671DB716-0F6C-4966-8FB2-3C06E9FC05F4) 
+{: .gf-targets}

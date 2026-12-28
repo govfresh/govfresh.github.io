@@ -33,6 +33,6 @@ Agenda:
 - Open Q&A
 
 Meeting info:
-- [Join](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MjczZTE0MTUtZWE1ZC00MzBjLWFmNDAtOTg3NmNmOGRiZmFl%40thread.v2/0?context=%7b%22Tid%22%3a%2283b02c92-5f26-48ed-9e5b-6c2fca46a8e6%22%2c%22Oid%22%3a%225c3bef4b-0736-4e0d-b291-5612b9281a17%22%7d)
+- [Join](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MjczZTE0MTUtZWE1ZC00MzBjLWFmNDAtOTg3NmNmOGRiZmFl%40thread.v2/0?context=%7b%22Tid%22%3a%2283b02c92-5f26-48ed-9e5b-6c2fca46a8e6%22%2c%22Oid%22%3a%225c3bef4b-0736-4e0d-b291-5612b9281a17%22%7d){: .gf-target}
 - Meeting ID: 226 893 649 806
 - Passcode: MYefzP

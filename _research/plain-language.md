@@ -82,3 +82,4 @@ The public plays a vital role in the success of the Plain Writing Act. You can p
 - [M-11-15: Final Guidance on Implementing the Plain Writing Act of 2010](https://obamawhitehouse.archives.gov/sites/default/files/omb/memoranda/2011/m11-15.pdf)
 - [Ambiguous Wording Rewritten](https://www.plainlanguage.gov/examples/before-and-after/ambiguity/)
 - [Plain writing page template](https://www.plainlanguage.gov/law/page-template/)
+{: .gf-targets}

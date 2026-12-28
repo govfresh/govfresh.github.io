@@ -101,3 +101,4 @@ The Declaration explicitly takes into account and expects to contribute to exist
 * [Launch of the Declaration for the Future of the Internet - United States Department of State](https://www.state.gov/briefings-foreign-press-centers/launch-of-the-declaration-for-the-future-of-the-internet/)
 * [Declaration for the Future of the Internet - United States Department of State](https://www.state.gov/declaration-for-the-future-of-the-internet/)
 * [Declaration for the Future of the Internet](https://www.state.gov/wp-content/uploads/2022/04/Declaration-for-the-Future-for-the-Internet.pdf)
+{: .gf-targets}

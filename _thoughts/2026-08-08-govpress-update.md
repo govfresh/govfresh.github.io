@@ -38,3 +38,4 @@ Get GovPress:
 - [GovPress on WordPress.org](https://wordpress.org/themes/govpress/)
 - [Documentation](https://github.com/govfresh/govpress/wiki)
 - [Release notes](https://github.com/govfresh/govpress/releases)
+{: .gf-targets}

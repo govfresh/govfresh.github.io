@@ -64,3 +64,4 @@ The text from Digital.gov explains the 21st Century Integrated Digital Experienc
 - [21st Century Integrated Digital Experience Act or the 21st Century IDEA](https://www.congress.gov/bill/115th-congress/house-bill/5759)
 - [M-23-22: Delivering a Digital-First Public Experience](https://www.whitehouse.gov/omb/management/ofcio/delivering-a-digital-first-public-experience/)
 - [Requirements for delivering a digital-first public experience](https://digital.gov/resources/delivering-digital-first-public-experience/#what-s-in-the-law)
+{: .gf-targets}

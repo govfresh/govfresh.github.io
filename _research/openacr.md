@@ -68,3 +68,4 @@ The GSA encourages users to try the OpenACR Editor and provide feedback via emai
 * [Open Accessibility Conformance Reports](https://gsa.github.io/openacr/)
 * [The need for accessibility compliance as code - Route Fifty](https://www.routefifty.com/ideas/technology/2021/02/need-accessibility-compliance-code/362267/)
 * [Evaluating your agency’s accessibility just got a whole lot easier with GSA’s OpenACR Editor](https://digital.gov/2024/07/08/evaluating-your-agency-accessibility-just-got-a-whole-lot-easier-with-gsa-openacr-editor/)
+{: .gf-targets}

@@ -88,3 +88,4 @@ Flag opportunities for technical exchanges, identify priority issues for the AI 
 * [AI Cybersecurity Collaboration Playbook](https://www.cisa.gov/ai-cybersecurity-collaboration-playbook)
 * [AI Cybersecurity Collaboration Playbook](https://www.cisa.gov/sites/default/files/2025-01/JCDC%20AI%20Playbook.pdf)
 * [AI Cybersecurity Collaboration Playbook Fact Sheet](https://www.cisa.gov/sites/default/files/2025-01/JCDC%20AI%20Playbook_FACT%20SHEET.pdf)
+{: .gf-targets}

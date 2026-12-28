@@ -9,7 +9,7 @@ permalink: /license/
 
 Unless otherwise noted, GovFresh articles and other original content are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). You may share and adapt them, including commercially, if you credit GovFresh and the author, link to the license and say if you made changes.
 
-[Full license text](https://github.com/govfresh/govfresh.github.io/blob/main/LICENSE)
+[Full license text](https://github.com/govfresh/govfresh.github.io/blob/main/LICENSE){: .gf-target}
 
 ## Code
 

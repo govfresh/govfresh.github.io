@@ -144,12 +144,12 @@ There are many, but here are a few that I follow closely:
 
 
 
-* [GSA’s 10x](https://10x.gsa.gov/)
-* [Census Bureau’s Opportunity Project](https://opportunity.census.gov/)
-* [Defense Innovation Unit](https://www.diu.mil/)
-* [Veterans Health Administration's Innovation Ecosystem](https://www.innovation.va.gov/hil/home.html)
+* [GSA’s 10x](https://10x.gsa.gov/){: .gf-target}
+* [Census Bureau’s Opportunity Project](https://opportunity.census.gov/){: .gf-target}
+* [Defense Innovation Unit](https://www.diu.mil/){: .gf-target}
+* [Veterans Health Administration's Innovation Ecosystem](https://www.innovation.va.gov/hil/home.html){: .gf-target}
 * [NASA’s Transformation to Open Science](https://science.nasa.gov/open-science/transform-to-open-science) (TOPS)
-* [Department of Energy’s American Made](https://americanmadechallenges.org/)
+* [Department of Energy’s American Made](https://americanmadechallenges.org/){: .gf-target}
 
 
 ### What’s happening at the intersection of government and open innovation that you’re really excited about?
@@ -194,6 +194,7 @@ Challenge.Gov:
 * [Twitter](https://twitter.com/ChallengeGov)
 * [GitHub](https://github.com/GSA/Challenge_gov)
 * [Email](mailto:team@challenge.gov)
+{: .gf-targets}
 
 CitizenScience.Gov:
 
@@ -201,11 +202,12 @@ CitizenScience.Gov:
 
 * [Website](CitizenScience.Gov)
 * [GitHub](https://github.com/GSA/citizenscience.gov)
+{: .gf-targets}
 
 TTS:
 
 
 
-* [LinkedIn](https://www.linkedin.com/company/gsa-tts)
+* [LinkedIn](https://www.linkedin.com/company/gsa-tts){: .gf-target}
 * [Twitter](https://twitter.com/GSA_TTS) (TTS)
 * [Twitter](https://twitter.com/USGSA) (GSA)

@@ -97,3 +97,4 @@ FedRAMP emphasizes the use of machine-readable data formats, such as NIST's Open
 - [Federal Agencies](https://www.fedramp.gov/federal-agencies/)
 - [Assessors](https://www.fedramp.gov/assessors/)
 - [Agency Authorization](https://www.fedramp.gov/agency-authorization/)
+{: .gf-targets}

@@ -34,6 +34,7 @@ Whether it’s cultural or political, sometimes government isn’t amenable to w
 * [Greenwood Mapping Project](https://thevictoryofgreenwood.com/mapping/?v=7516fd43adaa)
 * [The Victory of Greenwood](https://thevictoryofgreenwood.com/?v=7516fd43adaa)
 * [9b](https://www.9bcorp.com/)
+{: .gf-targets}
 
 ## About Carlos
 

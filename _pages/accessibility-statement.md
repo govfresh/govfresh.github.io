@@ -16,6 +16,7 @@ The[ Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standar
 We welcome your feedback on the accessibility of GovFresh. Please let us know if you encounter accessibility barriers on GovFresh:
 
 * [https://govfresh.com/contact](https://govfresh.com/contact) 
+{: .gf-targets}
 
 We try to respond to feedback within 48 hours.
 

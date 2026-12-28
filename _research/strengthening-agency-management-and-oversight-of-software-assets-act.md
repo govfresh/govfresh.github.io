@@ -67,4 +67,5 @@ The Act has been passed by the House of Representatives and is currently in the 
 *   [H.R.1695 - 118th Congress (2023-2024): Strengthening Agency Management and Oversight of Software Assets Act](https://congress.gov/bill/118th-congress/house-bill/1695)
 *   [Related Bills - H.R.1695 - 118th Congress (2023-2024): Strengthening Agency Management and Oversight of Software Assets Act](https://congress.gov/bill/118th-congress/house-bill/1695/related-bills)
 *   [Text - H.R.1695 - 118th Congress (2023-2024): Strengthening Agency Management and Oversight of Software Assets Act](https://congress.gov/bill/118th-congress/house-bill/1695/text)
+{: .gf-targets}
 

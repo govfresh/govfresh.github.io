@@ -111,3 +111,4 @@ NIST encourages community involvement in OSCAL development. You can contribute b
 - [Relations to Other Documentary Encoding Standards](https://pages.nist.gov/OSCAL/resources/concepts/relations-to-other/)
 - [Use Cases](https://pages.nist.gov/OSCAL/about/use-cases/)
 - [Learn more about OSCAL](https://pages.nist.gov/OSCAL/about/)
+{: .gf-targets}

@@ -67,3 +67,4 @@ You can contribute by sharing your agency's successful case studies, participati
 - [Digital IT Acquisition Professional Training Program (DITAP)](https://techfarhub.usds.gov/get-started/ditap/)
 - [How the Pay.gov Team Went Agile](https://techfarhub.usds.gov/resources/case-studies/how-pay-gov-team-went-agile/)
 - [ Procurement at the United States Digital Service with Traci Walker ](https://www.youtube.com/watch?v=4yL65gPY6KQ&list=TLGGslUBX0mdVuQwNzEwMjAyNA)
+{: .gf-targets}

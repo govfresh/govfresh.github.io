@@ -1190,6 +1190,15 @@ h2:hover a.heading-hashtag, h3:hover a.heading-hashtag, h4:hover a.heading-hasht
     --bs-nav-pills-link-active-color: var(--bs-body-bg);
 }
 
+/* The pager's current page: Bootstrap's own #0d6efd with white text is
+   4.5:1. The theme primary with page-colored text is light 7.6:1, dark
+   7.7:1 (WCAG 1.4.6). */
+.pagination {
+    --bs-pagination-active-bg: var(--bs-primary);
+    --bs-pagination-active-border-color: var(--bs-primary);
+    --bs-pagination-active-color: var(--bs-body-bg);
+}
+
 /* Badges */
 
 .badge {
@@ -2023,6 +2032,31 @@ mark.search-hit {
     min-height: 44px;
     min-width: 44px;
     padding-block: max(0px, calc((44px - 1lh) / 2));
+    /* Line up on the first line, not the last, so a list bullet stays by
+       the start of a link that wraps. */
+    baseline-source: first;
+}
+
+/* A card title link in a heading outside a card (feed items, the home
+   feature) is alone on its line too. Inside a .card it needs nothing: its
+   ::after covers the whole card, and that is the target. */
+h1 > a.card-link, h2 > a.card-link, h3 > a.card-link,
+h4 > a.card-link, h5 > a.card-link, h6 > a.card-link {
+    display: inline-block;
+    min-height: 44px;
+    min-width: 44px;
+    padding-block: max(0px, calc((44px - 1lh) / 2));
+    /* Line up on the first line, not the last, so a list bullet stays by
+       the start of a link that wraps. */
+    baseline-source: first;
+}
+
+.card h1 > a.card-link, .card h2 > a.card-link, .card h3 > a.card-link,
+.card h4 > a.card-link, .card h5 > a.card-link, .card h6 > a.card-link {
+    display: inline;
+    min-height: 0;
+    min-width: 0;
+    padding-block: 0;
 }
 
 /* The 44px breadcrumb links are taller than the current page's text and

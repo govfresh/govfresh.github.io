@@ -28,6 +28,7 @@ We built a cybersecurity news page using the RSS feeds from CISA. This includes:
 * [Reports](https://usa.govfresh.com/cybersecurity/news.html#analysis-reports)
 * [Tips](https://usa.govfresh.com/cybersecurity/news.html#tips)
 * [Current activity](https://usa.govfresh.com/cybersecurity/news.html#current-activity)
+{: .gf-targets}
 
 ## Data
 

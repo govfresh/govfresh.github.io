@@ -37,4 +37,4 @@ Going forward, we'll use [USA.GovFresh](https://usa.govfresh.com) as a place to 
 
 If you have ideas for us, add them to the [GitHub issues queue](https://github.com/govfresh/usa/issues).
 
-[Visit USA.GovFresh.](https://usa.govfresh.com)
+[Visit USA.GovFresh.](https://usa.govfresh.com){: .gf-target}

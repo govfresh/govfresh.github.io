@@ -98,4 +98,5 @@ The official USWDS website (designsystem.digital.gov) is a comprehensive resourc
 - [Templates](https://designsystem.digital.gov/templates/)
 - [U.S. Web Design System (USWDS) Guide](https://www.notion.so/U-S-Web-Design-System-USWDS-Guide-0760c315f972465aa39d35878b37178d)
 - [USWDS maturity model](https://designsystem.digital.gov/uswds-maturity-model/)
+{: .gf-targets}
 
