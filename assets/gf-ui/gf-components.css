@@ -505,6 +505,20 @@ strong {
 
 .gf-map-compact .gf-map-canvas { height: 420px; }
 
+/* On a phone the map never fills the screen, so there is always page above
+   or below it to swipe. leaflet-map.js turns off one-finger dragging on touch
+   screens and adds .gf-map-hint under the map. */
+@media (max-width: 767.98px) {
+    .gf-map-canvas { height: min(600px, 60vh); }
+    .gf-map-compact .gf-map-canvas { height: min(420px, 50vh); }
+}
+.gf-map-hint {
+    margin: 0.25rem 0 0;
+    font-family: var(--site-font-secondary);
+    font-size: var(--site-small-font-size);
+    color: var(--bs-secondary-color);
+}
+
 /* Font Awesome icon markers (icons with "html" in leaflet-map.html). */
 .leaflet-marker-icon.gf-map-badge {
     display: flex;
@@ -518,6 +532,18 @@ strong {
     font-size: 15px;
 }
 .leaflet-marker-icon.gf-map-badge i { line-height: 1; }
+/* A numbered badge for pins too close together to tap apart (leaflet-map.js
+   groups them until the map is zoomed in). */
+.leaflet-marker-icon.gf-map-group {
+    font-family: var(--site-font-secondary);
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+.gf-map-group-popup > div + div {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--bs-border-color);
+}
 
 /* The data behind a chart or map, as a table in a closed accordion under it
    (bar-chart.html, leaflet-map.html). */
@@ -1470,7 +1496,9 @@ pre[class*="language-"], pre {
 [data-bs-theme=dark] .btn .fa-solid,
 [data-bs-theme=dark] .btn .fa-regular,
 [data-bs-theme=dark] .btn .fa-brands,
-[data-bs-theme=dark] .btn .svg-inline--fa {
+[data-bs-theme=dark] .btn .svg-inline--fa,
+[data-bs-theme=dark] .gf-map-badge i,
+[data-bs-theme=dark] .gf-map-badge .svg-inline--fa {
     color: inherit !important;
 }
 
@@ -1761,5 +1789,12 @@ mark.search-hit {
         forced-color-adjust: none;
         background: Mark;
         color: MarkText;
+    }
+    /* Map badges are a filled circle: keep the circle and glyph visible. */
+    .leaflet-marker-icon.gf-map-badge {
+        forced-color-adjust: none;
+        background: Canvas;
+        color: CanvasText;
+        border-color: CanvasText;
     }
 }
