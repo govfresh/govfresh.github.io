@@ -505,16 +505,27 @@ body:has(#cta-banner) .toc-sidebar {
     filter: invert(1) hue-rotate(180deg) brightness(0.95) contrast(0.9);
 }
 
-[data-bs-theme=dark] .gf-map .leaflet-bar a,
-[data-bs-theme=dark] .gf-map .leaflet-control-attribution.leaflet-control,
-[data-bs-theme=dark] .gf-map .leaflet-popup-content-wrapper,
-[data-bs-theme=dark] .gf-map .leaflet-popup-tip {
+/* Controls, the credit line and popups use the page colors in both themes.
+   Leaflet's own see-through white credit box and #0078a8 links fall short
+   of 7:1 over a busy map (WCAG 1.4.6), and its #757575 close button too. */
+:root .gf-map .leaflet-bar a,
+:root .gf-map .leaflet-control-attribution.leaflet-control,
+:root .gf-map .leaflet-popup-content-wrapper,
+:root .gf-map .leaflet-popup-tip {
     background-color: var(--bs-body-bg);
     color: var(--bs-body-color);
 }
 
-[data-bs-theme=dark] .gf-map .leaflet-container a:not(.btn):not([role=button]) {
+:root .gf-map .leaflet-container a:not(.btn):not([role=button]) {
     color: var(--bs-link-color);
+}
+
+:root .gf-map .leaflet-control-attribution a {
+    text-decoration: underline;
+}
+
+:root .gf-map .leaflet-container a.leaflet-popup-close-button {
+    color: var(--bs-secondary-color);
 }
 
 .gf-map .leaflet-container a.btn { color: var(--bs-body-bg); }
@@ -1167,6 +1178,14 @@ h2:hover a.heading-hashtag, h3:hover a.heading-hashtag, h4:hover a.heading-hasht
     position: absolute;
     inset: 0;
     z-index: 1;
+}
+
+/* Pills: Bootstrap fills the active pill with its own #0d6efd (white text
+   4.5:1). Use the theme's primary with page-coloured text instead: light
+   7.6:1, dark 7.7:1 (WCAG 1.4.6). */
+.nav-pills {
+    --bs-nav-pills-link-active-bg: var(--bs-primary);
+    --bs-nav-pills-link-active-color: var(--bs-body-bg);
 }
 
 /* Badges */
@@ -1842,16 +1861,14 @@ blockquote p, blockquote ul {
     scroll-margin: 4rem 0;
 }
 .gf-search-group { margin-bottom: 1.5rem; }
-/* Matched words: a tint of the link colour on the page, in the text's own
-   colour (not the browser's yellow). The dark tint is lighter so link
-   text on it keeps 4.5:1 contrast (light 4.8:1, dark 4.6:1). */
+/* Matched words: a tint of the link colour on the page (not the browser's
+   yellow), in the body text colour. Link blue on its own tint can't reach
+   7:1 (WCAG 1.4.6) while the tint still shows; body text on it is light
+   11.5:1, dark 11.9:1. A match inside a link keeps the link's underline. */
 mark.search-hit {
     padding: 0;
-    color: inherit;
+    color: var(--bs-body-color);
     background: color-mix(in srgb, var(--bs-link-color) 20%, var(--bs-body-bg));
-}
-[data-bs-theme=dark] mark.search-hit {
-    background: color-mix(in srgb, var(--bs-link-color) 10%, var(--bs-body-bg));
 }
 /* High contrast mode drops background colours: use the system's own
    highlight pair instead. */
