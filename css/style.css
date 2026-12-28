@@ -149,6 +149,15 @@ blockquote li {
     text-decoration: none;
 }
 
+/* Icon-only, so a 44px box around the icon (WCAG 2.5.5). */
+.listen-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+}
+
 .listen-link:hover {
     color: var(--bs-link-color);
     text-decoration: none;
@@ -483,6 +492,37 @@ ul.list-inline li {
 
 .plyr--audio .plyr__control:hover svg {
     fill: var(--bs-body-bg);
+}
+
+/* 44px targets (WCAG 2.5.5): Plyr's buttons are 32px and its sliders 19px
+   tall. The sliders' tracks stay centered in the taller box. */
+.plyr--audio .plyr__control {
+    min-width: 44px;
+    min-height: 44px;
+    justify-content: center;
+}
+
+.plyr--audio.plyr--full-ui input[type="range"] {
+    height: 44px;
+}
+
+.plyr--audio .plyr__volume {
+    min-width: 44px;
+}
+
+.plyr--audio.plyr--full-ui .plyr__volume input[type="range"] {
+    min-width: 44px;
+}
+
+/* On a phone there is no room for a 44px slider beside the seek bar; the
+   mute button stays, and the phone's own buttons set the volume. */
+@media (max-width: 30rem) {
+    .plyr--audio.plyr--full-ui .plyr__volume input[type="range"] {
+        display: none;
+    }
+    .plyr--audio .plyr__volume {
+        min-width: 0;
+    }
 }
 
 

@@ -20,7 +20,7 @@ layout: site-index
           {% for post in visible_items %}
             <div class="col">
               <div class="card h-100"><div class="card-body">
-                <a href="{{ site.baseurl }}{{ post.url }}" class="card-link">{{ post.title }}</a>
+                <a href="{{ site.baseurl }}{{ post.url }}" class="card-link gf-target">{{ post.title }}</a>
                 {% if post.description and post.description != "undefined" %}<p class="card-description mb-0 mt-1">{{ post.description }}</p>{% endif %}
               </div></div>
             </div>
