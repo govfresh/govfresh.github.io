@@ -1,7 +1,8 @@
 /* GovFresh settings for Plyr, read by the rules below.
    - Focus ring in the link color: Plyr's own fallback here was
      --bs-secondary-bg, which this site sets to the page color, so the ring
-     didn't show (WCAG 2.4.7).
+     didn't show (WCAG 2.4.7). Solid, not Plyr's dotted, at govfresh-ui's
+     3px width (AAA 2.4.13).
    - Text sizes in rem, not px, so they follow the reader's font size
      setting (WCAG 1.4.4). */
 :root {
@@ -204,9 +205,8 @@
 }
 
 .plyr__control.plyr__tab-focus {
-    outline: 3px dotted #183541;
-    outline: var(--plyr-tab-focus-color, var(--bs-secondary-bg, var(--bs-secondary-bg, var(--bs-link-color)))) dotted 3px;
-    outline-offset: 2px
+    outline: var(--gf-focus-width) solid var(--plyr-tab-focus-color, var(--bs-link-color));
+    outline-offset: var(--gf-focus-offset)
 }
 
 a.plyr__control {

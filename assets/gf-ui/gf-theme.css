@@ -188,9 +188,38 @@ body > main {
     flex: 1 0 auto;
 }
 
-a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
-    outline: 0.125rem solid var(--bs-link-color);
-    outline-offset: 0.125rem;
+/* Focus ring (WCAG 2.4.7, AAA 2.4.13): 3px solid in the link colour (7:1
+   or better on the page), 2px off the element, on everything that can take
+   focus: links, buttons, fields, and scrolling boxes, map pins and other
+   elements given a tabindex. `*:` keeps PurgeCSS (lukefretwell.github.io)
+   from dropping the rule; it removes a bare :focus-visible selector. Other
+   rings in gf-components.css use the same two values. */
+:root {
+    --gf-focus-width: 0.1875rem;
+    --gf-focus-offset: 0.125rem;
+}
+
+*:focus-visible {
+    outline: var(--gf-focus-width) solid var(--bs-link-color);
+    outline-offset: var(--gf-focus-offset);
+}
+
+/* Bootstrap swaps the outline for a faint 25% box shadow on these, with a
+   selector that outranks the rule above, and high contrast mode drops box
+   shadows. Give them the same ring. */
+.btn:focus-visible,
+.btn-check:focus-visible + .btn,
+.btn-close:focus-visible,
+.nav-link:focus-visible,
+.page-link:focus-visible,
+.form-control:focus-visible,
+.form-select:focus-visible,
+.form-check-input:focus-visible,
+.form-range:focus-visible,
+.focus-ring:focus-visible {
+    outline: var(--gf-focus-width) solid var(--bs-link-color);
+    outline-offset: var(--gf-focus-offset);
+    box-shadow: none;
 }
 
 code, kbd, pre, samp {
