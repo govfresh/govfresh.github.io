@@ -300,8 +300,8 @@ body:has(#cta-banner) .toc-sidebar {
 }
 
 .navbar-toggler:focus-visible {
-    outline: 0.125rem solid var(--bs-link-color);
-    outline-offset: 0.125rem;
+    outline: var(--gf-focus-width) solid var(--bs-link-color);
+    outline-offset: var(--gf-focus-offset);
 }
 
 @media (max-width: 991.98px) {
@@ -583,8 +583,8 @@ body:has(#cta-banner) .toc-sidebar {
    high contrast mode drops. Use the site's outline, inset so the box
    doesn't clip it. */
 .accordion-button:focus-visible {
-    outline: 0.125rem solid var(--bs-link-color);
-    outline-offset: -0.25rem;
+    outline: var(--gf-focus-width) solid var(--bs-link-color);
+    outline-offset: -0.3125rem;
 }
 
 /* A closed transcript under a video or audio player (media-transcript.html).
@@ -605,8 +605,8 @@ body:has(#cta-banner) .toc-sidebar {
 }
 .gf-transcript-body p:last-child { margin-bottom: 0; }
 .gf-transcript-body:focus-visible {
-    outline: 0.125rem solid var(--bs-link-color);
-    outline-offset: -0.125rem;
+    outline: var(--gf-focus-width) solid var(--bs-link-color);
+    outline-offset: calc(var(--gf-focus-width) * -1);
 }
 
 /* youtube.html (lite-youtube-embed). The component caps itself at 720px;
@@ -620,7 +620,7 @@ body lite-youtube {
    edge, so an offset ring would be cut off. Draw it inset, white on the
    dark poster. */
 lite-youtube > .lyt-playbtn:focus-visible {
-    outline: 0.1875rem solid #fff;
+    outline: var(--gf-focus-width) solid #fff;
     outline-offset: -0.3125rem;
 }
 
@@ -994,6 +994,13 @@ html:has(#cta-banner) {
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
+}
+
+/* Stepping aside for a focused box taller than the screen (cta-banner.js):
+   see-through and click-through, but still in the tab order. */
+.cta-banner.is-visible.is-yielding {
+    opacity: 0;
+    pointer-events: none;
 }
 
 /* Visibility (hidden below md, inline at md+) comes from Bootstrap's own
@@ -1647,8 +1654,8 @@ main a.btn, main a.btn:visited {
 }
 
 .card:has(a.card-link:focus-visible) {
-    outline: 0.125rem solid var(--bs-link-color);
-    outline-offset: 0.125rem;
+    outline: var(--gf-focus-width) solid var(--bs-link-color);
+    outline-offset: var(--gf-focus-offset);
 }
 
 .card a.card-link:visited { color: var(--bs-body-color); }
