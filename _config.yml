@@ -298,4 +298,12 @@ exclude:
   - LICENSE
   - LICENSE-CODE
   - _config_dev.yml
+  - node_modules
+  - package.json
+  - package-lock.json
+  - scripts
+  - ramp-check.config.js
+  - a11y-allowlist.json
+  - ramp-check-report
+  - test-results
   - assets/font-awesome/svgs/

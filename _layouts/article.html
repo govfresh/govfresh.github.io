@@ -21,7 +21,7 @@
   {% assign article_crumb_label = page.label | default: page.folder %}
   {% include breadcrumb.html href=article_crumb_href label=article_crumb_label %}
 {% endif %}
-<main id="main-content">
+<main id="main-content" tabindex="-1">
   {% capture body %}
     <article class="article{% unless page.crumb_label or page.parent %} article-top{% endunless %}">
       {% if page.tabs.size > 0 %}

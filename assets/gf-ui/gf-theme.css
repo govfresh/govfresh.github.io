@@ -257,6 +257,13 @@ hr {
     --bs-secondary-color: #c6cace;
     --bs-body-bg: #1a1a1a;
     --bs-body-bg-rgb: 26, 26, 26;
+    /* Bootstrap's dark shaded backgrounds (#343a40, #2b3035) are tuned for
+       its own #212529 page and leave the link blue below 4.5:1. These sit
+       just above #1a1a1a instead (link 4.9:1 and 5.1:1). */
+    --bs-secondary-bg: #212121;
+    --bs-secondary-bg-rgb: 33, 33, 33;
+    --bs-tertiary-bg: #1e1e1e;
+    --bs-tertiary-bg-rgb: 30, 30, 30;
     --bs-body-color: #ffffff;
     --bs-body-color-rgb: 255, 255, 255;
     color-scheme: dark;

@@ -3,7 +3,7 @@
 {% assign breadcrumb_href = site.baseurl | append: '/' | append: page.parent | append: '/' %}
 {% assign breadcrumb_label = page.label | default: page.folder %}
 {% include breadcrumb.html href=breadcrumb_href label=breadcrumb_label %}
-<main id="main-content">
+<main id="main-content" tabindex="-1">
   <article>
     {% include read-time-bar.html %}
     {% capture body %}

@@ -4,7 +4,7 @@ layout: latest
 
 {% include header.html %}
 {% include nav.html %}
-<main id="main-content">
+<main id="main-content" tabindex="-1">
   <div class="container py-4">
     <div class="pb-4 mb-4 border-bottom">
       {% if page.title %}
@@ -73,16 +73,8 @@ layout: latest
             {% if has_media %}
               <div class="col-12 col-md-auto">
                 {% if is_video %}
-                  <div class="ratio ratio-16x9 feed-post-media border">
-                    <iframe
-                      src="https://www.youtube.com/embed/{{ item.video }}?rel=0&modestbranding=1"
-                      title="{{ item.video-title | default: item.title }}"
-                      frameborder="0"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowfullscreen
-                      loading="lazy">
-                    </iframe>
-                  </div>
+                  {% assign video_title = item.video-title | default: item.title %}
+                  {% include youtube.html id=item.video title=video_title class="ratio ratio-16x9 feed-post-media border" %}
                 {% else %}
                   <img
                     src="{{ site.baseurl }}/assets/img/{{ item.img-path | default: 'posts' }}/{{ img_src }}"
