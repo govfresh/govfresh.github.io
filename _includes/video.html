@@ -10,15 +10,9 @@
   {% if page.video-description %}
     <p>{{ page.video-description }}</p>
   {% endif %}
-  <div class="ratio ratio-16x9 {% if has_transcript %}mb-3{% else %}mb-4{% endif %} border">
-    <iframe
-      src="https://www.youtube.com/embed/{{ page.video }}?rel=0&modestbranding=1"
-      title="{{ page.video-title | default: page.title }}"
-      frameborder="0"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-      allowfullscreen>
-    </iframe>
-  </div>
+  {% capture video_class %}ratio ratio-16x9 {% if has_transcript %}mb-3{% else %}mb-4{% endif %} border{% endcapture %}
+  {% assign video_title = page.video-title | default: page.title %}
+  {% include youtube.html id=page.video title=video_title class=video_class %}
   {% if has_transcript %}
     {% include media-transcript.html key=page.video level=transcript_level %}
   {% endif %}

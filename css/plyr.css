@@ -1,3 +1,20 @@
+/* GovFresh settings for Plyr, read by the rules below.
+   - Focus ring in the link color: Plyr's own fallback here was
+     --bs-secondary-bg, which this site sets to the page color, so the ring
+     didn't show (WCAG 2.4.7).
+   - Text sizes in rem, not px, so they follow the reader's font size
+     setting (WCAG 1.4.4). */
+:root {
+    --plyr-tab-focus-color: var(--bs-link-color);
+    --plyr-font-size-badge: 0.5625rem;
+    --plyr-font-size-small: 0.8125rem;
+    --plyr-font-size-time: 0.8125rem;
+    --plyr-font-size-menu: 0.8125rem;
+    --plyr-font-size-base: 0.9375rem;
+    --plyr-font-size-large: 1.125rem;
+    --plyr-font-size-xlarge: 1.3125rem;
+}
+
 /* Player */
 
 @keyframes plyr-progress {
@@ -1356,4 +1373,14 @@ a.plyr__control {
 
 .plyr [hidden] {
     display: none !important;
+}
+
+/* Last in the file, so it wins over Plyr's own `:focus { outline: 0 }`.
+   Plyr shows its ring only after it sees the Tab key (.plyr__tab-focus);
+   :focus-visible shows it for any keyboard focus. */
+.plyr:focus-visible,
+.plyr__control:focus-visible,
+.plyr--full-ui input[type=range]:focus-visible {
+    outline: 0.125rem solid var(--bs-link-color);
+    outline-offset: 0.125rem;
 }

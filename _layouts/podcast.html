@@ -6,7 +6,7 @@ layout: podcast
 {% include nav.html %}
 {% assign breadcrumb_href = site.baseurl | append: '/' | append: page.parent | append: '/' %}
 {% include breadcrumb.html href=breadcrumb_href label=page.folder %}
-<main id="main-content">
+<main id="main-content" tabindex="-1">
   <article>
     {% include jumbotron.html %}
     <div class="container">

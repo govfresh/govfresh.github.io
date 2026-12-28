@@ -215,6 +215,16 @@ strong {
     width: 240px;
     position: sticky;
     top: var(--site-sticky-offset);
+    /* A long TOC scrolls inside itself; without a cap, the links below the
+       screen's bottom edge could never be scrolled to (the sidebar is
+       sticky), and a focused one sat off screen (WCAG 2.4.11). */
+    max-height: calc(100vh - var(--site-sticky-offset) * 2);
+    overflow-y: auto;
+}
+
+/* With the fixed CTA banner on the page, stop the TOC above it. */
+body:has(#cta-banner) .toc-sidebar {
+    max-height: calc(100vh - var(--site-sticky-offset) * 2 - var(--gf-cta-banner-height));
 }
 
 @media (max-width: 991.98px) {
@@ -484,6 +494,13 @@ strong {
 
 .gf-map-path { stroke: var(--bs-body-color); }
 
+/* Leaflet sizes the zoom buttons' + and − in px (leaflet.css), which
+   ignores the reader's font size setting (WCAG 1.4.4). Same size, in rem. */
+.gf-map .leaflet-bar .leaflet-control-zoom-in,
+.gf-map .leaflet-bar .leaflet-control-zoom-out {
+    font-size: 1.15rem;
+}
+
 [data-bs-theme=dark] .gf-map .leaflet-tile {
     filter: invert(1) hue-rotate(180deg) brightness(0.95) contrast(0.9);
 }
@@ -581,10 +598,32 @@ strong {
     outline-offset: -0.125rem;
 }
 
+/* youtube.html (lite-youtube-embed). The component caps itself at 720px;
+   fill the column like an iframe would. `body` outranks lite-yt-embed.css,
+   which loads later. In a .ratio box, Bootstrap's `.ratio > *` sizes it. */
+body lite-youtube {
+    max-width: 100%;
+}
+
+/* The play button covers the whole poster and the component clips at its
+   edge, so an offset ring would be cut off. Draw it inset, white on the
+   dark poster. */
+lite-youtube > .lyt-playbtn:focus-visible {
+    outline: 0.1875rem solid #fff;
+    outline-offset: -0.3125rem;
+}
+
 /* bar-chart.html */
 .gf-chart-canvas {
     position: relative;
     height: 28rem;
+}
+
+/* Chart.js sets the canvas width in px and only resizes it after the
+   container changes; this keeps it inside a narrow screen meanwhile
+   (WCAG 1.4.10 reflow). */
+.gf-chart-canvas canvas {
+    max-width: 100%;
 }
 
 /* Bootstrap's dark .alert-light is a mid gray that leaves link text at 3.5:1
@@ -603,6 +642,14 @@ strong {
     font-family: var(--site-font-secondary);
     color: var(--bs-secondary-color);
     line-height: 1.5;
+}
+
+/* Contact links stack one per line with no gap, so each needs a 24px
+   target of its own (WCAG 2.5.8). */
+.icon-line a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
 }
 
 /* Fixed-width icon slot so labels start at the same x on every line
@@ -904,9 +951,24 @@ strong {
    bg/border/shadow already read clearly against the band's own opaque
    background) — no contrast-inversion. */
 
+/* Room the fixed banner takes at the bottom of the screen. Focused or
+   jumped-to content scrolls clear of it (WCAG 2.4.11 focus not obscured). */
+:root {
+    --gf-cta-banner-height: 3.5rem;
+}
+
+html:has(#cta-banner) {
+    scroll-padding-bottom: var(--gf-cta-banner-height);
+}
+
+/* Starts hidden so it never covers the page before the first scroll check.
+   visibility (not only opacity) takes its links out of the tab order while
+   hidden; the visibility transition waits for the fade to finish. */
 .cta-banner {
     opacity: 0;
+    visibility: hidden;
     pointer-events: none;
+    transition: opacity var(--site-transition), visibility var(--site-transition);
     position: fixed;
     bottom: 0;
     left: 0;
@@ -915,6 +977,12 @@ strong {
     border-top: 0.0625rem solid var(--bs-border-color);
     padding: 0.5rem 0;
     z-index: 1000;
+}
+
+.cta-banner.is-visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
 }
 
 /* Visibility (hidden below md, inline at md+) comes from Bootstrap's own
@@ -1552,8 +1620,11 @@ main a.btn, main a.btn:visited {
     z-index: 1;
 }
 
+/* The ring goes on the whole card (below); the link's own text also
+   underlines, so the focused link itself changes too (WCAG 2.4.7). */
 .card a.card-link:focus-visible {
     outline: none;
+    text-decoration: underline;
 }
 
 .card:has(a.card-link:focus-visible) {

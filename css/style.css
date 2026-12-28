@@ -59,7 +59,8 @@
     /* DM bubble colors — dark mode */
     --dm-bubble-q-bg: #1a1a1a;
     --dm-bubble-q-color: #fff;
-    --dm-bubble-a-bg: #2a2a2a;
+    /* #262626, not #2a2a2a: keeps the link blue at 4.6:1 (WCAG 1.4.3). */
+    --dm-bubble-a-bg: #262626;
     --dm-bubble-a-color: #fff;
 
 }

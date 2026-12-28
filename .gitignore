@@ -7,3 +7,5 @@ license.md
 .claude/
 .vscode/
 node_modules/
+ramp-check-report/
+test-results/

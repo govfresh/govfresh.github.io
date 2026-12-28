@@ -1,0 +1,15 @@
+{% comment %}
+  A YouTube video that loads only when someone presses play
+  (lite-youtube-embed, vendored in assets/gf-ui/lite-yt-embed/). On load the
+  page shows YouTube's poster image and one labeled play button, with no
+  YouTube frame, cookies or player script. Same approach as ScanGov's sites.
+  Accessibility scans see one named button, not YouTube's player internals,
+  which fail WCAG checks we can't fix.
+  Params: id (the YouTube video id), title (names the button "Play: title"),
+  class (wrapper classes, e.g. "ratio ratio-16x9 mb-4 border").
+  Browsers run a module script once per page, so a page with several videos
+  loads the player once.
+{% endcomment %}
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/gf-ui/lite-yt-embed/lite-yt-embed.css">
+<div{% if include.class %} class="{{ include.class }}"{% endif %}><lite-youtube videoid="{{ include.id | escape }}" playlabel="Play: {{ include.title | escape }}" params="modestbranding=1&amp;rel=0"></lite-youtube></div>
+<script type="module" src="{{ site.baseurl }}/assets/gf-ui/lite-yt-embed/lite-yt-embed.js"></script>
