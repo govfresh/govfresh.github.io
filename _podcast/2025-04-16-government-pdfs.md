@@ -44,6 +44,7 @@ In this episode, I speak with Department of Civic Things CEO Rebecca Woodbury. R
 * [PDF: Still Unfit for Human Consumption, 20 Years Later](https://www.nngroup.com/articles/pdf-unfit-for-human-consumption/)
 * [Why governments should get rid of PDF documents](https://deptofcivicthings.com/why-governments-should-get-rid-of-pdf-documents/)
 * [The elephant in the new accessibility law: PDFs](https://deptofcivicthings.com/the-elephant-in-the-new-accessibility-law-pdfs/)
+{: .gf-targets}
 
 
 ## About Rebecca

@@ -148,6 +148,6 @@ Every government website should have complete metadata. Having this shows a comm
 
 * [Metadata and tags you should include in your website](https://search.gov/indexing/metadata.html) (Digital.gov)
 * [What's in the head? Metadata in HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/The_head_metadata_in_HTML) (Mozilla Developer Network)
-* [Open Graph protocol](https://ogp.me/)
+* [Open Graph protocol](https://ogp.me/){: .gf-target}
 * [A Guide to Sharing for Webmasters](https://developers.facebook.com/docs/sharing/webmasters/) (Meta)
 * [Getting started with Cards](https://developer.twitter.com/en/docs/twitter-for-websites/cards/guides/getting-started) (X)

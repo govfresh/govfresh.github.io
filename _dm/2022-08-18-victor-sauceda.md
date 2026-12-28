@@ -119,4 +119,4 @@ Our Digital Literacy Course helps individuals thrive in their tech journeys. Som
 
 If you would like to get involved or find out how you can support, reach me at the contact information below. We are currently looking for mentors, volunteers, and hiring partners and more.
 
-[Let’s set up some time to chat.](https://www.victorycode.co/contact-us)
+[Let’s set up some time to chat.](https://www.victorycode.co/contact-us){: .gf-target}

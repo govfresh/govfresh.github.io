@@ -107,3 +107,4 @@ Several organizations provide valuable resources and guidance for ZTA implementa
 - [Zero Trust Architecture](https://www.nist.gov/publications/zero-trust-architecture)
 - [Zero Trust Architecture](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf)
 - [Implementing a Zero Trust Architecture](https://www.nccoe.nist.gov/sites/default/files/legacy-files/zt-arch-fact-sheet.pdf)
+{: .gf-targets}

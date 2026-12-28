@@ -40,19 +40,19 @@ contributors:
 * 1 in 4 Americans live with some type of disability. 
 * Over 12% of adults have a cognitive disability, like autism, attention deficit, and dyslexia.
 * Non-compliance puts your agency at risk for lawsuits.
-* [People don’t like PDFs.](https://deptofcivicthings.com/why-governments-should-get-rid-of-pdf-documents/)
+* [People don’t like PDFs.](https://deptofcivicthings.com/why-governments-should-get-rid-of-pdf-documents/){: .gf-target}
 
 
 ## What they say 💬 
 
-[U.S. Department of Justice:](https://www.justice.gov/opa/pr/justice-department-publish-final-rule-strengthen-web-and-mobile-app-access-people)
+[U.S. Department of Justice:](https://www.justice.gov/opa/pr/justice-department-publish-final-rule-strengthen-web-and-mobile-app-access-people){: .gf-target}
 
 
 
 * “For far too long, people with disabilities have been left behind as we've witnessed more services and government activity increasingly move online.”
 * “The rule, which clarifies the standards for making mobile apps and websites accessible, is vital to people’s ability to use and benefit from public programs and services.”
 
-[Civil Rights Division, U.S. Department of Justice:](https://www.ada.gov/resources/2024-03-08-web-rule/)
+[Civil Rights Division, U.S. Department of Justice:](https://www.ada.gov/resources/2024-03-08-web-rule/){: .gf-target}
 
 
 
@@ -184,6 +184,7 @@ Reading:
 
 * [Fact sheet: New rule on the accessibility of web content and mobile apps provided by state and local governments](https://www.ada.gov/resources/2024-03-08-web-rule/)
 * [What local governments need to know about the new accessibility law](https://deptofcivicthings.com/what-local-governments-need-to-know-about-the-new-accessibility-law/)
+{: .gf-targets}
 
 Orgs:
 
@@ -191,3 +192,4 @@ Orgs:
 
 * [WebAIM: Web Accessibility In Mind](https://webaim.org/)
 * [AY11 Project](https://www.a11yproject.com/)
+{: .gf-targets}

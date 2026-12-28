@@ -155,6 +155,7 @@ A selection:
 * [Shield AI](https://shield.ai/)
 * [Skydio](https://www.skydio.com/)
 * [SpaceX](https://www.spacex.com/)
+{: .gf-targets}
 
 ## Apolitical (?) 🟣 
 
@@ -194,3 +195,4 @@ Key quotes:
 
 * [American Dynamism on YouTube](https://www.youtube.com/playlist?list=PLM4u6XbiXf5pAKmk1AeZ9964KGScf4lHM)
 * [Make Government Cool Again](https://boyle.substack.com/p/make-government-cool-again)
+{: .gf-targets}

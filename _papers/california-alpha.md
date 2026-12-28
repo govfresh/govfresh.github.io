@@ -300,6 +300,7 @@ California Alpha was comprised the following team members:
 * [Content guide](https://github.com/cagov/handbook-cadotgov/blob/master/docs/content.md)
 * [Operations](https://github.com/cagov/handbook-cadotgov/blob/master/docs/operations.md)
 * [Product](https://github.com/cagov/handbook-cadotgov/blob/master/docs/product.md)
+{: .gf-targets}
 
 
 ### Work
@@ -314,19 +315,20 @@ California Alpha was comprised the following team members:
         * [Lifeline Services](https://github.com/cagov/UX/issues/64)
         * [Disaster Recovery](https://github.com/cagov/UX/issues/99)
 * [Releases](https://github.com/cagov/Alpha/releases)
+{: .gf-targets}
 
 
 ### Communications
 
 
 
-* [Re-imagining CA.gov](https://medium.com/cadotgov/re-imagining-ca-gov-how-can-california-government-better-serve-its-people-c3212f843f1d)
-* [Introducing the Alpha Team](https://innovation.ca.gov/blog/posts/introducing-the-ca-gov-alpha-team/)
-* [Alpha.CA.gov product release 1](https://innovation.ca.gov/blog/posts/alpha-ca-gov-product-release-1/)
-* [Lessons learned translating Alpha.ca.gov release 1](https://innovation.ca.gov/blog/posts/alpha-ca-gov-spanish-translation/)
-* [Alpha.CA.gov product release 2](https://innovation.ca.gov/blog/posts/alpha-ca-gov-product-release-2/)
-* [Why Alpha is prioritizing APIs](https://innovation.ca.gov/blog/posts/alpha-ca-gov-APIs/)
-* [Alpha.CA.gov product release 3](https://innovation.ca.gov/blog/posts/alpha-ca-gov-product-release-2/)
+* [Re-imagining CA.gov](https://medium.com/cadotgov/re-imagining-ca-gov-how-can-california-government-better-serve-its-people-c3212f843f1d){: .gf-target}
+* [Introducing the Alpha Team](https://innovation.ca.gov/blog/posts/introducing-the-ca-gov-alpha-team/){: .gf-target}
+* [Alpha.CA.gov product release 1](https://innovation.ca.gov/blog/posts/alpha-ca-gov-product-release-1/){: .gf-target}
+* [Lessons learned translating Alpha.ca.gov release 1](https://innovation.ca.gov/blog/posts/alpha-ca-gov-spanish-translation/){: .gf-target}
+* [Alpha.CA.gov product release 2](https://innovation.ca.gov/blog/posts/alpha-ca-gov-product-release-2/){: .gf-target}
+* [Why Alpha is prioritizing APIs](https://innovation.ca.gov/blog/posts/alpha-ca-gov-APIs/){: .gf-target}
+* [Alpha.CA.gov product release 3](https://innovation.ca.gov/blog/posts/alpha-ca-gov-product-release-2/){: .gf-target}
 * Done/doing
     * [Week of Dec 9](https://innovation.ca.gov/blog/posts/done-doing-dec-9-dec-13/)
     * [Week of Jan 27](https://innovation.ca.gov/blog/posts/alpha-ca-gov-jan-27-feb-2/?par=1)
@@ -344,6 +346,7 @@ Sample Alpha practices adopted by COVID-19 response team:
 * [Prioritizing User Needs in a Crisis](https://innovation.ca.gov/blog/posts/prioritizing-users-in-a-crisis-building-covid19-ca-gov/)
 * [Team Care in a Crisis](https://innovation.ca.gov/blog/posts/team-care-in-a-crisis/)
 * [Plain Language and the Digital Crisis Standard](https://innovation.ca.gov/blog/posts/the-everyday-magic-of-plain-language/)
+{: .gf-targets}
 
 
 ---

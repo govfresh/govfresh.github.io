@@ -23,4 +23,4 @@ Welcome to GovFresh Signal, the official GovFresh newsletter.
 
 Every two weeks, we'll share conversations, observations, and what we're paying attention to.
 
-[Subscribe to GovFresh Signal.](/subscribe)
+[Subscribe to GovFresh Signal.](/subscribe){: .gf-target}

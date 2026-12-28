@@ -99,3 +99,4 @@ Government:
 
 * [RSS on Wikipedia](https://en.wikipedia.org/wiki/RSS#Interoperability)
 * [How to Create an RSS Feed](https://www.wikihow.com/Create-an-RSS-Feed)
+{: .gf-targets}

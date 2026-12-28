@@ -57,3 +57,4 @@ From the [RFI](https://www.regulations.gov/document/ONCD-2023-0002-0001):
 
 - [Fact Sheet: Office of the National Cyber Director Requests Public Comment on Open-Source Software Security and Memory Safe Programming Languages](https://www.whitehouse.gov/oncd/briefing-room/2023/08/10/fact-sheet-office-of-the-national-cyber-director-requests-public-comment-on-open-source-software-security-and-memory-safe-programming-languages/)
 - [Request for Information on Open-Source Software Security: Areas of Long-Term Focus and Prioritization](https://www.regulations.gov/document/ONCD-2023-0002-0001)
+{: .gf-targets}

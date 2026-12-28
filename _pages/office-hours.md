@@ -24,9 +24,9 @@ img-alt: "Seedling icon"
 - Civic hacking
 - Web standards
 - Open source/data/innovation/culture
-- [CityCamp](https://citycamp.com/)
-- [GovFresh](https://govfresh.com/)
-- [ScanGov](https://scangov.com/)
+- [CityCamp](https://citycamp.com/){: .gf-target}
+- [GovFresh](https://govfresh.com/){: .gf-target}
+- [ScanGov](https://scangov.com/){: .gf-target}
 
 ## Problems joining?
 

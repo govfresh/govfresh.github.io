@@ -104,3 +104,4 @@ It is crucial to consult with legal professionals to ensure that your company’
 - [Data protection and working remotely](https://gdpr.eu/working-remotely-data-security/)
 - [What are the GDPR Fines?](https://gdpr.eu/fines/)
 - [Writing a GDPR-compliant privacy notice](https://gdpr.eu/privacy-notice/)
+{: .gf-targets}

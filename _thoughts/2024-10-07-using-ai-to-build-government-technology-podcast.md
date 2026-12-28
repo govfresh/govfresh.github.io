@@ -30,6 +30,7 @@ Using source material from official government websites, PDFs and YouTube channe
 * [NIST Cybersecurity Framework](https://govfresh.com/research/nist-cybersecurity-framework)
 * [TechFAR](https://govfresh.com/research/techfar)
 * [Zero Trust](https://govfresh.com/research/zero-trust)
+{: .gf-targets}
 
 ## Takeaways
 

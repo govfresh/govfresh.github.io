@@ -27,6 +27,7 @@ We built a hoverable map of weekly notifiable disease cases across the United St
 Data used for this project:
 
 * [National Notifiable Diseases Surveillance System API](https://data.cdc.gov/NNDSS/NNDSS-Weekly-Data/x9gk-5huc)
+{: .gf-targets}
 
 ## Kudos
 

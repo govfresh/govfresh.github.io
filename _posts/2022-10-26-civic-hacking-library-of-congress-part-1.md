@@ -27,6 +27,7 @@ In [October](https://blogs.loc.gov/law/2022/09/introducing-the-congress-gov-api/
 Data used for this project:
 
 * [api.congress.gov](https://api.congress.gov/)
+{: .gf-targets}
 
 ## Repo
 
@@ -41,6 +42,7 @@ Issues we submitted:
 * [CORS error](https://github.com/LibraryOfCongress/api.congress.gov/issues/33)
 * [Sponsored legislation API URL not correct?](https://github.com/LibraryOfCongress/api.congress.gov/issues/50)
 * [Improve member photo quality](https://github.com/LibraryOfCongress/api.congress.gov/issues/53)
+{: .gf-targets}
 
 ## Kudos
 

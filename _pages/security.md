@@ -13,3 +13,4 @@ permalink: /security/
 ## Reporting
 
 - [GovFresh security.txt](https://govfresh.com/security.txt)
+{: .gf-targets}

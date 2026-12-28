@@ -131,6 +131,7 @@ Examples:
 * [Hawaii](https://data.hawaii.gov/policies-and-documents/)
 * [Buffalo](https://data.buffalony.gov/stories/s/City-of-Buffalo-Open-Data-Policy/xhgt-q9im/)
 * [Minneapolis](https://www.minneapolismn.gov/government/charter-and-code-of-ordinances/city-policies/open-data-policy/)
+{: .gf-targets}
 
 When you’re ready to create your own policy, the Sunlight Foundation has this [step-by-step guide](https://opendatapolicyhub.sunlightfoundation.com/step-by-step/).
 
@@ -158,6 +159,7 @@ Others:
 * [City of Chicago](https://data.cityofchicago.org/)
 * [City of Boise](https://opendata.cityofboise.org/)
 * [City of Detroit](https://data.detroitmi.gov/)
+{: .gf-targets}
 
 
 ## Datasets 📋
@@ -170,7 +172,7 @@ City and county governments make datasets available for the public.
 * [Austin](https://data.austintexas.gov/browse) lists the datasets published by city departments, including 311 calls, traffic camera locations, building permits and lost pets.
 * [Sioux Falls](https://catalog.data.gov/dataset/sales-tax-growth-e8c38) makes sales tax data available, showing growth over time. 
 * [Philadelphia](https://atlas.phila.gov/) lets residents find data about any building in the city, including property deeds, historic photos and polling places for the next election date.
-* [More](https://www.toucantoco.com/en/blog/the-10-best-open-data-portals)
+* [More](https://www.toucantoco.com/en/blog/the-10-best-open-data-portals){: .gf-target}
 
 A few ideas for data that makes government work for the people: \
 
@@ -191,6 +193,7 @@ There are software platforms that governments use to publish open datasets. A fe
 * [CKAN](https://ckan.org/)
 * [DKAN](https://dkan.readthedocs.io/en/latest/introduction/overview.html)
 * [Socrata](https://dev.socrata.com/)
+{: .gf-targets}
 
 
 ## Guidelines 🗺️
@@ -215,6 +218,7 @@ GovFresh has two resources to learn more:
 
 * [Brief: Open source AI](https://govfresh.com/briefs/open-source-ai)
 * [How government can help build better AI](https://govfresh.com/thoughts/how-government-can-support-better-ai)
+{: .gf-targets}
 
 
 ## Go deeper ⛏️
@@ -225,6 +229,7 @@ GovFresh has two resources to learn more:
 * [California Open Data Publishers Handbook](https://docs.data.ca.gov/california-open-data-publishers-handbook)
 * [Open Government Data: The Book](https://opengovdata.io/2014/maturity-model-for-prioritization/) 
 * [The Data Quality Campaign](https://dataqualitycampaign.org/our-work/people-need-access-to-data/)
+{: .gf-targets}
 
 
 ## Get started 👟

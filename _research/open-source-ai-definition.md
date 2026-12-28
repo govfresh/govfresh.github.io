@@ -84,3 +84,4 @@ The stable release of OSAID 1.0 marks a significant milestone in establishing cl
 * [OSAID Timeline – Open Source Initiative](https://opensource.org/OSAI-timeline)
 * [The Open Source AI Definition – 1.0 – Open Source Initiative](https://opensource.org/OSAI-definition-1.0)
 * [The Open Source AI Definition — by The Open Source Initiative](https://opensource.org/ai)
+{: .gf-targets}

@@ -25,3 +25,4 @@ Related:
 - [Project ScanGov](https://scangov.org)
 - [ScanGov Standards](https://standards.scangov.org)
 - [ScanGov](https://scangov.com)
+{: .gf-targets}

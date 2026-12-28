@@ -104,3 +104,4 @@ The key difference lies in ownership, control, and objectives:
 * [Public AI: Infrastructure for the Common Good](https://publicai.network/whitepaper)
 * [Public AI Network | A coalition to build public AI](https://publicai.network/)
 * [Why This is the Moment for Public AI](https://www.youtube.com/watch?v=E3WkWuR9g0s)
+{: .gf-targets}

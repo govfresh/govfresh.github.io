@@ -148,13 +148,13 @@ Notable government open source projects include:
 
 
 
-* [U.S. Web Design System](https://github.com/uswds/uswds)
+* [U.S. Web Design System](https://github.com/uswds/uswds){: .gf-target}
 * [Ghidra](https://github.com/NationalSecurityAgency/ghidra) software reverse engineering framework (NSA)
-* [California Design System](https://github.com/cagov/design-system)
-* [Files and infrastructure to run vote.gov website](https://github.com/usagov/vote-gov)
-* [Federal Election Commission website content management system](https://github.com/fecgov/fec-cms)
-* [Canadian Digital Service website](https://github.com/cds-snc/digital-canada-ca)
-* [Government of Canada Notify](https://github.com/search?q=topic%3Anotification-canada-ca+org%3Acds-snc&type=Repositories)
+* [California Design System](https://github.com/cagov/design-system){: .gf-target}
+* [Files and infrastructure to run vote.gov website](https://github.com/usagov/vote-gov){: .gf-target}
+* [Federal Election Commission website content management system](https://github.com/fecgov/fec-cms){: .gf-target}
+* [Canadian Digital Service website](https://github.com/cds-snc/digital-canada-ca){: .gf-target}
+* [Government of Canada Notify](https://github.com/search?q=topic%3Anotification-canada-ca+org%3Acds-snc&type=Repositories){: .gf-target}
 
 
 ## Industry open source 🏢
@@ -176,6 +176,7 @@ The private sector buys, builds and funds open source.
 * [Microsoft](https://github.com/microsoft)
 * [AWS](https://aws.amazon.com/opensource/)
 * [Meta](https://opensource.fb.com/)
+{: .gf-targets}
 
 **Funding:**
 
@@ -225,3 +226,4 @@ Orgs:
 * [Open Source Initiative](https://opensource.org/)
 * [Software Freedom Conservancy](https://sfconservancy.org/)
 * [Open Source Security Foundation](https://openssf.org/)
+{: .gf-targets}

@@ -48,6 +48,7 @@ In this episode, Angie and I discuss setting the California Alpha foundation.
 * [California 2019 Budget- Creation of ODI ](https://ebudget.ca.gov/2019-20/pdf/Enacted/BudgetSummary/StatewideIssuesandVariousDepartments.pdf)
 * [How civic hackers helped California's DMV get digital momentum](https://govfresh.com/signal/how-civic-hackers-helped-californias-dmv-get-digital-momentum)
 * [Francis Maude 2013 Letter on Open Government and Digital Strategy in UK](https://www.gov.uk/government/publications/government-digital-strategy/government-digital-strategy) 
+{: .gf-targets}
 
 ## About Angie
 

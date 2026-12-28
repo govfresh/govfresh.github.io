@@ -35,4 +35,4 @@ It’s been an honor to make this with so many amazing people committed to publi
 
 Much love to everyone who made this possible.
 
-[Get Proudly Serving.](https://proudlyservingbook.com/)
+[Get Proudly Serving.](https://proudlyservingbook.com/){: .gf-target}

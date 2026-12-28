@@ -105,7 +105,7 @@ Core components of open civic organizations include publicly available:
 
 
 
-* [README](https://govfresh.com/thoughts/government-readme)
+* [README](https://govfresh.com/thoughts/government-readme){: .gf-target}
 * Repository
 * URL
 * Project board

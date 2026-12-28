@@ -93,3 +93,4 @@ The cloud.gov team, part of the U.S. General Services Administration's Technolog
 - [Infrastructure under cloud.gov](https://cloud.gov/docs/technology/iaas/)
 - [What the cloud.gov PaaS offers](https://cloud.gov/docs/technology/responsibilities/)
 - [cloud.gov pricing](https://cloud.gov/pricing/)
+{: .gf-targets}

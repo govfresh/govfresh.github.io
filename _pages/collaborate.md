@@ -19,6 +19,7 @@ GovFresh is an [open civic organization](https://oco.govfresh.com). We work in t
 - [Repository](https://github.com/govfresh/govfresh.github.io)
 - [Project board](https://github.com/orgs/govfresh/projects/2/views/1)
 - [Issues](https://github.com/govfresh/govfresh.github.io/issues)
+{: .gf-targets}
 
 ## Contributions
 
@@ -33,43 +34,48 @@ Contribution types:
 ## Thoughts
 
 - [Thoughts](/thoughts) are editorial contributions with an idea/opinion on a particular topic.
-- [Contribute to Thoughts](https://forms.gle/gm8REnxgwXUjsWWq7)
+- [Contribute to Thoughts](https://forms.gle/gm8REnxgwXUjsWWq7){: .gf-target}
 
 ## Briefs
 
 - [Briefs](/brief) are Smart Brevity style overviews on a specific topic.
-- [Contribute to Briefs](https://forms.gle/gm8REnxgwXUjsWWq7)
+- [Contribute to Briefs](https://forms.gle/gm8REnxgwXUjsWWq7){: .gf-target}
 
 ## Demos
 
 - [Demos](/demos) are video presentations of a new launch (website, app, feature).
-- [Share a Demo](https://forms.gle/gm8REnxgwXUjsWWq7)
+- [Share a Demo](https://forms.gle/gm8REnxgwXUjsWWq7){: .gf-target}
 
 ## Sponsor
 
 - [Sponsor our work](/sponsor)
+{: .gf-targets}
 
 ## Community
 
 - [Join the community](/community)
+{: .gf-targets}
 
 ## Connect
 
 - [Subscribe to our newsletter](/subscribe)
 - [Connect on social media](/connect)
 - [Start or join a discussion](https://github.com/govfresh/govfresh.github.io/discussions)
+{: .gf-targets}
 
 ## News tips/pitches
 
 - [Signal](/signal) is where we post timely news and our newsletter.
-- [Send a tip/pitch](https://forms.gle/gm8REnxgwXUjsWWq7)
+- [Send a tip/pitch](https://forms.gle/gm8REnxgwXUjsWWq7){: .gf-target}
 
 ## General
 
 - [Submit an issue on GitHub](https://github.com/govfresh/govfresh.github.io/issues/new/choose)
+{: .gf-targets}
 
 ## Contact
 
 Questions or need a different way to connect with us?
 
 - [Contact us](/contact)
+{: .gf-targets}

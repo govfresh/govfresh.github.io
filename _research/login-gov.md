@@ -70,3 +70,4 @@ Login.gov offers comprehensive resources for developers seeking to integrate the
 - [Impact story: DOL](https://login.gov/partners/impact-stories/dol/)
 - [State, local, and territories](https://login.gov/partners/state-and-local/)
 - [Welcome to the Login.gov developer guide](https://developers.login.gov/)
+{: .gf-targets}

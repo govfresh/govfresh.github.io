@@ -48,3 +48,4 @@ Be sure to also listen to [California Alpha (Part 1)](/episode/california-alpha-
 * [State Website Redesign Could Influence Other Departments, Processes](https://insider.govtech.com/california/news/state-website-redesign-could-influence-other-departments-processes.html)
 * [The Time Has Come for Alpha 2.0](https://insider.govtech.com/california/news/commentary-the-time-has-come-for-alpha-2-0)
 * [Introducing the Alpha Team - ODI Blog](https://innovation.ca.gov/blog/posts/introducing-the-ca-gov-alpha-team/)
+{: .gf-targets}

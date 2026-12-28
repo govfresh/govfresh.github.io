@@ -38,7 +38,7 @@ We adhere to the [Chatham House Rule](https://en.wikipedia.org/wiki/Chatham_Hous
 
 ## Code of conduct
 
-[GovFresh code of conduct](/conduct/)
+[GovFresh code of conduct](/conduct/){: .gf-target}
 
 ## Join
 

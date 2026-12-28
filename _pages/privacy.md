@@ -11,7 +11,7 @@ All pages on this website are served using [HTTPS](https://en.wikipedia.org/wiki
 
 ## Policy
 
-[GovFresh privacy policy](/privacy-policy/)
+[GovFresh privacy policy](/privacy-policy/){: .gf-target}
 
 ## Disclosures
 
