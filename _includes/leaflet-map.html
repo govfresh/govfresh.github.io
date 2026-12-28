@@ -14,6 +14,8 @@
   also show as a table in a closed "List of places" accordion under the map
   (the same data accordion as bar-chart.html). On touch screens a one-finger
   swipe scrolls the page; pinching zooms and moves the map.
+  Pins too close together to tap apart show as one numbered badge; it
+  zooms in to split them, or lists them if they share one spot.
 {% endcomment %}
 <link rel="stylesheet" href="{{ site.baseurl }}/assets/gf-ui/leaflet/leaflet.css">
 <div class="gf-map{% if include.size == "compact" %} gf-map-compact{% endif %}">
