@@ -323,7 +323,7 @@ body:has(#cta-banner) .toc-sidebar {
         justify-content: center;
         gap: 0.35em;
         font-size: 0.85rem;
-        min-height: 2.25rem;
+        min-height: 44px; /* WCAG 2.5.5 */
         padding: 0.25rem 0.75rem;
     }
 }
@@ -655,13 +655,8 @@ lite-youtube > .lyt-playbtn:focus-visible {
     line-height: 1.5;
 }
 
-/* Contact links stack one per line with no gap, so each needs a 24px
-   target of its own (WCAG 2.5.8). */
-.icon-line a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 24px;
-}
+/* Contact links stack one per line with no gap, so each is a 44px target
+   of its own (WCAG 2.5.5); see "Target size" at the end of this file. */
 
 /* Fixed-width icon slot so labels start at the same x on every line
    (calendar, calendar-check, clock and user icons differ in width). */
@@ -715,8 +710,9 @@ lite-youtube > .lyt-playbtn:focus-visible {
     margin-bottom: 1rem;
 }
 .img-credit p { margin-bottom: 0; }
-/* 24px-tall rows: each link is a 24px touch target (WCAG 2.5.8). */
-.img-credit a { display: inline-block; text-decoration: underline; }
+/* The download link is alone on its line, so a 44px target (.gf-target);
+   the credit link sits after "Photo by:". */
+.img-credit a { text-decoration: underline; }
 .img-credit a:hover { text-decoration: none; }
 
 /* Card body text — a card's description paragraph, or a secondary byline/
@@ -841,7 +837,6 @@ lite-youtube > .lyt-playbtn:focus-visible {
 
 .toc-list li {
     margin-inline-start: 0;
-    margin-bottom: 0.25rem;
 }
 
 .toc-list li.toc-h3 {
@@ -1801,6 +1796,10 @@ blockquote p, blockquote ul {
     font-weight: normal;
 }
 .infobox td { padding-right: 0; }
+/* A label lines up with the first line of its value, which may be a 44px
+   link (see "Target size"). */
+.infobox th,
+.infobox td { vertical-align: baseline; }
 .article-body .infobox .table th[scope="row"] { width: 40%; }
 /* A map in an infobox: shorter, and with no "List of places" under it,
    since the box's own rows give the place and its coordinates. */
@@ -1846,11 +1845,9 @@ blockquote p, blockquote ul {
 .gf-search-list > li:first-child { border-top: 1px solid var(--bs-border-color); }
 /* A group's heading already has a rule under it. */
 .gf-search-group h2 + .gf-search-list > li:first-child { border-top: 0; }
-/* At least 24px tall to press (WCAG 2.5.8), and kept clear of the page
-   edges when the arrow keys move focus to it (2.4.11). */
+/* 44px tall to press (WCAG 2.5.5, see "Target size" at the end), and kept
+   clear of the page edges when the arrow keys move focus to it (2.4.11). */
 .gf-search-name {
-    display: inline-block;
-    min-height: 24px;
     font-weight: normal;
     scroll-margin: 4rem 0;
 }
@@ -1860,13 +1857,9 @@ blockquote p, blockquote ul {
     color: var(--bs-secondary-color);
     font-size: 0.9rem;
 }
-/* 24px targets (WCAG 2.2, 2.5.8) and room above a sticky header (2.4.11). */
+/* 44px targets (see "Target size") and room above a sticky header (2.4.11). */
 .gf-search-more { margin-top: 0.75rem; }
-.gf-search-more a {
-    display: inline-block;
-    min-height: 24px;
-    scroll-margin: 4rem 0;
-}
+.gf-search-more a { scroll-margin: 4rem 0; }
 .gf-search-group { margin-bottom: 1.5rem; }
 /* Matched words: a tint of the link colour on the page (not the browser's
    yellow), in the body text colour. Link blue on its own tint can't reach
@@ -1892,4 +1885,153 @@ mark.search-hit {
         color: CanvasText;
         border-color: CanvasText;
     }
+}
+
+/* Target size.
+   WCAG 2.5.8 (AA) asks for 24px; 2.5.5 (AAA) for 44 by 44 CSS px, except a
+   link inside a sentence. The 24px floor sits in :where(), which has no
+   specificity, so every 44px rule below wins over it. min-height does
+   nothing to an inline link, so links in sentences are left alone. Card
+   children are left out: the stretched link makes the whole card the
+   target. Hidden text is too: min-height would beat Bootstrap's 1px
+   height on a hidden skip link. The exceptions are a second rule, not a
+   :not() in the first: PurgeCSS (lukefretwell.github.io) drops a :where()
+   that holds a :not(). Checked by scripts/check-targets.mjs. */
+:where(a, button) {
+    min-height: 24px;
+    min-width: 24px;
+}
+
+:where(.card a, .card button, .stretched-link, .visually-hidden, .visually-hidden-focusable:not(:focus):not(:focus-within)) {
+    min-height: 0;
+    min-width: 0;
+}
+
+/* Buttons and icon controls: 44 by 44, label centered. */
+.btn,
+.btn-close,
+.navbar-toggler,
+.page-link,
+.share a,
+.share-copy-btn,
+.icon-link,
+.gf-map .leaflet-bar a,
+.gf-map .leaflet-popup-close-button {
+    min-height: 44px;
+    min-width: 44px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35em;
+}
+
+.page-link,
+.share a,
+.share-copy-btn,
+.icon-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Bootstrap's close button is a 1em box plus padding; size the whole box. */
+.btn-close {
+    box-sizing: border-box;
+    width: 44px;
+    height: 44px;
+}
+
+/* Leaflet sizes its zoom buttons (30px) and popup close (24px) in px with a
+   fixed line-height; set the box and center the glyph. */
+.gf-map .leaflet-bar a {
+    width: 44px;
+    height: 44px;
+    line-height: 44px;
+}
+
+.gf-map .leaflet-popup-close-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+}
+
+.navbar-brand,
+.form-control,
+.form-select,
+.accordion-button,
+.dropdown-item {
+    min-height: 44px;
+}
+
+.navbar-brand { min-width: 44px; }
+
+.dropdown-menu {
+    --bs-dropdown-item-padding-y: 0.625rem;
+}
+
+.dropdown-item {
+    display: flex;
+    align-items: center;
+}
+
+.nav-link { min-width: 44px; }
+
+/* Checkboxes and radios: the label is pressed too, so the row is 44px. */
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    min-height: 44px;
+}
+
+.form-check-inline { display: inline-flex; }
+
+.form-check .form-check-input {
+    margin-top: 0;
+    flex-shrink: 0;
+}
+
+/* A link alone on its line (breadcrumbs, footer links, the table of
+   contents, link lists, search results, contact lines, a link alone in a
+   table cell, timeline titles and dates): a 44px box with its text
+   centered in it. In a site's own markup, .gf-target marks one such link
+   and .gf-targets a list whose links are all such links. Inline-block, not
+   flex: flex would split "a <mark>b</mark> c" into separate items and drop
+   the spaces between them. The padding brings one line up to 44px. */
+.gf-target,
+.gf-targets li > a,
+.timeline-item a,
+.breadcrumb-item > a,
+.footer-nav a,
+.footer-bar p a,
+.toc-link,
+.link-list li > a,
+.link-columns li > a,
+.gf-search-name,
+.gf-search-more a,
+.bio-more-link a,
+.icon-line a,
+.table td > a,
+.table td > time > a,
+.table th > a {
+    display: inline-block;
+    min-height: 44px;
+    min-width: 44px;
+    padding-block: max(0px, calc((44px - 1lh) / 2));
+}
+
+/* The 44px breadcrumb links are taller than the current page's text and
+   the separators, so center every item on the line. */
+.breadcrumb {
+    align-items: center;
+}
+
+.breadcrumb-item {
+    display: flex;
+    align-items: center;
 }
