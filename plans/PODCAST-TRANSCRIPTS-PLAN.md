@@ -6,14 +6,14 @@ Status: In progress (2026-12-28). The raw Whisper text for all 14 episodes is in
 
 4 of 14 episodes are cleaned up and live: govfresh-podcast-11, govfresh-podcast-12, tgwn-7, and tgwn-2.
 
-Batch 1 (tgwn-6, tgwn-3, tgwn-4) is cleaned up and waiting to merge.
+Batch 1 (tgwn-6, tgwn-3, tgwn-4) and batch 2 (tgwn-5, tgwn-1, tgwn-8) are cleaned up and waiting to merge.
 
 ## Left to do
 
-7 episodes, in batches of 3, one pull request per batch:
+4 episodes, in batches of 3, one pull request per batch:
 
 1. ~~tgwn-6, tgwn-3, tgwn-4~~ (done, waiting to merge)
-2. tgwn-5, tgwn-1, tgwn-8
+2. ~~tgwn-5, tgwn-1, tgwn-8~~ (done, waiting to merge)
 3. tgwn-9, govfresh-podcast-10, govfresh-podcast-13
 4. govfresh-podcast-14
 
@@ -29,5 +29,4 @@ Batch 1 (tgwn-6, tgwn-3, tgwn-4) is cleaned up and waiting to merge.
 
 ## Optional
 
-- Replace the "Host" labels in tgwn-7, tgwn-2, tgwn-6, and tgwn-3 if the speakers are known.
-- tgwn-7 spells the co-host "Jessica McLeod". Luke's 2025 post spells it "Jessica MacLeod", which tgwn-6 uses. Fix tgwn-7 to match if that is right.
+- Replace the "Host" labels in tgwn-7, tgwn-2, tgwn-6, tgwn-3, tgwn-5, and tgwn-8 if the speakers are known.
