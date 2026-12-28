@@ -4,17 +4,17 @@ Status: In progress (2026-12-28). The raw Whisper text for all 14 episodes is in
 
 ## Done
 
-4 of 14 episodes are cleaned up and live: govfresh-podcast-11, govfresh-podcast-12, tgwn-7, and tgwn-2.
+10 of 14 episodes are cleaned up and live: govfresh-podcast-11, govfresh-podcast-12, tgwn-7, tgwn-2, and batches 1 and 2 (tgwn-6, tgwn-3, tgwn-4, tgwn-5, tgwn-1, tgwn-8).
 
-Batch 1 (tgwn-6, tgwn-3, tgwn-4) and batch 2 (tgwn-5, tgwn-1, tgwn-8) are cleaned up and waiting to merge.
+Batch 3 (tgwn-9, govfresh-podcast-10, govfresh-podcast-13) is cleaned up and waiting to merge.
 
 ## Left to do
 
-4 episodes, in batches of 3, one pull request per batch:
+1 episode left, one pull request per batch:
 
-1. ~~tgwn-6, tgwn-3, tgwn-4~~ (done, waiting to merge)
-2. ~~tgwn-5, tgwn-1, tgwn-8~~ (done, waiting to merge)
-3. tgwn-9, govfresh-podcast-10, govfresh-podcast-13
+1. ~~tgwn-6, tgwn-3, tgwn-4~~ (done)
+2. ~~tgwn-5, tgwn-1, tgwn-8~~ (done)
+3. ~~tgwn-9, govfresh-podcast-10, govfresh-podcast-13~~ (done, waiting to merge)
 4. govfresh-podcast-14
 
 ## How
