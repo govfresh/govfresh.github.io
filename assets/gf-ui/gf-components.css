@@ -505,6 +505,20 @@ strong {
 
 .gf-map-compact .gf-map-canvas { height: 420px; }
 
+/* On a phone the map never fills the screen, so there is always page above
+   or below it to swipe. leaflet-map.js turns off one-finger dragging on touch
+   screens and adds .gf-map-hint under the map. */
+@media (max-width: 767.98px) {
+    .gf-map-canvas { height: min(600px, 60vh); }
+    .gf-map-compact .gf-map-canvas { height: min(420px, 50vh); }
+}
+.gf-map-hint {
+    margin: 0.25rem 0 0;
+    font-family: var(--site-font-secondary);
+    font-size: var(--site-small-font-size);
+    color: var(--bs-secondary-color);
+}
+
 /* Font Awesome icon markers (icons with "html" in leaflet-map.html). */
 .leaflet-marker-icon.gf-map-badge {
     display: flex;
@@ -1470,7 +1484,9 @@ pre[class*="language-"], pre {
 [data-bs-theme=dark] .btn .fa-solid,
 [data-bs-theme=dark] .btn .fa-regular,
 [data-bs-theme=dark] .btn .fa-brands,
-[data-bs-theme=dark] .btn .svg-inline--fa {
+[data-bs-theme=dark] .btn .svg-inline--fa,
+[data-bs-theme=dark] .gf-map-badge i,
+[data-bs-theme=dark] .gf-map-badge .svg-inline--fa {
     color: inherit !important;
 }
 
@@ -1761,5 +1777,12 @@ mark.search-hit {
         forced-color-adjust: none;
         background: Mark;
         color: MarkText;
+    }
+    /* Map badges are a filled circle: keep the circle and glyph visible. */
+    .leaflet-marker-icon.gf-map-badge {
+        forced-color-adjust: none;
+        background: Canvas;
+        color: CanvasText;
+        border-color: CanvasText;
     }
 }

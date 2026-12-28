@@ -12,7 +12,8 @@
   Markers with "path" are joined by a line in the order given. Only title,
   lat and lng are required. Build string values with jsonify. The places
   also show as a table in a closed "List of places" accordion under the map
-  (the same data accordion as bar-chart.html).
+  (the same data accordion as bar-chart.html). On touch screens a one-finger
+  swipe scrolls the page; pinching zooms and moves the map.
 {% endcomment %}
 <link rel="stylesheet" href="{{ site.baseurl }}/assets/gf-ui/leaflet/leaflet.css">
 <div class="gf-map{% if include.size == "compact" %} gf-map-compact{% endif %}">
