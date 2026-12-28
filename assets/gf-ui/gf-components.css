@@ -528,6 +528,13 @@ body:has(#cta-banner) .toc-sidebar {
     color: var(--bs-secondary-color);
 }
 
+/* Popup text and the credit line wrap; Leaflet sets them at 1.3 and 1.4
+   line spacing, under the 1.5 that AAA 1.4.8 asks of a block of text. */
+:root .gf-map .leaflet-popup-content,
+:root .gf-map .leaflet-control-attribution {
+    line-height: 1.5;
+}
+
 .gf-map .leaflet-container a.btn { color: var(--bs-body-bg); }
 .gf-map .leaflet-container a.btn:hover { color: var(--bs-body-color); }
 
@@ -1727,17 +1734,40 @@ blockquote p, blockquote ul {
     font-size: var(--site-small-font-size);
 }
 /* Adaptive line length: text runs the full width on phones and tablets,
-   and stops at about 80 characters on wide screens, where longer lines
-   are hard to read. Tables, maps, lists of links and the infobox keep the
-   full width. */
+   and stops at the reading measure on wide screens (see "Reading layout").
+   Lists keep their bullets by the text; tables, maps, link columns and the
+   infobox keep the full width. */
 .article .lead,
-.article-body > p,
 .article-body > ul:not(.link-columns),
 .article-body > ol,
-.article-body > blockquote,
 .article-body .link-list ul,
 .article-body .link-list ol {
-    max-width: min(100%, 80ch);
+    max-width: min(100%, var(--gf-measure));
+}
+
+/* Reading layout (AAA 1.4.8): every block of text in main stops at 80
+   characters. The measure is in em, not ch: ch is the width of a zero,
+   wider than an average letter, so 80ch in Public Sans ran to about 110
+   characters. 32em keeps the longest lines near 75 characters in the body
+   font (about 65 on average), with room
+   for text heavy in narrow letters (scripts/check-measure.mjs counts lines
+   as drawn). Line spacing is 1.6 (gf-theme.css), and Bootstrap's 1rem
+   paragraph margin puts paragraphs 2.6em apart, more than 1.5 times the
+   line spacing. Tables and code keep their full width, and so do list items
+   drawn as rows (search results, list groups), whose rules would stop
+   short. No justified text: scripts/check-css.js fails on it. */
+:root { --gf-measure: 32em; }
+main :is(p, li, dd, dt, blockquote, figcaption):not(table *, .list-group-item, .gf-search-list > li) {
+    max-width: var(--gf-measure);
+}
+/* Text this file sets in the monospace font: every character there is 1ch
+   wide, so 76ch is at most 76 characters (32em would stop it near 53). */
+:is(.text-body-secondary, .font-secondary, .icon-line, .img-credit, .card-byline, .card-caption, .card-tags, .post-meta, .bio-text, blockquote p, blockquote li) {
+    --gf-measure: 76ch;
+}
+/* Centered text stays centered once it is narrower than its column. */
+main :is(p, li, dd, dt, blockquote, figcaption):is(.text-center, .text-center *):not(.text-start, .text-start *) {
+    margin-inline: auto;
 }
 /* An article with no breadcrumb above it gets the same room under the
    menu that the breadcrumb would give. */
