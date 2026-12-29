@@ -34,6 +34,7 @@ export default {
     "/podcast/california-alpha-part-1",
     "/signal/",
     "/signal/10-happier-government",
+    "/signal/signal-2025-03-14",
     "/thoughts/civic-hacking",
     "/demos/cagov",
     "/dm/andrew-hening",

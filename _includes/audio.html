@@ -4,7 +4,7 @@
     {% if page.layout == "research" %}
       <p class="audio-note mb-0 pb-3">A podcast-like overview created with Google NotebookLM.</p>
     {% endif %}
-    <audio id="player" controls preload="metadata">
+    <audio id="player" controls preload="metadata"{% if page.layout == "podcast" %} data-own-media{% endif %}>
       {% if page.layout == "research" %}
         <source src="/assets/audio/{{ page.audio }}" type="audio/mpeg">
       {% elsif page.layout == "podcast" %}
@@ -21,9 +21,10 @@
           </a>
         {% endfor %}
       </div>
-      {% assign transcript_key = page.audio | remove: ".mp3" %}
-      {% include media-transcript.html key=transcript_key level=3 %}
     {% endif %}
+    {% comment %} A player shows its transcript when there is one, keyed by the file name. The podcast is GovFresh's own audio, so it must have one (data-own-media, WCAG 1.2.1). {% endcomment %}
+    {% assign transcript_key = page.audio | split: "/" | last | remove: ".mp3" %}
+    {% include media-transcript.html key=transcript_key level=3 %}
     <script src="{{ site.baseurl }}/js/plyr.js" defer></script>
     <script src="{{ site.baseurl }}/js/audio-init.js" defer></script>
   </div></div>
