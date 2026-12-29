@@ -6,10 +6,20 @@
   Accessibility scans see one named button, not YouTube's player internals,
   which fail WCAG checks we can't fix.
   Params: id (the YouTube video id), title (names the button "Play: title"),
-  class (wrapper classes, e.g. "ratio ratio-16x9 mb-4 border").
+  class (wrapper classes, e.g. "ratio ratio-16x9 mb-4 border"), and
+  transcript, the address of its transcript when it's on another page (a
+  feed), which the page must also link to (check-structure.mjs, WCAG 1.2.8).
+  When site.data.transcripts has the video and no transcript address is
+  given, its transcript (media-transcript.html) follows the player, with its
+  toggle at transcript_level (default 3, under an h2 section). hide_transcript
+  leaves it out, for a layout that shows it elsewhere.
   Browsers run a module script once per page, so a page with several videos
   loads the player once.
 {% endcomment %}
 <link rel="stylesheet" href="{{ site.baseurl }}/assets/gf-ui/lite-yt-embed/lite-yt-embed.css">
-<div{% if include.class %} class="{{ include.class }}"{% endif %}><lite-youtube videoid="{{ include.id | escape }}" playlabel="Play: {{ include.title | escape }}" params="modestbranding=1&amp;rel=0"></lite-youtube></div>
+<div{% if include.class %} class="{{ include.class }}"{% endif %}><lite-youtube videoid="{{ include.id | escape }}"{% if include.transcript and include.transcript != "" %} data-transcript-href="{{ include.transcript | escape }}"{% endif %} playlabel="Play: {{ include.title | escape }}" params="modestbranding=1&amp;rel=0"></lite-youtube></div>
 <script type="module" src="{{ site.baseurl }}/assets/gf-ui/lite-yt-embed/lite-yt-embed.js"></script>
+{% unless include.hide_transcript or include.transcript and include.transcript != "" %}
+  {% assign gf_yt_level = include.transcript_level | default: 3 %}
+  {% include media-transcript.html key=include.id level=gf_yt_level %}
+{% endunless %}

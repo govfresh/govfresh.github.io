@@ -1,7 +1,9 @@
 {% if page.video %}
-  {% comment %} Demos show the transcript under the title (jumbotron.html), so its heading follows the h1. {% endcomment %}
+  {% comment %} youtube.html draws the transcript under the player. Demos show it under the title instead (jumbotron.html), so its heading follows the h1. {% endcomment %}
   {% assign has_transcript = false %}
   {% if site.data.transcripts[page.video] and page.layout != "demos" %}{% assign has_transcript = true %}{% endif %}
+  {% assign hide_transcript = false %}
+  {% if page.layout == "demos" %}{% assign hide_transcript = true %}{% endif %}
   {% assign transcript_level = 2 %}
   {% if page.layout == "events" or page.layout == "orgs" %}
     <h2>Watch</h2>
@@ -12,8 +14,5 @@
   {% endif %}
   {% capture video_class %}ratio ratio-16x9 {% if has_transcript %}mb-3{% else %}mb-4{% endif %} border{% endcapture %}
   {% assign video_title = page.video-title | default: page.title %}
-  {% include youtube.html id=page.video title=video_title class=video_class %}
-  {% if has_transcript %}
-    {% include media-transcript.html key=page.video level=transcript_level %}
-  {% endif %}
+  {% include youtube.html id=page.video title=video_title class=video_class transcript_level=transcript_level hide_transcript=hide_transcript %}
 {% endif %}

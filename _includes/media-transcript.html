@@ -7,13 +7,14 @@
            below the heading the player sits under.
     id     optional id prefix, for two players on one page.
   Each paragraph is a string, or { speaker, text } for interviews.
-  Draws nothing when there is no transcript.
+  Draws nothing when there is no transcript. data-transcript-for names the
+  player it belongs to, for check-structure.mjs.
 {% endcomment %}
 {% assign gf_tr_paras = site.data.transcripts[include.key] %}
 {% if gf_tr_paras and gf_tr_paras.size > 0 %}
 {% assign gf_tr_level = include.level | default: 2 %}
 {% capture gf_tr_id %}gf-transcript-{{ include.id | default: include.key | slugify }}{% endcapture %}
-<div class="accordion gf-transcript">
+<div class="accordion gf-transcript" data-transcript-for="{{ include.key | escape }}">
   <div class="accordion-item">
     <h{{ gf_tr_level }} class="accordion-header">
       <button class="accordion-button collapsed" type="button" id="{{ gf_tr_id }}-button" data-bs-toggle="collapse" data-bs-target="#{{ gf_tr_id }}" aria-expanded="false" aria-controls="{{ gf_tr_id }}">

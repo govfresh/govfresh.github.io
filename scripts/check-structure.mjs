@@ -13,6 +13,13 @@
 //   new-tab       no target="_blank"
 //   autocomplete  a field for a name, email, phone or organization says so
 //                 with autocomplete (1.3.5)
+//   media         every YouTube or Vimeo video, <video> and <audio> has its
+//                 own transcript on the page (media-transcript.html, which
+//                 marks it data-transcript-for="<key>"), or a link to it
+//                 named in the player's data-transcript-href, as a feed does
+//                 (1.2.1, AAA 1.2.8). The key is the YouTube or Vimeo ID, or
+//                 the file name without its extension. A YouTube playlist
+//                 can't have one transcript: embed each video.
 // Warns:
 //   headings      a heading that skips a level going down (h2 to h4)
 //
@@ -120,6 +127,26 @@ export function checkPage(rel, html) {
     const key = [attr(a, 'name'), attr(a, 'id'), type === 'text' ? '' : type].join(' ');
     const hit = PERSONAL.find(([re]) => re.test(key));
     if (hit) report('error', 'autocomplete', `field "${attr(a, 'name') || attr(a, 'id') || type}" collects a person's details; add autocomplete="${hit[1]}" (WCAG 1.3.5)`);
+  }
+
+  // Media (1.2.1, AAA 1.2.8): each player has its own transcript.
+  const transcripts = new Set([...body.matchAll(/\bdata-transcript-for=["']([^"']+)["']/gi)].map((t) => t[1]));
+  const links = new Set([...body.matchAll(/<a\b[^>]*\bhref=["']([^"']+)["']/gi)].map((t) => t[1]));
+  const fileKey = (src) => decodeURIComponent(src.split(/[?#]/)[0].split('/').pop() || '').replace(/\.\w{2,4}$/, '');
+  const videoRe = /<lite-youtube\b([^>]*)>|<iframe\b([^>]*\bsrc=["'][^"']*(?:youtube(?:-nocookie)?\.com\/embed|player\.vimeo\.com\/video)\/([^"'?&/]+)[^>]*)>/gi;
+  for (const v of body.matchAll(videoRe)) {
+    const id = v[1] !== undefined ? (attr(v[1], 'videoid') || '').split('?')[0] : v[3];
+    const href = attr(v[1] ?? v[2], 'data-transcript-href');
+    if (href && links.has(href)) continue;
+    if (id === 'videoseries') report('error', 'media', 'a YouTube playlist is embedded; it can\'t have one transcript, so embed each video with its own (WCAG 1.2.8)');
+    else if (!transcripts.has(id)) report('error', 'media', `video ${id} has no transcript; add _data/transcripts/${id}.yml (youtube.html shows it under the player) (WCAG 1.2.8)`);
+  }
+  for (const p of body.matchAll(/<(audio|video)\b([^>]*)>([\s\S]*?)<\/\1>/gi)) {
+    const src = attr(p[2], 'src') || attr((p[3].match(/<source\b[^>]*>/i) || [''])[0], 'src') || '';
+    const key = fileKey(src);
+    const href = attr(p[2], 'data-transcript-href');
+    if (transcripts.has(key) || (href && links.has(href))) continue;
+    report('error', 'media', `${p[1]} ${key || '(no source)'} has no transcript; add _data/transcripts/${key}.yml and include media-transcript.html, or link to it with data-transcript-href (WCAG ${p[1] === 'audio' ? '1.2.1' : '1.2.8'})`);
   }
 
   return problems;

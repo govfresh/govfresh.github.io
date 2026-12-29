@@ -21,9 +21,10 @@
           </a>
         {% endfor %}
       </div>
-      {% assign transcript_key = page.audio | remove: ".mp3" %}
-      {% include media-transcript.html key=transcript_key level=3 %}
     {% endif %}
+    {% comment %} Every player has its transcript (WCAG 1.2.1), keyed by the file name. {% endcomment %}
+    {% assign transcript_key = page.audio | split: "/" | last | remove: ".mp3" %}
+    {% include media-transcript.html key=transcript_key level=3 %}
     <script src="{{ site.baseurl }}/js/plyr.js" defer></script>
     <script src="{{ site.baseurl }}/js/audio-init.js" defer></script>
   </div></div>
