@@ -45,6 +45,8 @@ export default {
     "/search/",
     "/site-index/",
     "/glossary/",
+    "/suggest/",
+    "/subscribe/",
     "/accessibility-statement/",
     "/404.html",
   ],

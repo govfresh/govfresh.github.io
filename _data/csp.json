@@ -5,7 +5,7 @@
   "img-src": ["'self'", "data:", "https:"],
   "font-src": ["'self'"],
   "connect-src": ["'self'", "data:", "https://www.google-analytics.com", "https://region1.google-analytics.com"],
-  "frame-src": ["https://www.youtube.com", "https://www.youtube-nocookie.com", "https://govfresh.substack.com"],
+  "frame-src": ["https://www.youtube.com", "https://www.youtube-nocookie.com"],
   "media-src": ["'self'", "https://media.githubusercontent.com"],
   "base-uri": ["'self'"],
   "form-action": ["'self'"]
