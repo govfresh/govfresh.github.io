@@ -14,5 +14,13 @@
   {% endif %}
   {% capture video_class %}ratio ratio-16x9 {% if has_transcript %}mb-3{% else %}mb-4{% endif %} border{% endcapture %}
   {% assign video_title = page.video-title | default: page.title %}
-  {% include youtube.html id=page.video title=video_title class=video_class transcript_level=transcript_level hide_transcript=hide_transcript %}
+  {% comment %} Demos are GovFresh's own videos, so they must have a transcript (WCAG 1.2.8). {% endcomment %}
+  {% assign own_video = false %}{% if page.layout == "demos" %}{% assign own_video = true %}{% endif %}
+  {% if page.video contains "videoseries" %}
+    {% comment %} A playlist can't have one transcript, so link to it on YouTube instead of embedding it. {% endcomment %}
+    {% assign playlist_id = page.video | split: "list=" | last | split: "&" | first %}
+    <p><a href="https://www.youtube.com/playlist?list={{ playlist_id }}" class="gf-target">Watch {{ video_title }} on YouTube</a></p>
+  {% else %}
+    {% include youtube.html id=page.video title=video_title class=video_class transcript_level=transcript_level hide_transcript=hide_transcript own=own_video %}
+  {% endif %}
 {% endif %}

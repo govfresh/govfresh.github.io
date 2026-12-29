@@ -12,12 +12,14 @@
   When site.data.transcripts has the video and no transcript address is
   given, its transcript (media-transcript.html) follows the player, with its
   toggle at transcript_level (default 3, under an h2 section). hide_transcript
-  leaves it out, for a layout that shows it elsewhere.
+  leaves it out, for a layout that shows it elsewhere. own=true marks the
+  site's own video (a demo), which must have a transcript
+  (check-structure.mjs); other people's videos in posts aren't marked.
   Browsers run a module script once per page, so a page with several videos
   loads the player once.
 {% endcomment %}
 <link rel="stylesheet" href="{{ site.baseurl }}/assets/gf-ui/lite-yt-embed/lite-yt-embed.css">
-<div{% if include.class %} class="{{ include.class }}"{% endif %}><lite-youtube videoid="{{ include.id | escape }}"{% if include.transcript and include.transcript != "" %} data-transcript-href="{{ include.transcript | escape }}"{% endif %} playlabel="Play: {{ include.title | escape }}" params="modestbranding=1&amp;rel=0"></lite-youtube></div>
+<div{% if include.class %} class="{{ include.class }}"{% endif %}><lite-youtube videoid="{{ include.id | escape }}"{% if include.own %} data-own-media{% endif %}{% if include.transcript and include.transcript != "" %} data-transcript-href="{{ include.transcript | escape }}"{% endif %} playlabel="Play: {{ include.title | escape }}" params="modestbranding=1&amp;rel=0"></lite-youtube></div>
 <script type="module" src="{{ site.baseurl }}/assets/gf-ui/lite-yt-embed/lite-yt-embed.js"></script>
 {% unless include.hide_transcript or include.transcript and include.transcript != "" %}
   {% assign gf_yt_level = include.transcript_level | default: 3 %}

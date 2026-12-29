@@ -77,7 +77,7 @@ layout: latest
                   {% assign video_title = item.video-title | default: item.title %}
                   {% comment %} The transcript is on the demo's page; link to it under the video (WCAG 1.2.8). {% endcomment %}
                   {% capture vtr_href %}{% if site.data.transcripts[item.video] %}{{ site.baseurl }}{{ item.url }}#gf-transcript-{{ item.video | slugify }}-button{% endif %}{% endcapture %}
-                  {% include youtube.html id=item.video title=video_title class="ratio ratio-16x9 feed-post-media border" transcript=vtr_href %}
+                  {% include youtube.html id=item.video title=video_title class="ratio ratio-16x9 feed-post-media border" transcript=vtr_href own=true %}
                   {% if vtr_href != "" %}<p class="mt-2 mb-0"><a href="{{ vtr_href }}" class="gf-target">Transcript<span class="visually-hidden">: {{ video_title }}</span></a></p>{% endif %}
                 {% else %}
                   <img
@@ -100,7 +100,7 @@ layout: latest
                 {% comment %} The transcript is on the item's page; link to it next to the player (WCAG 1.2.1). {% endcomment %}
                 {% assign tr_key = item.audio | split: "/" | last | remove: ".mp3" %}
                 {% capture tr_href %}{{ site.baseurl }}{{ item.url }}#gf-transcript-{{ tr_key | slugify }}-button{% endcapture %}
-                <audio class="feed-player mb-3" preload="metadata" src="{{ audio_src }}"{% if site.data.transcripts[tr_key] %} data-transcript-href="{{ tr_href }}"{% endif %}></audio>
+                <audio class="feed-player mb-3" preload="metadata" src="{{ audio_src }}"{% if item.collection == "podcast" %} data-own-media{% endif %}{% if site.data.transcripts[tr_key] %} data-transcript-href="{{ tr_href }}"{% endif %}></audio>
                 {% if site.data.transcripts[tr_key] %}
                   <p class="mb-2"><a href="{{ tr_href }}" class="gf-target">Transcript<span class="visually-hidden">: {{ item.title }}</span></a></p>
                 {% endif %}
