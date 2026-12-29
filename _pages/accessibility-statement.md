@@ -26,6 +26,7 @@ We also meet most Level AAA success criteria. Older posts keep the words they we
 * 1.2.8 Media Alternative (Prerecorded): every GovFresh podcast episode and demo video has a transcript.
 * 1.3.6 Identify Purpose: pages use landmarks, and icons that only decorate are hidden from screen readers.
 * 1.4.6 Contrast (Enhanced): text has a contrast ratio of at least 7 to 1, in light and dark themes.
+* 1.4.7 Low or No Background Audio: podcast episodes have no music or other sound under the talking.
 * 1.4.8 Visual Presentation: lines are 80 characters or shorter, line spacing is at least 1.5, text is never justified, and colors follow your device settings.
 * 2.1.3 Keyboard (No Exception): everything works with a keyboard.
 * 2.2.3 No Timing: nothing has a time limit.
@@ -44,7 +45,6 @@ We also meet most Level AAA success criteria. Older posts keep the words they we
 
 * 1.2.6 Sign Language (Prerecorded): our videos don't have sign language. That needs video production.
 * 1.2.7 Extended Audio Description (Prerecorded): our videos don't have extended audio description. That also needs video production. Each video has a transcript.
-* 1.4.7 Low or No Background Audio: we have not yet checked every podcast episode for background sound.
 * 1.4.9 Images of Text (No Exception): some older posts use screenshots that have text in them.
 * 2.4.9 Link Purpose (Link Only): some older posts use the same link text for two places, or show a web address as the link text.
 * 2.4.10 Section Headings: some older posts and a few bios have more than 300 words with no heading.
