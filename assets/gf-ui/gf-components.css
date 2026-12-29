@@ -930,6 +930,20 @@ lite-youtube > .lyt-playbtn:focus-visible {
     transform: var(--site-transform-active);
 }
 
+/* Bootstrap paints a focused or pressed solid variant (.btn-secondary,
+   .btn-primary...) in its own fill, white on #5c636a for secondary: 6.0:1,
+   under the 7:1 every button keeps at rest and on hover (AAA 1.4.6). Point
+   those fills at the shared colors: focus looks like hover, pressed like
+   rest. Outline variants keep their own. */
+.btn:not([class*="btn-outline-"]) {
+    --bs-btn-hover-bg: var(--bs-body-bg);
+    --bs-btn-hover-color: var(--bs-body-color);
+    --bs-btn-hover-border-color: var(--bs-border-color);
+    --bs-btn-active-bg: var(--bs-body-color);
+    --bs-btn-active-color: var(--bs-body-bg);
+    --bs-btn-active-border-color: var(--bs-border-color);
+}
+
 /* Outline variants stay genuinely outlined — transparent background,
    colored border/text from whichever variant Bootstrap's own
    .btn-outline-* class already set via --bs-btn-color/-border-color —

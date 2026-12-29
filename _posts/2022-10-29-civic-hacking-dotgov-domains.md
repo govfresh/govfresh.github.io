@@ -43,9 +43,9 @@ Big kudos to the Cybersecurity Infrastructure Security Agency for:
 
 ## Demo
 
-.gov domain search:
+.gov domain search: type a name, and it says whether that .gov domain is free.
 
-[![.gov search](/assets/img/posts/dotgov-usagovfresh.gif)](https://usa.govfresh.com/dotgov/)
+[![Go .gov search on USA.GovFresh, showing "govfresh.gov is available! Go .gov and get the govfresh.gov domain."](/assets/img/posts/dotgov-usagovfresh-result.png)](https://usa.govfresh.com/dotgov/)
 
 ## Feedback
 
