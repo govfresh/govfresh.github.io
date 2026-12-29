@@ -29,5 +29,5 @@ category:
 <!-- /paragraph -->
 
 <!-- paragraph -->
-<p><a href="https://www.usajobs.gov/GetJob/ViewDetails/565809600">Learn more.</a></p>
+<p><a href="https://www.usajobs.gov/GetJob/ViewDetails/565809600">See the USAID CTO job on USAJOBS.</a></p>
 <!-- /paragraph -->

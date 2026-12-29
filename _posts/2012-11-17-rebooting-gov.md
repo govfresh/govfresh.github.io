@@ -37,6 +37,6 @@ I'm a big proponent of the "<a href="http://ofps.oreilly.com/titles/978059680435
 
 UK.gov is doing just that, and we will see more of this over time.
 
-Read more about this <a href="http://digital.cabinetoffice.gov.uk/2012/11/15/a-quick-tour-of-inside-government/">here</a> or watch the introduction <a href="http://digital.cabinetoffice.gov.uk/2012/11/15/a-quick-tour-of-inside-government/">video</a>:
+Read <a href="http://digital.cabinetoffice.gov.uk/2012/11/15/a-quick-tour-of-inside-government/">a quick tour of Inside Government</a> or watch the introduction video:
 
 http://www.youtube.com/watch?feature=player_embedded&amp;v=sHelbBzXH1c

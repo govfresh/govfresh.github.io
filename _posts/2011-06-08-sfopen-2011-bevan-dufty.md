@@ -27,7 +27,7 @@ http://www.youtube.com/watch?v=T0uwWqfi3QI
 <h3>Connect with Dufty</h3>
 
 <ul>
-	<li><a href="http://www.bevandufty.com/">Website</a></li>
+	<li><a href="http://www.bevandufty.com/">Bevan Dufty website</a></li>
 	<li><a href="http://twitter.com/bevandufty/">Twitter</a></li>
 	<li><a href="http://www.facebook.com/BevanDufty">Facebook</a></li>
 	<li><a href="http://www.youtube.com/user/bevandufty2011">YouTube</a></li>

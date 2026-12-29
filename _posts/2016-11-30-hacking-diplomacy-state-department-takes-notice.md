@@ -8,27 +8,27 @@ author: GovFresh
 
 
 
-We’ve just held our seventh and eighth weeks of <a href="http://hacking4diplomacy.stanford.edu/" target="_blank">Hacking for Diplomacy</a> at Stanford, and the attention our course is getting from Washington – and around the world – has been interesting. Following Secretary of State John Kerry’s <a href="https://twitter.com/JohnKerry/status/785561015908007937">meeting with the students</a> early in the quarter, Deputy Secretary of State <a href="https://en.wikipedia.org/wiki/Tony_Blinken" target="_blank">Tony Blinken</a> paid a visit to the class in Week 7 and four foreign ministers in week 8
+We’ve just held our seventh and eighth weeks of <a href="http://hacking4diplomacy.stanford.edu/">Hacking for Diplomacy</a> at Stanford, and the attention our course is getting from Washington – and around the world – has been interesting. Following Secretary of State John Kerry’s <a href="https://twitter.com/JohnKerry/status/785561015908007937">meeting with the students</a> early in the quarter, Deputy Secretary of State <a href="https://en.wikipedia.org/wiki/Tony_Blinken">Tony Blinken</a> paid a visit to the class in Week 7 and four foreign ministers in week 8
 
 If there was any doubt among the teams about the value of what they’re learning, Blinken put it to rest with a compelling overview of how so many of today’s complex global problems – from stopping Ebola to monitoring cease-fires and improving food security – demand innovative, tech-based solutions.
 
 Students got the chance to ask Blinken directly for his take on their challenges, such as  countering violent extremism and improving data on refugees who perish on their journeys. Their presentations hit the mark with the deputy secretary:
 
-<a href="https://steveblank.files.wordpress.com/2016/11/blnkken-tweet.jpg"></a>
 
-In Week 8, we were joined by a powerhouse panel of four veteran diplomats: <a href="https://en.wikipedia.org/wiki/Alexander_Downer" target="_blank">Alexander Downer</a>, Australia’s current high commissioner to the United Kingdom and former foreign minister of Australia; <a href="https://en.wikipedia.org/wiki/Borys_Tarasyuk" target="_blank">Borys Tarasiuk</a>, former foreign minister of Ukraine; <a href="https://en.wikipedia.org/wiki/Jaime_Gama" target="_blank">Jaime Gama</a>, former foreign minister of Portugal; and <a href="https://en.wikipedia.org/wiki/Don_McKinnon" target="_blank">Don McKinnon</a>, former foreign minister of New Zealand. They shared their experiences of how technology has enhanced – and threatens to undermine – diplomatic work.
 
-<a href="http://hacking4diplomacy.stanford.edu/" target="_blank">Hacking for Diplomacy</a> takes the Lean Startup methodology and applies it to problems sourced from the State Department. Teams are continuing their relentless interviewing of customers, or beneficiaries as we call them in this class. For our students, that can mean anyone from a Syrian refugee trying to make contact with his family back home, to a supply chain manager for a major apparel brand who wants to make sure his contract factory in Bangladesh doesn’t use forced labor.
+In Week 8, we were joined by a powerhouse panel of four veteran diplomats: <a href="https://en.wikipedia.org/wiki/Alexander_Downer">Alexander Downer</a>, Australia’s current high commissioner to the United Kingdom and former foreign minister of Australia; <a href="https://en.wikipedia.org/wiki/Borys_Tarasyuk">Borys Tarasiuk</a>, former foreign minister of Ukraine; <a href="https://en.wikipedia.org/wiki/Jaime_Gama">Jaime Gama</a>, former foreign minister of Portugal; and <a href="https://en.wikipedia.org/wiki/Don_McKinnon">Don McKinnon</a>, former foreign minister of New Zealand. They shared their experiences of how technology has enhanced – and threatens to undermine – diplomatic work.
+
+<a href="http://hacking4diplomacy.stanford.edu/">Hacking for Diplomacy</a> takes the Lean Startup methodology and applies it to problems sourced from the State Department. Teams are continuing their relentless interviewing of customers, or beneficiaries as we call them in this class. For our students, that can mean anyone from a Syrian refugee trying to make contact with his family back home, to a supply chain manager for a major apparel brand who wants to make sure his contract factory in Bangladesh doesn’t use forced labor.
 
 The students “get out of the building” and test their hypotheses in front of potential beneficiaries using the Customer Development methodology, all while building and updating their Minimal Viable Products. By the time the quarter is over, we expect our seven teams will have interviewed close to 700 potential beneficiaries around the globe. What we’re driving at is evidence-based, entrepreneurial solutions to big diplomatic challenges.
 
-Each team continues to capture its work on a <a href="https://steveblank.com/2016/02/23/the-mission-model-canvas-an-adapted-business-model-canvas-for-mission-driven-organizations/" target="_blank">Mission Model Canvas</a> – a modified version of the Business Model Canvas that’s at the heart of the Lean Startup methodology.  The nine boxes of the canvas help students visualize all the components needed to turn beneficiaries’ needs and problems into a solution.
+Each team continues to capture its work on a <a href="https://steveblank.com/2016/02/23/the-mission-model-canvas-an-adapted-business-model-canvas-for-mission-driven-organizations/">Mission Model Canvas</a> – a modified version of the Business Model Canvas that’s at the heart of the Lean Startup methodology.  The nine boxes of the canvas help students visualize all the components needed to turn beneficiaries’ needs and problems into a solution.
 
-<a href="https://steveblank.files.wordpress.com/2016/11/mission-model-canvas.jpg"></a>
 
-Over these last two weeks, teams began to transition from the right side of the <a href="https://steveblank.com/2016/02/23/the-mission-model-canvas-an-adapted-business-model-canvas-for-mission-driven-organizations/" target="_blank">Mission Model Canvas</a> to the left. They’ve been puzzling out what they would need to do to deploy their value proposition (a product, service or both). And they’ve been figuring out the feasibility of how they deliver the value proposition on the right side of the canvas. Feasibility requires the teams to figure out what are the key activities, resources and partners they would need to deliver their product or service to their beneficiaries and their State Department sponsors.
 
-<a href="https://steveblank.files.wordpress.com/2016/11/desire-feasible.png"></a>
+Over these last two weeks, teams began to transition from the right side of the <a href="https://steveblank.com/2016/02/23/the-mission-model-canvas-an-adapted-business-model-canvas-for-mission-driven-organizations/">Mission Model Canvas</a> to the left. They’ve been puzzling out what they would need to do to deploy their value proposition (a product, service or both). And they’ve been figuring out the feasibility of how they deliver the value proposition on the right side of the canvas. Feasibility requires the teams to figure out what are the key activities, resources and partners they would need to deliver their product or service to their beneficiaries and their State Department sponsors.
+
+
 <ul>
  	<li><em>Activities</em> are the strategies of what the team needs to do to deliver the value proposition on the right side of the canvas to the beneficiaries. Activities might include hardware or software development, mastering a 10,000 mile supply chain, low-cost manufacturing, or to provide services in a foreign country.</li>
  	<li><em>Resources</em> are what the team needs to hire or own inside their company — the team’s physical, financial, human and intellectual property.</li>
@@ -40,9 +40,9 @@ At this point in the class, it can be tempting for those who have momentum to ge
 
 Each team stands up in front of the class each week and reports on its progress and setbacks. The teaching team delivers comments, pulling no punches. It’s tough. But it ensures that students really see, warts and all, the complex process it takes to conceive and deliver a successful product or service.
 
-L.A. Times China bureau chief <a href="https://www.linkedin.com/in/julie-makinen-91595a3" target="_blank">Julie Makinen</a>, who is on a <a href="http://jsk.stanford.edu/" target="_blank">JSK journalism fellowship at Stanford</a>, and is part of our mentorship team, has been taking notes on Weeks 7 and 8. She shares her observations below.
+L.A. Times China bureau chief <a href="https://www.linkedin.com/in/julie-makinen-91595a3">Julie Makinen</a>, who is on a <a href="http://jsk.stanford.edu/">JSK journalism fellowship at Stanford</a>, and is part of our mentorship team, has been taking notes on Weeks 7 and 8. She shares her observations below.
 
-As America’s No. 2 diplomat, <a href="https://en.wikipedia.org/wiki/Tony_Blinken" target="_blank">Tony Blinken</a> isn’t the kind of guy who has lots of spare time to help students with their homework. But there he was on a Thursday evening in early November, sitting down for several hours with undergrads and graduate students in Stanford’s <a href="http://hacking4diplomacy.stanford.edu/" target="_blank">Hacking for Diplomacy</a> class, answering their questions about the tough challenges the State Department is grappling with: the largest wave of human displacement worldwide since World War II.
+As America’s No. 2 diplomat, <a href="https://en.wikipedia.org/wiki/Tony_Blinken">Tony Blinken</a> isn’t the kind of guy who has lots of spare time to help students with their homework. But there he was on a Thursday evening in early November, sitting down for several hours with undergrads and graduate students in Stanford’s <a href="http://hacking4diplomacy.stanford.edu/">Hacking for Diplomacy</a> class, answering their questions about the tough challenges the State Department is grappling with: the largest wave of human displacement worldwide since World War II.
 
 Terrorists harnessing the internet to radicalize and recruit new members. The rising international competition in space and escalating potential for collisions that could knock out critical military and commercial satellites.
 
@@ -52,7 +52,7 @@ For the deputy secretary, such a dialogue in Silicon Valley is not a matter of c
 
 “We don’t have that mindset or that expertise,” he admitted to the class. “We need technologists and innovators in the room just to tell us if we need technologists and innovators in the room.”
 
-<a href="http://hacking4diplomacy.stanford.edu/" target="_blank">Hacking for Diplomacy</a> is an attempt to get some of those technologists and innovators into the room, at least figuratively, for a 10-week academic quarter — and maybe longer, if the class piques their interest in public service. At the same time, it’s a chance to expose some career State Department employees to Silicon Valley thinking.
+<a href="http://hacking4diplomacy.stanford.edu/">Hacking for Diplomacy</a> is an attempt to get some of those technologists and innovators into the room, at least figuratively, for a 10-week academic quarter — and maybe longer, if the class piques their interest in public service. At the same time, it’s a chance to expose some career State Department employees to Silicon Valley thinking.
 
 Since late September, seven small teams of students from diverse academic backgrounds – computer science, law, engineering, business and more – have been working closely with mentors from the State Department to tackle difficult problems vexing Foggy Bottom.
 
@@ -66,7 +66,7 @@ Team Space Evaders, for example, which is working on preventing collisions in sp
 
 [slideshare id=69337986&w=468&h=384]
 
-If you can’t see the presentation click <a href="http://www.slideshare.net/sblank/space-evaders-hacking-for-diplomacy-week-8" target="_blank">here</a>
+If you can’t see the presentation, <a href="http://www.slideshare.net/sblank/space-evaders-hacking-for-diplomacy-week-8">view the Space Evaders slides on SlideShare</a>
 
 The message: They’re facing a crucial decision of whether to continue with their previous minimal viable product – crowdsourcing data on the size and shape of objects in orbit to create a basic data platform – or pivot hard to a new idea. The previous MVP, they admitted, was “looking shaky” for a variety of reasons, particularly how to source the data, and had generated mixed reactions when they showed it to potential customers/beneficiaries.
 
@@ -87,13 +87,13 @@ Space Evaders will be testing their new MVP with potential beneficiaries over th
 Another team that has pivoted hard and employed analogous modeling to come up with a new MVP is the one working on countering violent extremism. Back in Week 6, the teaching team had unceremoniously “fired their idea” because their MVP was deemed to be too far afield from the original problem sourced by the State Department.
 [slideshare id=69338135&w=468&h=384]
 
-If you can’t see the presentation click <a href="http://www.slideshare.net/sblank/hacking-ct-hacking-for-diplomacy-week-8" target="_blank">here</a>
+If you can’t see the presentation, <a href="http://www.slideshare.net/sblank/hacking-ct-hacking-for-diplomacy-week-8">view the Hacking CT slides on SlideShare</a>
 In Weeks 7 and 8, this team has gone back to the drawing board and taken inspiration from suicide prevention hotlines. Could a similar type of hotline system serve as a means to intervene with people who are expressing interest in joining radical groups? Could such a hotline also be a resource for the friends or family members of people who are expressing an inclination toward joining organizations like ISIS?
 <h2>From Sharpies and T-shirts to ID bracelets</h2>
 Other teams are moving ahead and iterating on MVPs generated in Weeks 4 and 5. Team 621, for example, which is tacking the problem of how to identify refugees who die en route to their destinations, several weeks ago proposed an elegantly simple solution: What if we could just convince migrants to write the phone number of a friend or relative on their clothing with a Sharpie permanent marker? Not their own name, or any other identifying information.
 
 [slideshare id=69338312&w=468&h=384]
-If you can’t see the presentation click <a href="http://www.slideshare.net/sblank/team-621-hacking-for-diplomacy-week-8" target="_blank">here</a>
+If you can’t see the presentation, <a href="http://www.slideshare.net/sblank/team-621-hacking-for-diplomacy-week-8">view the Team 621 slides on SlideShare</a>
 
 That way, if tragedy were to strike the migrants en route to their destinations and their bodies were found, those authorities handling the corpses could use this contact information to inform the deceased’s loved ones.  Last year alone, more than 3,700 people died at sea in the Mediterranean and only about a third of the bodies were identified.
 
@@ -103,7 +103,7 @@ In Weeks 7 and 8, Team 621 expanded on the T-shirt idea by proposing ID bracelet
 
 The team created an elaborate map showing the transit and smuggling routes from dozens of African countries to the Mediterranean, and possible distribution points for such bracelets in hubs served by groups like Red Cross/Red Crescent.
 
-<a href="https://steveblank.files.wordpress.com/2016/11/team-621-week-8.jpg"></a>
+
 
 They tested this updated MVP with refugees and made some surprising discoveries. Contrary to their expectation that migrants might be reluctant to provide birthdates and other more detailed identifying information on a bracelet, refugees they interviewed expressed a willingness to do so if it would mean their family could be notified in the event of their death.
 

@@ -4,8 +4,7 @@ layout: people
 
 {% include header.html %}
 {% include nav.html %}
-{% assign breadcrumb_href = site.baseurl | append: '/' | append: page.parent %}
-{% include breadcrumb.html href=breadcrumb_href label=page.folder %}
+{% include breadcrumb.html %}
 <main id="main-content" tabindex="-1">
   {% include jumbotron.html %}
   <div class="container">

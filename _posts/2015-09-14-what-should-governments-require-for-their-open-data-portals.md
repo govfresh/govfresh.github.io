@@ -18,4 +18,4 @@ My fundamental suggestion is that government-run open data platforms be fully op
 
 With both <a href="http://ckan.org/">CKAN</a> and <a href="http://nucivic.com/dkan">DKAN</a> continuing to grow in adoption, we're seeing an emergence of reliable solutions that adequately meet the same technical and procurement requirements as propriety options (full disclosure: I work with NuCivic on DKAN and <a href="http://nucivic.com/data">NuCivic Data</a>).
 
-<a href="http://labs.centerforgov.org/open-data-portal-requirements/">Learn more</a> about the GovEx open data portal standards project and <a href="https://github.com/centerforgov/open-data-portal-requirements/issues">post your suggestions</a>.
+Learn more about <a href="http://labs.centerforgov.org/open-data-portal-requirements/">the GovEx open data portal standards project</a> and <a href="https://github.com/centerforgov/open-data-portal-requirements/issues">post your suggestions</a>.

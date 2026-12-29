@@ -277,8 +277,11 @@ body:has(#cta-banner) .toc-sidebar {
     transition: color var(--site-transition);
 }
 
+/* The current page (aria-current="page") and, on a page inside it, its
+   section (aria-current="true") look the same. */
 .nav-link:hover,
-.nav-link[aria-current="page"] {
+.nav-link[aria-current="page"],
+.nav-link[aria-current="true"] {
     color: var(--bs-link-color);
     text-decoration: underline;
 }
@@ -1300,9 +1303,11 @@ a:has(> .badge) {
     color: var(--bs-link-color);
 }
 
+/* Bootstrap already pads the item's left side, so the separator pads only
+   its right: the same space on both sides of the "/". */
 .breadcrumb-item+.breadcrumb-item::before {
     content: "/";
-    padding: 0 0.5rem;
+    padding: 0 0.5rem 0 0;
     color: var(--bs-secondary-color);
 }
 
@@ -2112,4 +2117,21 @@ h4 > a.card-link, h5 > a.card-link, h6 > a.card-link {
 .breadcrumb-item {
     display: flex;
     align-items: center;
+}
+
+/* A short crumb is narrower than its 44px box: center it, so the space
+   falls evenly around the separators. "Home" stays flush with the page's
+   left edge. */
+.breadcrumb-item > a {
+    text-align: center;
+}
+
+.breadcrumb-item:first-child > a {
+    text-align: start;
+}
+
+/* The current page's name (breadcrumb.html) can be long: it wraps as plain
+   text, under its separator, not as a block beside it. */
+.breadcrumb-item.active {
+    display: block;
 }

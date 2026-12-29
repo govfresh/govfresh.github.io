@@ -135,7 +135,7 @@ author: GovFresh
 <!-- /paragraph -->
 
 <!-- paragraph -->
-<p>Finally, they can look into becoming an ambassador meaning an individual who promotes the mission of Democracy Earth to the wider community. Or if you are at a university, consider becoming a student ambassador. Information about the program can be found at the Democracy Earth Student Ambassador repository in GitHub <a href="https://github.com/DemocracyEarth/community./blob/master/Student%20Ambassador%20Program.md">here</a>.</p>
+<p>Finally, they can look into becoming an ambassador meaning an individual who promotes the mission of Democracy Earth to the wider community. Or if you are at a university, consider becoming a student ambassador. Information about the program can be found at the <a href="https://github.com/DemocracyEarth/community./blob/master/Student%20Ambassador%20Program.md">Democracy Earth Student Ambassador repository in GitHub</a>.</p>
 <!-- /paragraph -->
 
 <!-- paragraph -->

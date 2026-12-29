@@ -13,12 +13,12 @@ Applications for the Department of Health &amp; Human Services <a href="http://w
 Projects include:
 
 <ul>
-	<li><a href="http://www.hhs.gov/idealab/innovate/creating-de-identified-claims-data/" target="_blank">Creating De-Identified Claims Data</a></li>
-	<li><a href="http://www.hhs.gov/idealab/innovate/digital-media-aging-and-disability-what-works-why/" target="_blank">Digital Media, Aging, and Disability: What Works &amp; Why?</a></li>
-	<li><a href="http://hhs.gov/idealab/innovate/healthcare-practitioner-credentialing-portal/" target="_blank">Healthcare Practitioner Credentialing Portal </a></li>
-	<li><a href="http://hhs.gov/idealab/innovate/improving-beneficiary-access-to-health-information/" target="_blank">Improving Beneficiary Access to Health Information</a></li>
-	<li><a href="http://www.hhs.gov/idealab/innovate/innovative-design-development-and-linkages-of-databases/" target="_blank">Innovative Design, Development and Linkages of Databases</a></li>
-	<li><a href="http://hhs.gov/idealab/innovate/modernizing-cdc-mortality-data-and-analytic-tools/" target="_blank">Modernizing CDC Mortality Data &amp; Analytic Tools</a></li>
+	<li><a href="http://www.hhs.gov/idealab/innovate/creating-de-identified-claims-data/">Creating De-Identified Claims Data</a></li>
+	<li><a href="http://www.hhs.gov/idealab/innovate/digital-media-aging-and-disability-what-works-why/">Digital Media, Aging, and Disability: What Works &amp; Why?</a></li>
+	<li><a href="http://hhs.gov/idealab/innovate/healthcare-practitioner-credentialing-portal/">Healthcare Practitioner Credentialing Portal </a></li>
+	<li><a href="http://hhs.gov/idealab/innovate/improving-beneficiary-access-to-health-information/">Improving Beneficiary Access to Health Information</a></li>
+	<li><a href="http://www.hhs.gov/idealab/innovate/innovative-design-development-and-linkages-of-databases/">Innovative Design, Development and Linkages of Databases</a></li>
+	<li><a href="http://hhs.gov/idealab/innovate/modernizing-cdc-mortality-data-and-analytic-tools/">Modernizing CDC Mortality Data &amp; Analytic Tools</a></li>
 </ul>
 
 Created in 2010 and originally called the HHS Innovation Fellows Program, HHS Entrepreneurs was established "in response to difficulties in finding expertise and unique skill sets necessary to solve some of the critical challenges we face in health, health care, and the delivery of human services." The program was renamed HHS Entrepreneurs in 2012.

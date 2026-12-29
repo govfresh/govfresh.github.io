@@ -12,7 +12,7 @@ author: GovFresh
 
 Join a select cross-disciplinary class that takes real problems from the U.S. State Department and asks students to use Lean Methods to test their understanding of the problem and deliver rapid-fire innovative solutions to pressing diplomacy, development and foreign policy challenges.
 
-<a href="http://web.stanford.edu/class/msande298/"></a>
+
 
 <strong>Syrian Refugees, Human Trafficking, Zika Virus, Illegal Fishing, Weapons of Mass Destruction Detection, ISIS on-line propaganda, Anti-Corruption…</strong>
 
@@ -33,7 +33,7 @@ At a time of significant global uncertainty, diplomats are grappling with a set 
 
 And that’s just on Monday. The rest of the week is equally busy.
 
-<a href="https://steveblank.files.wordpress.com/2016/08/state-dept-org-chart.png"></a>
+
 
 <strong>Hacking for Diplomacy</strong>
 
@@ -84,4 +84,4 @@ We’re going to create a network of entrepreneurial students who understand the
 </ul>
 </blockquote>
 
-<a href="http://web.stanford.edu/class/msande298/index.html" target="_blank">Register for the inaugural class at Stanford starting September 29</a>
+<a href="http://web.stanford.edu/class/msande298/index.html">Register for the inaugural class at Stanford starting September 29</a>

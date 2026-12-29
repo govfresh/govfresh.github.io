@@ -6,7 +6,7 @@ description: undefined
 author: GovFresh
 ---
 
-<a href="http://sf.govfresh.com/sfopen2011"></a>
+
 
 Today is a big day for open government everywhere, <em>especially</em> San Francisco.
 

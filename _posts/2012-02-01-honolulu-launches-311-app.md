@@ -12,4 +12,4 @@ Video:
 
 <a href="http://www.hawaiinewsnow.com/global/video/videoplayer.js?rnd=941438;hostDomain=www.hawaiinewsnow.com;playerWidth=630;playerHeight=355;isShowIcon=true;clipId=6694599;flvUri=;partnerclipid=;adTag=News;advertisingZone=;enableAds=true;landingPage=;islandingPageoverride=false;playerType=STANDARD_EMBEDDEDscript;controlsType=overlay">http://www.hawaiinewsnow.com/global/video/videoplayer.js?rnd=941438;hostDomain=www.hawaiinewsnow.com;playerWidth=630;playerHeight=355;isShowIcon=true;clipId=6694599;flvUri=;partnerclipid=;adTag=News;advertisingZone=;enableAds=true;landingPage=;islandingPageoverride=false;playerType=STANDARD_EMBEDDEDscript;controlsType=overlay</a>
 
-Honolulu Chief Information Officer Gordon Bruce and Deputy CIO Forest Frizzell discuss the the app <a href="http://www.youtube.com/watch?v=QS0oVFReGhk">here</a>.
+Honolulu Chief Information Officer Gordon Bruce and Deputy CIO Forest Frizzell discuss the app <a href="http://www.youtube.com/watch?v=QS0oVFReGhk">in a video on YouTube</a>.

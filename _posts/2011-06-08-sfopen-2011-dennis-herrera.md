@@ -27,7 +27,7 @@ http://www.youtube.com/watch?v=5HNkrHWH3GI
 <h3>Connect with Herrera</h3>
 
 <ul>
-	<li><a href="http://www.herreraformayor.com/">Website</a></li>
+	<li><a href="http://www.herreraformayor.com/">Dennis Herrera website</a></li>
 	<li><a href="http://twitter.com/Dennisherrera/">Twitter</a></li>
 	<li><a href="http://www.facebook.com/pages/Dennis-Herrera/58774988985">Facebook</a></li>
 	<li><a href="http://www.youtube.com/user/HerreraforMayor">YouTube</a></li>

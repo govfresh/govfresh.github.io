@@ -13,7 +13,7 @@ In a Twitter exchange between San Francisco Chief Information Officer Marc Touit
 
 <!--more-->
 
-According to Bonaguro's <a href="http://www.linkedin.com/in/joybonaguro">LinkedIn profile</a>, she previously worked at Lawrence Berkeley National Laboratory, U.S. Government Accountability Office and the Greater New Orleans Community Data Center in a variety of design, data and policy roles. See U.S. Department of Energy's profile of her <a href="http://energy.gov/diversity/articles/women-energy-joy-bonaguro">here</a>.
+According to Bonaguro's <a href="http://www.linkedin.com/in/joybonaguro">LinkedIn profile</a>, she previously worked at Lawrence Berkeley National Laboratory, U.S. Government Accountability Office and the Greater New Orleans Community Data Center in a variety of design, data and policy roles. See <a href="http://energy.gov/diversity/articles/women-energy-joy-bonaguro">U.S. Department of Energy's profile of her</a>.
 
 Her visual, information design and mapping background makes for an interesting, well-rounded choice in a role that has typically leaned heavily technical in other cities.
 

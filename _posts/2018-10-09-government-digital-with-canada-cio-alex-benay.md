@@ -62,7 +62,7 @@ As mentioned above, I advocate for a lot more transparency in the public sector.
 
 Leaders in government need to encourage their teams to collaborate with other departments, jurisdictions, the private sector and academia in order to ensure all perspectives are included to deliver the best service to citizens.
 
-<a href="https://www.dundurn.com/books/Government-Digital"></a><a href="https://www.dundurn.com/books/Government-Digital"><strong>Government Digital: The Quest to Regain Public Trust</strong></a>
+<a href="https://www.dundurn.com/books/Government-Digital"><strong>Government Digital: The Quest to Regain Public Trust</strong></a>
 Alex Benay
 216 pages
 Dundurn

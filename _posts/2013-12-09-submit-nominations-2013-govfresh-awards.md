@@ -6,7 +6,7 @@ description: undefined
 author: GovFresh
 ---
 
-<a href="http://awards.govfresh.com"></a>
+
 
 I'm excited to announce the <a href="http://awards.govfresh.com">2013 GovFresh Awards</a> celebrating and honoring the greatest civic innovators and innovations of 2013.
 
@@ -14,7 +14,7 @@ From now until December 14, anyone can submit an entry and vote on submissions. 
 
 As with all awards programs, there will be a select few winners, but what I'm most interested in is learning about all the great work that was accomplished in 2013. Because the nominations process is open and visible to the public, my hope is that the civic innovation community, journalists and citizens will get a big picture take on 2013.
 
-<a href="http://awards.govfresh.com">Learn more</a> or add and vote on your nominations:
+<a href="http://awards.govfresh.com">Learn about the GovFresh Awards</a> or add and vote on your nominations:
 
 <ul>
 	<li><a href="http://govfresh.uservoice.com/forums/233470-city-of-the-year" target="blank">City of the Year </a></li>

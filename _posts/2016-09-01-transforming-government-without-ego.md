@@ -16,7 +16,7 @@ But there are real challenges to transforming a closed and rigid government domi
 
 Ego death is not a bad goal. In fact, it’s probably necessary for the reinvention of our institutions and the survival of our planet.
 
-In 1977, “<a href="http://amzn.com/1577314808" target="_blank" rel="nofollow">The Power of Now</a>” author Eckhart Tolle awoke in a semi-lucid dream state and committed ego suicide. He awoke hours later enlightened. Inventor and author Buckminster Fuller had a similar experience in 1927. Most of us have not been so lucky.
+In 1977, “<a href="http://amzn.com/1577314808" rel="nofollow">The Power of Now</a>” author Eckhart Tolle awoke in a semi-lucid dream state and committed ego suicide. He awoke hours later enlightened. Inventor and author Buckminster Fuller had a similar experience in 1927. Most of us have not been so lucky.
 
 Many of us are attracted to practices that move us towards that place of intense joy that comes from being present. In my field, technology, both Free and Open Source development and agile practices have offered me, and many others, a path towards a similar joy.
 
@@ -52,7 +52,7 @@ It goes like this:
  	<li>“The union protects people who refuse to learn or change.”</li>
 </ul>
 
-In “<a href="http://amzn.to/1O25lMx" target="_blank" rel="nofollow">The Art of Business Value</a>,” U.S. Citizenship and Immigration Services Chief Information Officer Mark Schwartz writes about this phenomena.
+In “<a href="http://amzn.to/1O25lMx" rel="nofollow">The Art of Business Value</a>,” U.S. Citizenship and Immigration Services Chief Information Officer Mark Schwartz writes about this phenomena.
 
 <blockquote>Bureaucracy in an organization often leads to compliance requirements, which in turn generate work items that must be prioritized alongside functional requirements. It is easy to mistake these requirements for waste. Waste is whatever does not add value, and compliance requirements are not concerned with adding direct customer value. This explains the frustration that teams often have when confronted with bureaucracy.</em>
 
@@ -82,11 +82,11 @@ As Tolle writes:
 
 <blockquote>Two or more people express their opinions and those opinions differ. Each person is so identified with the thoughts that make up their opinion, that those thoughts harden into mental positions which are invested with a sense of self. In other words: Identity and thought merge. Once this has happened, when I defend my opinions (thoughts), I feel and act as if I were defending my very self. Unconsciously, I feel and act as if I were fighting for survival and so my emotions will reflect this unconscious belief. They become turbulent. I am upset, angry, defensive, or aggressive. I need to win at all cost lest I become annihilated. That’s the illusion. The ego doesn’t know that mind and mental positions have nothing to do with who you are, because the ego is the unobserved mind itself.</blockquote>
 
-The corporate world is addressing ego head on. <a href="http://siyli.org/" target="_blank" rel="nofollow">Search Inside Yourself Leadership Institute</a>, co-founded by Google’s “Jolly Good Fellow” Chade-Meng Tan and Marc Lesser, spun out of a Google management program focused on mindfulness and emotional intelligence. Google, and others, have discovered the importance of managing ego and effectively executing large-scale transformation.
+The corporate world is addressing ego head on. <a href="http://siyli.org/" rel="nofollow">Search Inside Yourself Leadership Institute</a>, co-founded by Google’s “Jolly Good Fellow” Chade-Meng Tan and Marc Lesser, spun out of a Google management program focused on mindfulness and emotional intelligence. Google, and others, have discovered the importance of managing ego and effectively executing large-scale transformation.
 
-At CivicActions, we’ve instituted <a href="http://civicactions.com/blog/how-to-use-balance-scores-to-improve-velocity-in-scrum/" target="_blank" rel="nofollow">balance score checkins</a> during scrum standups to strengthen our ability to be present and dissolve ego. We’ve found even this simple exercise makes it easier to open otherwise closing minds.
+At CivicActions, we’ve instituted <a href="http://civicactions.com/blog/how-to-use-balance-scores-to-improve-velocity-in-scrum/" rel="nofollow">balance score checkins</a> during scrum standups to strengthen our ability to be present and dissolve ego. We’ve found even this simple exercise makes it easier to open otherwise closing minds.
 
-For those further intrigued by how rewiring the mind works, and how it can be applied to your agile government transformation efforts, see Jenni Jepsen’s “<a href="http://www.infoq.com/articles/neuroscience-agile-leadership" target="_blank" rel="nofollow">The Neuroscience of Agile Leadership</a>.”
+For those further intrigued by how rewiring the mind works, and how it can be applied to your agile government transformation efforts, see Jenni Jepsen’s “<a href="http://www.infoq.com/articles/neuroscience-agile-leadership" rel="nofollow">The Neuroscience of Agile Leadership</a>.”
 
 If you have a desire to transform an agency, then the key is to act locally. Locally may mean becoming more present to how your own mental positions are collapsed with your identity and show up through conflict with direct peers. If you find that tension is showing up between your team and other individuals or institutions, then bring your team’s attention to how you may be enabling a collective ego to thrive inside your bubble. Be the opening in the presence of those you feel are closed.
 

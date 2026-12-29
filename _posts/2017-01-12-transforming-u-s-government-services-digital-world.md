@@ -32,4 +32,4 @@ We started experimenting with many of the elements of this service nearly two ye
 
 True to the agile spirit of 18F, we’re going to focus on delivering value to our initial pilot clients and then taking what we learn to make the necessary adjustments. The digitization of government services is inevitable and with the right guidance and tools, federal agencies can more effectively serve their users, the American people. The future of government services is filled with potential and we look forward to working with industry and our partners at the federal and local level to make these ambitions a reality.
 
-<a href="https://github.com/18F/transformation-services/blob/master/18F-Transformation-Terraform-DECK.pdf">Learn more.</a>
+<a href="https://github.com/18F/transformation-services/blob/master/18F-Transformation-Terraform-DECK.pdf">Read the 18F transformation services deck (PDF).</a>

@@ -3,6 +3,7 @@
     "bootstrap": "^5.3.2"
   },
   "scripts": {
+    "lint:content": "node scripts/check-content.mjs .",
     "build": "JEKYLL_ENV=production bundle exec jekyll build",
     "serve:a11y": "node scripts/gf-serve-site.mjs _site 8090",
     "a11y": "ramp-check"

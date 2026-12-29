@@ -27,7 +27,7 @@ http://www.youtube.com/watch?v=3wNDxVfQpt8
 <h3>Connect with Chiu</h3>
 
 <ul>
-	<li><a href="http://www.davidchiuformayor.com/">Website</a></li>
+	<li><a href="http://www.davidchiuformayor.com/">David Chiu website</a></li>
 	<li><a href="http://twitter.com/davidchiu/">Twitter</a></li>
 	<li><a href="http://www.facebook.com/davidchiu.sf">Facebook</a></li>
 	<li><a href="http://www.youtube.com/user/votedavidchiu">YouTube</a></li>

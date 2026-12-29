@@ -20,7 +20,7 @@ Di Maio's general point is that when government builds Websites they "almost ine
 
 It's time for government to radically reconsider its online service offering to citizens with a more sustainable approach.
 
-Centralizing government Websites into one portal is something I've advocated for years (see <a href="http://govfresh.com/2009/06/why-gov-20-means-the-us-government-must-centralize-its-web-operations/">here</a> and <a href="http://govfresh.com/2010/04/website-reduction-act-of-2010/">here</a>). In fact, the White House is exploring this and other options around <a href="http://fedscoop.com/fed-tech-leaders-move-to-improve-gov-ecosystem/">improving the .gov ecosystem</a> (they addressed my question specifically on this subject at a White House 'Open for Questions' live chat <a href="http://youtu.be/2iIZlgNT6ro?hd=1&amp;t=4m2s">here</a>).
+Centralizing government Websites into one portal is something I've advocated for years (see <a href="http://govfresh.com/2009/06/why-gov-20-means-the-us-government-must-centralize-its-web-operations/">why Gov 2.0 means centralizing web operations</a> and <a href="http://govfresh.com/2010/04/website-reduction-act-of-2010/">the Website Reduction Act of 2010</a>). In fact, the White House is exploring this and other options around <a href="http://fedscoop.com/fed-tech-leaders-move-to-improve-gov-ecosystem/">improving the .gov ecosystem</a> (they addressed my question specifically on this subject at a White House 'Open for Questions' live chat (<a href="http://youtu.be/2iIZlgNT6ro?hd=1&amp;t=4m2s">video of the answer</a>)).
 
 If government really wants to focus on IT efficiency and cost-savings, CIOs and CTOs need to construct a more focused, organic strategy that includes the following:
 

@@ -8,9 +8,10 @@
     {% endif %}
     {% if data.website %}
 
+      {% assign site_owner = data.title | default: data.name %}
       <a
         href="{{ data.website }}"
-        aria-label="Website"
+        aria-label="{% if site_owner %}{{ site_owner }} website{% else %}Personal website{% endif %}"
         class="icon-link">
         <i class="{{ site.data.connect.website }} {{ site.data.connect.sm }}"></i>
       </a>

@@ -189,7 +189,7 @@ Challenge.Gov:
 
 
 
-* [Website](Challenge.Gov)
+* [Challenge.gov](https://www.challenge.gov/)
 * [LinkedIn](https://www.linkedin.com/company/challengegov/)
 * [Twitter](https://twitter.com/ChallengeGov)
 * [GitHub](https://github.com/GSA/Challenge_gov)
@@ -200,7 +200,7 @@ CitizenScience.Gov:
 
 
 
-* [Website](CitizenScience.Gov)
+* [CitizenScience.gov](https://www.citizenscience.gov/)
 * [GitHub](https://github.com/GSA/citizenscience.gov)
 {: .gf-targets}
 

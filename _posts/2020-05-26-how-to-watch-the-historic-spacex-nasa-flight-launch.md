@@ -23,7 +23,7 @@ author: GovFresh
 <!-- /paragraph -->
 
 <!-- list -->
-<ul><li><a href="https://www.nasa.gov/nasalive"></a><a href="https://www.nasa.gov/live">NASA Live</a></li><li><a href="https://www.nasa.gov/nasalive"></a><a href="https://www.youtube.com/watch?v=21X5lGlDOfg">NASA's YouTube channel</a></li><li><a href="https://www.nasa.gov/nasalive"></a><a href="https://itunes.apple.com/app/nasa-app/id334325516?mt=8">NASA App for iOS</a></li><li><a href="https://www.nasa.gov/nasalive"></a><a href="https://play.google.com/store/apps/details?id=gov.nasa&amp;hl=en">NASA App for Android</a></li><li><a href="https://twitter.com/nasa">Twitter</a></li><li><a href="https://www.facebook.com/NASA/">Facebook</a></li><li><a href="https://www.linkedin.com/company/nasa/">LinkedIn</a></li><li><a href="https://www.youtube.com/nasa">YouTube</a></li><li><a href="https://www.twitch.tv/nasa">Twitch.tv</a></li></ul>
+<ul><li><a href="https://www.nasa.gov/live">NASA Live</a></li><li><a href="https://www.youtube.com/watch?v=21X5lGlDOfg">NASA's YouTube channel</a></li><li><a href="https://itunes.apple.com/app/nasa-app/id334325516?mt=8">NASA App for iOS</a></li><li><a href="https://play.google.com/store/apps/details?id=gov.nasa&amp;hl=en">NASA App for Android</a></li><li><a href="https://twitter.com/nasa">Twitter</a></li><li><a href="https://www.facebook.com/NASA/">Facebook</a></li><li><a href="https://www.linkedin.com/company/nasa/">LinkedIn</a></li><li><a href="https://www.youtube.com/nasa">YouTube</a></li><li><a href="https://www.twitch.tv/nasa">Twitch.tv</a></li></ul>
 <!-- /list -->
 
 <!-- paragraph -->
@@ -35,5 +35,5 @@ author: GovFresh
 <!-- /quote -->
 
 <!-- paragraph -->
-<p><a href="https://www.nasa.gov/feature/coverage-of-landmark-nasa-spacex-commercial-crew-test-flight">Details</a></p>
+<p><a href="https://www.nasa.gov/feature/coverage-of-landmark-nasa-spacex-commercial-crew-test-flight">NASA coverage details</a></p>
 <!-- /paragraph -->

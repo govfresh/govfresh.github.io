@@ -6,7 +6,7 @@ description: I'm fortunate to engage with many great people on a number of rewar
 author: GovFresh
 ---
 
-<a href="http://handbook.agilegovleaders.org"></a>
+
 
 I'm fortunate to engage with many great people on a number of rewarding projects, but the work I've been doing on <a href="http://agilegovleaders.org">Agile Government Leadership</a> has been particularly fulfilling, both personally and professionally, because it addresses a fundamental approach to making government IT more efficient and successful.
 

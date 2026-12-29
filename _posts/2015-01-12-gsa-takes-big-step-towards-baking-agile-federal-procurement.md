@@ -33,6 +33,6 @@ Here are a few ideas you can use for your RFI submission:
 <ul>
 	<li>Start with "API first." FedBizOps desperately needs a more useful way to access the information available, especially newly-posted RFIs and requests for proposals.</li>
 	<li>Push all the front-end code to GitHub, where you'll publicly address interface issues.</li>
-	<li>For design inspiration, start with <a href="https://fbopen.gsa.gov/">FBOpen</a>. Emphasize you'll make searching easier and less convoluted. If you're not familiar with this project or its predecessor RFP-EZ, start <a href="http://www.whitehouse.gov/blog/2013/05/15/rfp-ez-delivers-savings-taxpayers-new-opportunities-small-business">here</a>.</li>
+	<li>For design inspiration, start with <a href="https://fbopen.gsa.gov/">FBOpen</a>. Emphasize you'll make searching easier and less convoluted. If you're not familiar with this project or its predecessor RFP-EZ, start with <a href="http://www.whitehouse.gov/blog/2013/05/15/rfp-ez-delivers-savings-taxpayers-new-opportunities-small-business">the White House post on RFP-EZ</a>.</li>
 	<li>Put all support/FAQs into Zendesk, much like the Federal Communications Commission has done with its <a href="https://consumercomplaints.fcc.gov/hc/en-us">new consumer complaint website</a>.</li>
 </ul>

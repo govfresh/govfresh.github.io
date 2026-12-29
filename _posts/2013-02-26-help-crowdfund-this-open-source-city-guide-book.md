@@ -6,7 +6,7 @@ description: Jason Hibbetts is a great guy and a true leader in the open governm
 author: GovFresh
 ---
 
-<a href="http://www.indiegogo.com/projects/open-source-all-the-cities"></a><a href="https://twitter.com/jhibbets">Jason Hibbets</a> is a great guy and a true leader in the open government community, and he is <a href="http://www.indiegogo.com/projects/open-source-all-the-cities">asking for your support in helping fund</a> the first 500 copies of his upcoming book, "The Foundation for an Open Source City."
+<a href="https://twitter.com/jhibbets">Jason Hibbets</a> is a great guy and a true leader in the open government community, and he is <a href="http://www.indiegogo.com/projects/open-source-all-the-cities">asking for your support in helping fund</a> the first 500 copies of his upcoming book, "The Foundation for an Open Source City."
 
 I've read early drafts, and this is an important book for government and the general civic technology community.
 

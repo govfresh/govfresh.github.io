@@ -32,7 +32,7 @@ In 2011, Anil Chawla was developing consumer social media applications when he s
 
 He originally intended ArchiveSocial for private businesses in regulated industries, but while talking to a friend at a brewery, heard that some government colleagues were copying and pasting tweets in order to satisfy open records requirements. As it often happens with beer, he had a eureka moment: retention of social media records was becoming a major pain-point across the public sector, and ArchiveSocial had exactly the right technology to solve it.
 
-ArchiveSocial started a pilot archive with the North Carolina State Archives -- a leader in digital preservation efforts -- in early 2012, and soon after we began reaching out to municipal governments. Within a year, ArchiveSocial had acquired state &amp; local government customers across more than a dozen US states and was archiving social media for federal agencies such as U.S. National Archives. We also worked with government partners such as North Carolina, South Carolina and the City of Austin to launch <a href="http://austintexas.gov.archivesocial.com/" target="_blank">Open Archives</a> of their social media records. The strong need for our technology, and the overwhelmingly positive response in government, inspired us to focus on the public sector and ultimately led us to <a href="http://www.codeforamerica.org/2013/08/16/archivesocial/" target="_blank">joining the Code for America accelerator</a> this year.
+ArchiveSocial started a pilot archive with the North Carolina State Archives -- a leader in digital preservation efforts -- in early 2012, and soon after we began reaching out to municipal governments. Within a year, ArchiveSocial had acquired state &amp; local government customers across more than a dozen US states and was archiving social media for federal agencies such as U.S. National Archives. We also worked with government partners such as North Carolina, South Carolina and the City of Austin to launch <a href="http://austintexas.gov.archivesocial.com/">Open Archives</a> of their social media records. The strong need for our technology, and the overwhelmingly positive response in government, inspired us to focus on the public sector and ultimately led us to <a href="http://www.codeforamerica.org/2013/08/16/archivesocial/">joining the Code for America accelerator</a> this year.
 
 <h2>What are its key features?</h2>
 
@@ -42,14 +42,14 @@ ArchiveSocial is a pure SaaS solution, and allows any sized organization to star
 
 <h2>What are the costs, pricing plans?</h2>
 
-Customers pay based on the number of records they produce in a month, starting at $49 per month for up to 100 records. We offer a <a href="http://archivesocial.com/?utm_source=govfresh&amp;utm_medium=web&amp;utm_content=free-trial&amp;utm_campaign=govfresh+feature#sample-archive" target="_blank">free 30 day trial</a> (no credit card required) on our website.
+Customers pay based on the number of records they produce in a month, starting at $49 per month for up to 100 records. We offer a <a href="http://archivesocial.com/?utm_source=govfresh&amp;utm_medium=web&amp;utm_content=free-trial&amp;utm_campaign=govfresh+feature#sample-archive">free 30 day trial</a> (no credit card required) on our website.
 
 <h2>How can those interested connect with you?</h2>
 
 <ul>
-	<li>Website: <a href="http://archivesocial.com/industry/government?utm_source=govfresh&amp;utm_medium=web&amp;utm_content=website&amp;utm_campaign=govfresh+feature" target="_blank">archivesocial.com</a></li>
-	<li>Twitter: <a href="https://twitter.com/ArchiveSocial" target="_blank">@archivesocial</a></li>
-	<li>Facebook: <a href="https://www.facebook.com/archivesocial" target="_blank">ArchiveSocial Facebook</a></li>
+	<li>Website: <a href="http://archivesocial.com/industry/government?utm_source=govfresh&amp;utm_medium=web&amp;utm_content=website&amp;utm_campaign=govfresh+feature">archivesocial.com</a></li>
+	<li>Twitter: <a href="https://twitter.com/ArchiveSocial">@archivesocial</a></li>
+	<li>Facebook: <a href="https://www.facebook.com/archivesocial">ArchiveSocial Facebook</a></li>
 	<li>Email: <a>info@archivesocial.com</a></li>
 </ul>
 

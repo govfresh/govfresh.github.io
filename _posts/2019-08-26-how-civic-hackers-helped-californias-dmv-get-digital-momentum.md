@@ -19,11 +19,11 @@ author: GovFresh
 <!-- /paragraph -->
 
 <!-- paragraph -->
-<p>Earlier this year, I worked on a prototype and wrote up my ideas (<a href="https://govfresh.com/2019/02/re-imagining-the-california-dmv-website/">here</a> and <a href="https://govfresh.com/2019/03/part-2-re-imagining-the-california-dmv-website/">here</a>) of how DMV should think about digital transformation, including working outwardly with the community.</p>
+<p>Earlier this year, I worked on a prototype and wrote up my ideas (<a href="https://govfresh.com/2019/02/re-imagining-the-california-dmv-website/">part 1</a> and <a href="https://govfresh.com/2019/03/part-2-re-imagining-the-california-dmv-website/">part 2</a>) of how DMV should think about digital transformation, including working outwardly with the community.</p>
 <!-- /paragraph -->
 
 <!-- paragraph -->
-<p>Subsequently, the strike team collaborated with the <a rel="noreferrer noopener" href="https://brigade.codeforamerica.org/" target="_blank">Code for America Brigade Network</a> on a series of state-wide series of user experience tests, which ultimately confirmed what everyone already knew, that "the end-user experience of the DMV website was not a priority."</p>
+<p>Subsequently, the strike team collaborated with the <a href="https://brigade.codeforamerica.org/">Code for America Brigade Network</a> on a series of state-wide series of user experience tests, which ultimately confirmed what everyone already knew, that "the end-user experience of the DMV website was not a priority."</p>
 <!-- /paragraph -->
 
 <!-- paragraph -->

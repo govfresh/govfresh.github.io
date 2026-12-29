@@ -29,7 +29,7 @@ http://www.youtube.com/watch?v=XkoBb00_pYE
 <h3>Connect with Hall</h3>
 
 <ul>
-	<li><a href="http://www.tonyhallsf.com/">Website</a></li>
+	<li><a href="http://www.tonyhallsf.com/">Tony Hall website</a></li>
 	<li><a href="http://twitter.com/tonyhallsf/">Twitter</a></li>
 	<li><a href="http://www.facebook.com/tonyhallsf">Facebook</a></li>
 	<li><a href="http://www.youtube.com/user/tonyhallsf">YouTube</a></li>

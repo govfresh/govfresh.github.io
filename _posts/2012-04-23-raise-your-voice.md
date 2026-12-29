@@ -41,7 +41,7 @@ We are free.
 
 <ul>
 	<li>Dan Busse, 303.330.3461</li>
-	<li><a href="http:/www.raiseyourvoice.us">Website</a></li>
+	<li><a href="http://www.raiseyourvoice.us">Raise Your Voice website</a></li>
 	<li><a href="http://www.facebook.com/RaiseYourVoiceOnline">Facebook</a></li>
 	<li><a href="http://www.twitter.com/RYVoice">Twitter</a></li>
 	<li><a href="http://raiseyourvoiceblog.com/">Blog</a></li>

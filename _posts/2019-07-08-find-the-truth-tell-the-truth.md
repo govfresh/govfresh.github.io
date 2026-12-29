@@ -11,7 +11,7 @@ author: GovFresh
 <!-- /image -->
 
 <!-- paragraph -->
-<p>“Find the truth. Tell the truth.” is a <a rel="noreferrer noopener" href="https://www.usds.gov/mission" target="_blank">core value</a> of the U.S. Digital Service, and Ben Damman uses the mantra to share <a href="https://medium.com/@typesend/tell-the-truth-1f07d1d4c7b5?sk=999fc2581f249b90ed27dc5ad71bc3ce">his sentiments</a> on how it applies to California technology projects, particularly related to the nascent Office of Digital Innovation.</p>
+<p>“Find the truth. Tell the truth.” is a <a href="https://www.usds.gov/mission">core value</a> of the U.S. Digital Service, and Ben Damman uses the mantra to share <a href="https://medium.com/@typesend/tell-the-truth-1f07d1d4c7b5?sk=999fc2581f249b90ed27dc5ad71bc3ce">his sentiments</a> on how it applies to California technology projects, particularly related to the nascent Office of Digital Innovation.</p>
 <!-- /paragraph -->
 
 <!-- paragraph -->

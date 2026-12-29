@@ -26,5 +26,5 @@ CfA will launch a <a href="http://codeforamerica.org/accelerator/">Civic Startup
 
 To see what CfA accomplished this year, read the newly-published <a href="http://codeforamerica.org/2011-annual-report/">2011 CfA Annual Report</a>.
 
-<div><a href="http://static.issuu.com/webembed/viewers/style1/v2/IssuuReader.swf">http://static.issuu.com/webembed/viewers/style1/v2/IssuuReader.swf</a><div style="width:420px;text-align:left;"><a href="http://issuu.com/codeforamerica/docs/2011_cfa_report/1" target="_blank">Open publication</a> - Free <a href="http://issuu.com" target="_blank">publishing</a></div></div>
+<div><a href="http://static.issuu.com/webembed/viewers/style1/v2/IssuuReader.swf">http://static.issuu.com/webembed/viewers/style1/v2/IssuuReader.swf</a><div style="width:420px;text-align:left;"><a href="http://issuu.com/codeforamerica/docs/2011_cfa_report/1">Open publication</a> - Free <a href="http://issuu.com">publishing</a></div></div>
 

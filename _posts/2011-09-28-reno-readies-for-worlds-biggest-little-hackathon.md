@@ -30,7 +30,7 @@ We are hosting various Hack4Reno meetups and workshops leading up to the event s
 
 <h2>How can people connect with Hack4Reno and get involved?</h2>
 
-Everything can be found online at <a href="http://www.hack4reno.com/" target="_blank">www.hack4reno.com</a> or you can follow updates on Twitter at <a href="https://github.com/hack4reno" target="_blank">@hack4reno</a>. Thanks to our wonderful sponsors, we have made the event completely free for participants and we want to encourage developers and designers, even if they are from another city, to come out and build something with us!
+Everything can be found online at <a href="http://www.hack4reno.com/">www.hack4reno.com</a> or you can follow updates on Twitter at <a href="https://github.com/hack4reno">@hack4reno</a>. Thanks to our wonderful sponsors, we have made the event completely free for participants and we want to encourage developers and designers, even if they are from another city, to come out and build something with us!
 
 Watch this video from the organizers:
 

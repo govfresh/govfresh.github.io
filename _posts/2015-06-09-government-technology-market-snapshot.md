@@ -23,4 +23,4 @@ Key numbers:
 
 <a href="http://www.slideshare.net/dustinhaisler/s2-gv5">Deck</a>:
 
-[slideshare id=HMqOx69wQ7mGtA&w=425&h=355&fb=0&mw=0&mh=0&style=border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;&sc=no] <div style="margin-bottom:5px;"> <strong> <a href="//www.slideshare.net/dustinhaisler/s2-gv5" title="GovTech Market Snapshot" target="_blank">GovTech Market Snapshot</a> </strong> from <strong><a href="//www.slideshare.net/dustinhaisler" target="_blank">Dustin Haisler</a></strong> </div>
+[slideshare id=HMqOx69wQ7mGtA&w=425&h=355&fb=0&mw=0&mh=0&style=border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;&sc=no] <div style="margin-bottom:5px;"> <strong> <a href="//www.slideshare.net/dustinhaisler/s2-gv5" title="GovTech Market Snapshot">GovTech Market Snapshot</a> </strong> from <strong><a href="//www.slideshare.net/dustinhaisler">Dustin Haisler</a></strong> </div>

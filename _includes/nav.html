@@ -30,14 +30,22 @@
     </button>
     <div class="collapse navbar-collapse" id="siteNavCollapse">
       <ul class="navbar-nav ms-auto">
+        {% comment %}
+          The link to this page gets aria-current="page"; a section's link
+          on a page inside it gets aria-current="true" (WCAG 2.4.8).
+          "/about", "/about/" and "/about.html" are the same page.
+        {% endcomment %}
+        {% assign gf_here = page.url | default: '/' | remove: 'index.html' | remove: '.html' | append: '/' | replace: '//', '/' %}
         {% for item in site.data.nav.docs %}
           {% if item.url %}
+            {% assign gf_item = item.url | remove: 'index.html' | remove: '.html' | append: '/' | replace: '//', '/' %}
+            {% assign gf_item_head = gf_here | slice: 0, gf_item.size %}
             <li class="nav-item">
               <a
                 class="nav-link"
                 href="{{ site.baseurl }}{{ item.url }}"
-                {% unless item.url contains 'http' %}
-                  {% if page.url contains item.url %}aria-current="page"{% endif %}
+                {% unless item.url contains '://' %}
+                  {% if gf_here == gf_item %}aria-current="page"{% elsif gf_item != '/' and gf_item_head == gf_item %}aria-current="true"{% endif %}
                 {% endunless %}>
                 {% if item.icon %}<i class="fa-solid {{ item.icon }}" aria-hidden="true"></i> {% endif %}{{ item.title }}
               </a>
@@ -54,7 +62,7 @@
                 class="nav-link"
                 href="{% unless item.url contains '://' %}{{ site.baseurl }}{% endunless %}{{ item.url }}"
                 aria-label="{{ item.label | default: preset.label }}"
-                {% unless item.url contains '://' %}{% if page.url == item.url %}aria-current="page"{% endif %}{% endunless %}>
+                {% unless item.url contains '://' %}{% assign gf_item = item.url | remove: 'index.html' | remove: '.html' | append: '/' | replace: '//', '/' %}{% if gf_here == gf_item %}aria-current="page"{% endif %}{% endunless %}>
                 <i class="{{ item.icon | default: preset.icon }}" aria-hidden="true"></i><span class="d-lg-none ms-2">{{ item.label | default: preset.label }}</span>
               </a>
             </li>

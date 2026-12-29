@@ -27,5 +27,5 @@ Here are seven reasons why you should apply:
 
 Application deadline is July 14. <a href="http://www.consumerfinance.gov/jobs/technology-innovation-fellows/">Apply here</a>.
 
-For bonus points, view source on <a href="http://www.consumerfinance.gov/jobs/technology-innovation-fellows/">this page</a>. 
+For bonus points, view source on <a href="http://www.consumerfinance.gov/jobs/technology-innovation-fellows/">the fellowship page</a>. 
  

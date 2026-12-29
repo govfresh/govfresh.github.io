@@ -8,11 +8,11 @@ author: GovFresh
 
 
 
-<em>"Data Challenge Spotlight" is a collaboration with the <a href="http://www.ncoc.net/">National Conference on Citizenship</a> and GovFresh that highlights winners of the 2012 <a href="http://www.civicdatachallenge.org/">Civic Data Challenge</a>. Follow the Civic Data Challenge on Twitter (<a href="https://twitter.com/CivicData" target="_blank">@CivicData</a>) and on <a href="http://www.facebook.com/CivicDataChallenge" target="_blank">Facebook</a>.</em>
+<em>"Data Challenge Spotlight" is a collaboration with the <a href="http://www.ncoc.net/">National Conference on Citizenship</a> and GovFresh that highlights winners of the 2012 <a href="http://www.civicdatachallenge.org/">Civic Data Challenge</a>. Follow the Civic Data Challenge on Twitter (<a href="https://twitter.com/CivicData">@CivicData</a>) and on <a href="http://www.facebook.com/CivicDataChallenge">Facebook</a>.</em>
 
 <h2>What</h2>
 
-<a href="https://www.politify.com/election/" target="_blank">Politify</a>
+<a href="https://www.politify.com/election/">Politify</a>
 
 <h2>Give us the 140-character elevator pitch.</h2>
 
@@ -27,7 +27,7 @@ Politify itemizes the costs &amp; benefits of each particular policy using inter
 
 <h2>How can those interested connect with you?</h2>
 
-Interested parties can reach Politify at <a href="mailto:questions@politify.com" target="_blank">questions@politify.com</a> or by visiting our website at <a href="http://www.politify.com" target="_blank">www.politify.com</a>. We're also on Twitter (<a href="https://twitter.com/Politify" target="_blank">@politify</a>) and Facebook (<a href="http://facebook.com/politify" target="_blank">facebook.com/politify</a>).
+Interested parties can reach Politify at <a href="mailto:questions@politify.com">questions@politify.com</a> or by visiting our website at <a href="http://www.politify.com">www.politify.com</a>. We're also on Twitter (<a href="https://twitter.com/Politify">@politify</a>) and Facebook (<a href="http://facebook.com/politify">facebook.com/politify</a>).
 
 <h2>Screenshots</h2>
 

@@ -16,7 +16,7 @@ The second CityCamp San Francisco was hosted at the city's Office of Technology,
 
 Here are two examples: 
 
-<h4><a href="http://sffireapp.org/" target="_blank">SF  Fire App</a></h4>
+<h4><a href="http://sffireapp.org/">SF  Fire App</a></h4>
 
 This is perhaps the best example of how people can help people. The app allows CPR-trained volunteers to get smartphone notifications of cardiac arrest patients who may be near them.
 
@@ -24,7 +24,7 @@ Developers used CityCampSF to work together and create another app to map Automa
 
 <h4>Real World Sim City</h4>
 
-One of the  things I tweeted during the Real World Sim City presentation was "It's amazing what can be crowdsourced -- learning about billboards, gov't  apps, even a Robocop statue in Michigan!" For some reason a spam account  picked up on that and commented, "I'd buy that for a dollar!" which  unknowingly played right into the ethos of the project. One of the ideas <a href="http://makeloveland.com/" target="_blank">Loveland  Technologies</a> Creative Director Jerry Paffendorf talked about was 'Inchvesting,' or paying a dollar per inch for vacant lots in downtown Detroit. Sure,  you can't do a lot with an inch, he said, but it gets people involved  and invested in their neighborhoods, and good things come from that. You've probably heard of another venture Paffendorf had a hand in –  the 10-foot bronze statue of Robocop enough people thought was a good idea that they donated $50,000 to make it happen on <a href="http://www.kickstarter.com/" target="_blank">Kickstarter</a>.
+One of the  things I tweeted during the Real World Sim City presentation was "It's amazing what can be crowdsourced -- learning about billboards, gov't  apps, even a Robocop statue in Michigan!" For some reason a spam account  picked up on that and commented, "I'd buy that for a dollar!" which  unknowingly played right into the ethos of the project. One of the ideas <a href="http://makeloveland.com/">Loveland  Technologies</a> Creative Director Jerry Paffendorf talked about was 'Inchvesting,' or paying a dollar per inch for vacant lots in downtown Detroit. Sure,  you can't do a lot with an inch, he said, but it gets people involved  and invested in their neighborhoods, and good things come from that. You've probably heard of another venture Paffendorf had a hand in –  the 10-foot bronze statue of Robocop enough people thought was a good idea that they donated $50,000 to make it happen on <a href="http://www.kickstarter.com/">Kickstarter</a>.
 
 The whole experience was symbolic of the Internet, he said. "Take something that's really serious, but put some kind of art experience on top. If you want to clean up the park, put a little Robocop on top of it."
 

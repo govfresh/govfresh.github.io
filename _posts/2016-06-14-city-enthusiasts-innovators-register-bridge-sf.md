@@ -14,4 +14,4 @@ The conference, held in multiple areas around the Bay Area over four days, will 
 
 BRIDGE SF is a collaboration between the San Francisco Mayor's Office, the University of California, Berkeley and City Innovate Foundation.
 
-<a href="http://www.bridgesf.city/">Learn more</a> and <a href="http://www.bridgesf.city/GovFresh.html">register</a>.
+<a href="http://www.bridgesf.city/">Learn about Bridge SF</a> and <a href="http://www.bridgesf.city/GovFresh.html">register</a>.

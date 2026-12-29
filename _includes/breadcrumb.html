@@ -1,7 +1,73 @@
-<div class="breadcrumb-bar container">
-  <nav aria-label="breadcrumb">
-    <ol class="breadcrumb">
-      <li class="breadcrumb-item"><a href="{{ include.href }}">{{ include.label }}</a></li>
-    </ol>
-  </nav>
-</div>
+{% comment %}
+  Where the reader is (WCAG 2.4.8): Home, then the parent section, then the
+  current page, marked aria-current="page". Every layout includes it after
+  nav.html; it renders nothing on the home page, the 404 page or a page
+  with hideBreadcrumb: true.
+
+  The parent comes from, in order: the href and label params; the page's
+  crumb_href and crumb_label; or its parent and label (or folder), the way
+  post.html names them. With none, the trail is Home, then the page.
+  For a deeper trail, set crumbs: a list of { label, href }, top first.
+  breadcrumbParent: false leaves the parent out (a page that has none, such
+  as a site's own pages). A parent that is the page itself is left out too.
+  The current page's name is the current param, then crumb_current, then
+  the title. Front matter is read from page under Jekyll and from the
+  top level under Eleventy.
+
+  Sets gf_crumb_shown to true or false for the layout that includes it.
+{% endcomment %}
+{% assign gf_crumb_shown = false %}
+{% if jekyll.version %}
+  {% assign gf_crumb_hide = page.hideBreadcrumb %}
+  {% assign gf_crumb_href = page.crumb_href %}
+  {% assign gf_crumb_label = page.crumb_label %}
+  {% assign gf_crumb_parent = page.parent %}
+  {% assign gf_crumb_folder = page.label | default: page.folder %}
+  {% assign gf_crumb_title = page.crumb_current | default: page.title %}
+  {% assign gf_crumbs = page.crumbs %}
+  {% assign gf_crumb_no_parent = page.breadcrumbParent %}
+{% else %}
+  {% assign gf_crumb_hide = hideBreadcrumb %}
+  {% assign gf_crumb_href = crumb_href %}
+  {% assign gf_crumb_label = crumb_label %}
+  {% assign gf_crumb_parent = parent %}
+  {% assign gf_crumb_folder = label | default: folder %}
+  {% assign gf_crumb_title = crumb_current | default: title %}
+  {% assign gf_crumbs = crumbs %}
+  {% assign gf_crumb_no_parent = breadcrumbParent %}
+{% endif %}
+{% assign gf_crumb_url = page.url | default: '/' | remove: 'index.html' %}
+{% unless gf_crumb_url == '/' or gf_crumb_url == '/404.html' or gf_crumb_url == '/404/' or gf_crumb_hide %}
+  {% assign gf_crumb_shown = true %}
+  {% assign gf_home = site.baseurl | append: '/' %}
+  {% assign gf_parent_href = include.href | default: gf_crumb_href %}
+  {% assign gf_parent_label = include.label | default: gf_crumb_label %}
+  {% unless gf_parent_label %}
+    {% if gf_crumb_parent %}
+      {% assign gf_parent_href = site.baseurl | append: '/' | append: gf_crumb_parent | append: '/' %}
+      {% assign gf_parent_label = gf_crumb_folder %}
+    {% endif %}
+  {% endunless %}
+  {% assign gf_parent_path = gf_parent_href | append: '/' | replace: '//', '/' %}
+  {% assign gf_here_path = gf_crumb_url | remove: '.html' | append: '/' | replace: '//', '/' %}
+  {% if gf_crumb_no_parent == false and include.label == nil %}{% assign gf_parent_label = nil %}{% endif %}
+  {% if gf_parent_path == gf_here_path %}{% assign gf_parent_label = nil %}{% endif %}
+  {% assign gf_current = include.current | default: gf_crumb_title %}
+  <div class="breadcrumb-bar container">
+    <nav aria-label="Breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="{{ gf_home }}">Home</a></li>
+        {% if gf_crumbs.size > 0 and include.label == nil %}
+          {% for gf_crumb in gf_crumbs %}
+            <li class="breadcrumb-item"><a href="{{ gf_crumb.href }}">{{ gf_crumb.label }}</a></li>
+          {% endfor %}
+        {% elsif gf_parent_label and gf_parent_path != gf_home and gf_parent_label != gf_current %}
+          <li class="breadcrumb-item"><a href="{{ gf_parent_href }}">{{ gf_parent_label }}</a></li>
+        {% endif %}
+        {% if gf_current %}
+          <li class="breadcrumb-item active" aria-current="page">{{ gf_current }}</li>
+        {% endif %}
+      </ol>
+    </nav>
+  </div>
+{% endunless %}

@@ -14,7 +14,7 @@ I wish I had some new technology or platform for the next wave of government API
 
 <h3>Release more data sets</h3>
 
-There are thousands of data sets available via <a href="http://data.gov/" target="_blank">data.gov</a> currently, across 176 agencies and numerous categories. We need more. When any content or data is published via a government website, that data needs to also be made available via agencies' data repositories and <a href="http://data.gov/" target="_blank">data.gov</a>. Agencies need to understand that releasing open data sets is not something you do every once in a while to meet a mandate or deadline--it is something to do always, forever.
+There are thousands of data sets available via <a href="http://data.gov/">data.gov</a> currently, across 176 agencies and numerous categories. We need more. When any content or data is published via a government website, that data needs to also be made available via agencies' data repositories and <a href="http://data.gov/">data.gov</a>. Agencies need to understand that releasing open data sets is not something you do every once in a while to meet a mandate or deadline--it is something to do always, forever.
 
 <h3>Refine existing data sets</h3>
 
@@ -124,7 +124,7 @@ I know this is a scary one for government, but as I said above in the webhooks s
 
 These are just 14 of my recommendations for the next steps in the API strategy for the federal government. As I said earlier, none of this should be done without first strengthening what we all have already done in the federal government around open data and APIs. However, even though we need to play catch up on what's already there, we can’t stop looking towards the future and understand what needs to be next.
 
-None of these recommendations are bleeding edge or technology just for technology sake. This is about standardizing how APIs are designed, deployed and managed across the federal government, emulating what is already being proven to work in the private sector. If the federal government wants to add to the <a href="http://www.opendata500.com/" target="_blank">OpenData500</a>, and establish those meaningful stories needed to deliver on the promise of open data and APIs, this is what's needed. 
+None of these recommendations are bleeding edge or technology just for technology sake. This is about standardizing how APIs are designed, deployed and managed across the federal government, emulating what is already being proven to work in the private sector. If the federal government wants to add to the <a href="http://www.opendata500.com/">OpenData500</a>, and establish those meaningful stories needed to deliver on the promise of open data and APIs, this is what's needed. 
 
 With the right leadership, education and evangelism, open data and APIs can become part of the DNA of our federal government. We have to put aside our purely techno-solutionism view and realize this is seriously hard work, with many pitfalls, challenges and that in reality it won’t happen overnight. 
 

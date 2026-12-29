@@ -37,5 +37,5 @@ category:
 <!-- /group -->
 
 <!-- paragraph -->
-<p><a href="https://covid19.spaceappschallenge.org/">Learn more.</a></p>
+<p><a href="https://covid19.spaceappschallenge.org/">Learn about the Space Apps COVID-19 Challenge.</a></p>
 <!-- /paragraph -->
