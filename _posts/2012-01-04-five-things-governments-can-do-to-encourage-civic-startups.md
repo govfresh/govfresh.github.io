@@ -23,11 +23,11 @@ There are ways that state and local governments can help startups and encourage 
 In 2012, I believe that state and local governments will connect the dots on open data and begin to see it as a viable economic development tool for encouraging the development of new businesses and the creation of civic startups.
 
 Here are five steps that governments can take to help encourage and foster the growth of civic startups in 2012:
-<h3>1. View open government data as an economic development tool</h3>
+<h2>1. View open government data as an economic development tool</h2>
 Transparency and visibility are the most common arguments used to justify open government data programs, and the are both strong and compelling.  But there is another argument this is just as compelling – that by releasing data collected and maintained by government agencies in useful, developer-friendly formats that governments can encourage the development of new businesses.
 
 I’ve <a href="http://www.voiceingov.org/blog/?p=1782">made this argument before</a>, as have <a href="http://www.businessweek.com/smallbiz/content/may2010/sb20100526_721134.htm">many others</a>.  It’s time for governments to adopt the mindset that open data is a tool in their economic development tool kits.  This change in thinking will directly impact the quantity and the types of data sets that are opened up for developers to use.
-<h3>2. Codify open data requirements</h3>
+<h2>2. Codify open data requirements</h2>
 If entrepreneurs are going to build businesses around open government data, they’ll need certainty that such data will be released in a complete and comprehensive fashion, and that it will continue to be released in the future.  Attracting investment for civic startups will be more difficult without this level of assurance and commitment from governments.
 
 A good example of open government data drying up can be seen in Philadelphia. Until early 2009, the <a href="http://www.phila.gov/health/">Philadelphia Department of Public Health</a> had published a listing of restaurant inspections on its website. This kind of data has been used in several municipalities as the basis for new civic applications, and both <a href="http://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5">Chicago</a> and <a href="http://nycopendata.socrata.com/Health/Restaurant-Inspection-Results/4vkw-7nck">New York City</a> publish this information for developers.  However, in early 2009 Philadelphia stopped publishing this information, and the web page where it once resided is <a href="http://www.phila.gov/health/units/ehs/Restaurant_Inspectio.html">no longer active</a>.
@@ -35,7 +35,7 @@ A good example of open government data drying up can be seen in Philadelphia. Un
 It’s hard to build a business around data that might not be there in the future. That’s why governments need to formalize their commitment to open data.  Mayoral directives and executive orders – like <a href="http://www.baltimorecity.gov/OfficeoftheMayor/NewsMedia/tabid/66/ID/883/Mayor_Rawlings-Blake_Signs_Executive_Order_Creating_Open_Data_Initiative_for_City_Government.aspx">Baltimore’s</a> – are great.
 
 Ideally, however, this commitment should be enacted in statute so that it is less likely to change even with the election of a new mayor or governor.  This will give civic startups greater certainty and allow them to more easily attract investment.
-<h3>3. Reform the government procurement process</h3>
+<h2>3. Reform the government procurement process</h2>
 I think it’s awesome that public sector CTO’s like Chicago’s <a href="http://www.govtech.com/policy-management/Mayor-Elect-Rahm-Names-John-Tolva-Chicagos-CTO.html">John Tolva</a> are taking about civic startups and encouraging business development through open government data.
 
 In a <a href="http://www.ascentstage.com/archives/2012/01/open-data-in-chicago/">recent blog post</a>, Tolva mentions the <a href="http://chicagolobbyists.org/">Chicago Lobbyists</a> project which is powered by data released by the city.  In his post, Tolva points to the group behind this website’s decision to respond to a city RFP for an online lobbyist registration system as evidence of progress:
@@ -47,13 +47,13 @@ In their <a href="http://blog.chicagolobbyists.org/2011/12/15/our-response-to-ch
 I don’t mean to single out Chicago here – Tolva and his boss (Chicago Mayor Rahm Emanuel) are among the <a href="http://www.nytimes.com/2012/01/03/us/chicagoshovels-web-site-gives-lowdown-on-snow.html">most enlightened public officials</a> in the country when it comes to open data and citizen engagement.  Chicago’s procurement practices are probably more like procurement practices in other cities than they are different.
 
 Pubic procurement policies weren’t built with startups in mind.  But given the vast sums spent by state and local governments on technology and software, this could be an immensely powerful avenue for encouraging new businesses and civic startups.
-<h3>4. Showcase civic applications and companies</h3>
+<h2>4. Showcase civic applications and companies</h2>
 One of the most effective and lowest cost steps states and local governments can take to support and encourage civic startups is to showcase civic apps.
 
 I’m always amazed when I see cities – like Baltimore – that have robust, developer-ready open data portals yet no centralized listing of apps built with city data.  What’s the point of encouraging developers to use your data if you’re not going to then encourage citizens to use their apps?
 
 Both <a href="http://datasf.org/showcase/">San Francisco</a> and <a href="http://opendataphilly.org/opendata/search/?sort=name&amp;dir=asc&amp;filter=application">Philadelphia</a> have nice application showcases that could easily be emulated by Baltimore and other cities.  There are also other, stand alone app directories – like <a href="http://www.citygoround.org/">City-Go-Round</a> for transit apps – that developers should be encouraged to utilize when promoting their applications.
-<h3>5. Manage expectations</h3>
+<h2>5. Manage expectations</h2>
 If civic startups are anything like their non-civic counterparts, many of them will fail.  This is the reality of the startup ecosystem – lots of companies, many of them with great teams, awesome technology and a hot idea, just don’t make it.
 
 The failure of civic startups – whether powered by open data or selling directly to governments – shouldn’t be used as the basis for political outrage.  A failed civic startup doesn’t translate into an indictment of a government’s open data program, although some might try to characterize it this way.

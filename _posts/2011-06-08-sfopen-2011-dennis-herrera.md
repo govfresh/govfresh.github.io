@@ -12,19 +12,19 @@ Meet Dennis Herrera.
 
 <hr />
 
-<h3>Committed to the Open Government Pledge for San Francisco?</h3>
+<h2>Committed to the Open Government Pledge for San Francisco?</h2>
 
 Yes. 
 
-<h3>Open government statement</h3>
+<h2>Open government statement</h2>
 
 <blockquote>"Open Government – transparency, participation and collaboration – is essential to San Francisco’s success as a modern city. Transparency ensures honesty and trust in our system of governance; participation recognizes the essential nature of our democracy and incredible creative input of our residents; and collaboration means effective governance – sharing resources, ideas and best practices with federal, state and other local agencies and the private sector to ensure San Francisco is a city that works."</blockquote>
 
-<h3>GovFreshTV interview</h3>
+<h2>GovFreshTV interview</h2>
 
 http://www.youtube.com/watch?v=5HNkrHWH3GI
 
-<h3>Connect with Herrera</h3>
+<h2>Connect with Herrera</h2>
 
 <ul>
 	<li><a href="http://www.herreraformayor.com/">Dennis Herrera website</a></li>

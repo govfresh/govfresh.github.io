@@ -14,7 +14,7 @@ Join a select cross-disciplinary class that will put you hands-on with the maste
 
 Why?
 
-<h3>Army, Navy, Air Force, Marines, CIA, NSA</h3>
+<h2>Army, Navy, Air Force, Marines, CIA, NSA</h2>
 
 What do all these groups in the Department of Defense and Intelligence Community have in common? 
 
@@ -28,7 +28,7 @@ Today, these potential adversaries are able to harness the power of social netwo
 
 U.S. agencies that historically owned technology superiority and fielded cutting-edge technologies now find that off-the-shelf solutions may be more advanced than the solutions they are working on, or that adversaries can rapidly create asymmetric responses using these readily available technologies.
 
-<h3>It's not <em>just</em> the technology</h3>
+<h2>It's not <em>just</em> the technology</h2>
 
 Perhaps more important than the technologies, these new adversaries can acquire and deploy disruptive technology at a speed that to us looks like a blur. They can do so because most have little legacy organizational baggage, no government overhead, some of the best software talent in the world, cheap manpower costs, no career risk when attempting new unproven feats and ultimately no fear of failure.
 
@@ -40,17 +40,17 @@ All while we’re still writing a Request for a Proposal from within the U.S. Go
 
 
 
-<h3>We’re our own worst enemy</h3>
+<h2>We’re our own worst enemy</h2>
 
 In contrast to the agility of many of our adversaries, the DoD and IC have huge investments in existing systems (aircraft carriers, manned fighters and bombers, large satellites, etc.), an incentive system (promotions) that supports the status quo, an existing contractor base with major political influence over procurement and acquisition, and the talent to deliver complex systems that are the answer to past problems.
 
-<h3>Efficiently being inefficient</h3>
+<h2>Efficiently being inefficient</h2>
 
 Our drive for ultimate efficiency in buying military systems (procurement) has made us our own worst enemy. These acquisition and procurement “silos” of excellence are virtually impenetrable by new ideas and requirements. Even in the rare moments of crisis and need, when they do show some flexibility, their reaction is often so slow and cumbersome that by the time the solutions reach the field, the problem they intended to solve has changed so dramatically the solutions are useless.
 
 The incentives for acquiring and deploying innovation in the DOD/IC with speed and urgency are not currently aligned with the government acquisition, budgeting, and requirements processes, all of which have remained unchanged for decades or even centuries.
 
-<h3>The Offset Dilemma – technology is the not a silver bullet</h3>
+<h2>The Offset Dilemma – technology is the not a silver bullet</h2>
 
 Today, many in the DoD/IC are searching for a magic technology bullet – the next <a href="https://en.wikipedia.org/wiki/Offset_strategy">Offset Strategy</a> – convinced that if they could only get close to Silicon Valley, they will find the right technology advantage.
 
@@ -64,7 +64,7 @@ The solution requires new ways to think about, organize, build and deploy nation
 
 Stanford’s new <a href="http://hacking4defense.stanford.edu/">Hacking for Defense</a> class is a part of the solution.
 
-<h3>Hacking for Defense (H4D) @ Stanford</h3>
+<h2>Hacking for Defense (H4D) @ Stanford</h2>
 
 In <a href="http://hacking4defense.stanford.edu/">Hacking for Defense</a>, a new class at Stanford’s School Engineering this spring, students will learn about the nation’s emerging threats and security challenges while working with innovators inside the DoD and IC. The class teaches students entrepreneurship while they engage in what amounts to national public service.
 

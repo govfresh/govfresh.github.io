@@ -26,7 +26,7 @@ Jan. 22, 5:30-7:30 p.m.
 Jan. 23, 5:30-8:30 p.m.
 <a href="http://civicmeetvan_jan13.eventbrite.ca/">Register</a> (waiting list)
 
-<h3>Get involved</h3>
+<h2>Get involved</h2>
 
 <ul>
 	<li><a href="http://twitter.com/civicmeet">Follow @CivicMeet</a> on Twitter</li>

@@ -12,19 +12,19 @@ Meet Leland Yee.
 
 <hr />
 
-<h3>Committed to the Open Government Pledge for San Francisco?</h3>
+<h2>Committed to the Open Government Pledge for San Francisco?</h2>
 
 Yes. 
 
-<h3>Open government statement</h3>
+<h2>Open government statement</h2>
 
 <blockquote>"Dubbed “Senator Sunshine” by California Aware, Senator Yee is a staunch advocate for government transparency. His legislation includes; the Higher Education Accountability Act , whistleblower and student speech protections; requirements for UC and CSU auxiliaries/foundations to adhere to the public records act; open court filings, and strengthening of the Brown Act. He has been awarded the Freedom of Information Award from the California Newspaper Publishers Association, Beacon Award by the First Amendment Coalition, Freedom of Information Award by the Northern California Society of Professional Journalists, Sunshine Award by the San Diego Society of Professional Journalists."</blockquote>
 
-<h3>GovFreshTV interview</h3>
+<h2>GovFreshTV interview</h2>
 
 http://www.youtube.com/watch?v=AWC0uoX_2bc
 
-<h3>Connect with Yee</h3>
+<h2>Connect with Yee</h2>
 
 <ul>
 	<li><a href="http://www.lelandyee.com/">Leland Yee website</a></li>

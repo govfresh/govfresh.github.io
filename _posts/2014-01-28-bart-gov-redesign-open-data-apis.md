@@ -12,11 +12,11 @@ Bay Area Rapid Transit Web Services Manager Timothy Moore discusses the recent u
 
 <!--more-->
 
-<h3>Listen</h3>
+<h2>Listen</h2>
 
 http://govfresh.com/wp-content/uploads/2014/01/BART.gov.mp3
 
-<h3>Show links</h3>
+<h2>Show links</h2>
 
 <ul>
 	<li><a href="http://www.bart.gov/">BART.gov</a></li>

@@ -49,7 +49,7 @@ I wanted to also step back again and look at Clever, and think about their pivot
 
 As far as I know, both Clever and LearnSprout are adjusting to find the sweet spot in what they do, but I keep them on the list because of what they did when I was originally introduced to their services. I think we can safely say that there will be no shortage of startups to come, following in Clever and LearnSprout's footsteps, unaware of their predecessors, and the challenge they face when aggregate data across school districts.
 
-<h3>Healthcare data</h3>
+<h2>Healthcare data</h2>
 
 After taking another look at Clever, I also took another walkthrough at the Eligible API, and spent time looking for similar data driven APIs in the healthcare space. I think that Eligible is a shining example of what this particular VC was looking for, and a good model for startups looking to not just build a company and API around public data, but do it in a way that you can make a significant impact on an industry.
 
@@ -61,7 +61,7 @@ After taking another look at Clever, I also took another walkthrough at the Elig
 
 I know there are more healthcare data platforms out there, but these are a handful of ones that have APIs that I track. Healthcare is one of those heavily regulated industries where there is huge opportunity to aggregate data from multiple public and private sectors sources and build an API-driven business from.
 
-<h3>Energy data</h3>
+<h2>Energy data</h2>
 
 After healthcare, my mind immediately moved into the world of energy data, because there is a task on my task list to study open data licensing as part of a conversation I’m having with Genability. I think what this latest wave of energy API providers, and the work they do with the data of individual customers, but also wider power companies, and state and federal data, is very interesting.
 
@@ -74,7 +74,7 @@ After healthcare, my mind immediately moved into the world of energy data, becau
 
 When I was in Maryland this last May, moderating a panel with folks from the Department of Energy, the conversation came up around the value of the Department of Energy data, to the private sector. I’d say that the Department of Energy data is in the top five agencies when it comes to viability for use in the private sector and making a significant economic impact.
 
-<h3>Libraries</h3>
+<h2>Libraries</h2>
 
 Pushing the boundaries of this definition again, I stumbled onto the concept of launching APIs for libraries, built around public or private collections. While not an exact match to other APIs is this story, I think what DPLA is doing, reflects what we are talking about, and about building a platform around public and private datasets (collections in this case).
 
@@ -86,7 +86,7 @@ Pushing the boundaries of this definition again, I stumbled onto the concept of 
 
 Just like government agencies, public and private institutions possess an amazing amount of data, content and media that is not readily available online and provides a pretty significant opportunity to build API driven startups and organizations around these collections.
 
-<h3>Scientific data</h3>
+<h2>Scientific data</h2>
 
 There is a wealth of valuable scientific data being made available via public APIs, from various organizations, and institutions. I’m not sure where these groups are gathering their data from, but I’m sure there is a lot of public funding and sources included in some of the APIs I track.
 
@@ -97,7 +97,7 @@ There is a wealth of valuable scientific data being made available via public AP
 
 These are just two of the numerous scientific data APIs I keep an eye on, and I agree that this is a little out of bounds of exactly for what we are looking for, however, I think that the opportunity for designing, deploying and managing high-performing, high-value APIs from publicly and privately-owned scientific data is pretty huge.
 
-<h3>Government data</h3>
+<h2>Government data</h2>
 
 As I look at these energy, and scientific APIs across my monitoring system, I’m presented with other government APIs that are consumer focused and often have the look and feel of a private sector startup, while also having a significant impact on private sector industries.
 
@@ -109,7 +109,7 @@ As I look at these energy, and scientific APIs across my monitoring system, I’
 
 While all of these APIs are clearly .gov initiatives, they provide clear value to consumers, and I think there is opportunity for startups to play around in offering complimentary, or even competing services with these government-generated, industry-focused open data--going further than these platforms do.
 
-<h3>Quasi-government data</h3>
+<h2>Quasi-government data</h2>
 
 Alongside those very consumer, industry oriented government efforts, I can’t help but look at the quasi-government APIs I’m familiar with that are providing similar data-driven APIs to the government ones above.
 
@@ -120,20 +120,20 @@ Alongside those very consumer, industry oriented government efforts, I can’t h
 
 While these may not be models for startups, I think they provide potential ideas that private sector non-profit groups can take action on. Providing mortgage, energy, environmental, or even healthcare services, developed around public and private sector data, will continue to grow as a viable business model for startups and organizations in coming years.
 
-<h3>Watchers of government data</h3>
+<h2>Watchers of government data</h2>
 
 Adding another layer to government data, I have to include the organizations that keep an eye on government, a segment of organizations that have evolved around building operational models for aggregating, generating meaning from, then republishing data that helps us understand how government is working (or not working).
 
 <ul>
 	<li><a href="http://community.openspending.org/help/api/">Open Spending
-</h3></a></li>
+</h2></a></li>
 	<li><a href="http://bit.ly/1odFQhG">Sunlight Foundation</a></li>
 	<li><a href="http://www.opencongress.org/api">Open Congress</a></li>
 </ul>
 
 These are all nonprofit organizations doing this work, but when it comes to journalism, politics, and other areas, there are some viable services that can be offered surrounding, and on top of the valuable open data being liberated, generated and published by the watchers of our government.
 
-<h3>School data again</h3>
+<h2>School data again</h2>
 
 One interesting model for building a business around government data is with Great School. There are some high-value datasets available at the Department of Education as a well as Census Bureau, and using these sources have presented a common model for building a company around public data:
 
@@ -143,7 +143,7 @@ One interesting model for building a business around government data is with Gre
 
 I’m not exactly a fan of the Great Schools, but I think it is worthy of noting. I’ve talked with them, and they don’t really have as open of a business model and platform as I would like to see. I feel it is important to “pay it forward” when building a for-profit company around public data. I don’t have a problem with building businesses and generating revenue around public data, but if you don’t contribute to it being more accessible than you found it, I have a problem.
 
-<h3>News</h3>
+<h2>News</h2>
 
 After spending time looking through the APIs I monitor, I remembered the use of public data by leading news sources. These papers are using data from federal, state and city data sources, and serving them via APIs, right alongside the news.
 
@@ -156,7 +156,7 @@ After spending time looking through the APIs I monitor, I remembered the use of 
 
 These news sources don’t make money off the APIs themselves. Like software-as-a-service providers, they provide value-add to their core business. Census surveys, congressional voting, economic numbers, and other public data is extremely relevant to the everyday news that impacts us.
 
-<h3>Been doing this for a while</h3>
+<h2>Been doing this for a while</h2>
 
 When we talk about building businesses around publicly available data, there are some companies who have been doing this a while. The concept really isn’t that new, so I think it is important to bring these legacy providers into the conversation.
 
@@ -169,7 +169,7 @@ When we talk about building businesses around publicly available data, there are
 
 Most of these data providers have been doing it for over a decade. They all get the API game and offer a wide range of API services for developers, providing access to data that is taken directly from, derived or enhanced from public sources. When it comes to building a business around public data, I don’t think these four have the exact model I’m looking for, but there are many lessons of how to do it right, and wrong.
 
-<h3>Weather is age-old model</h3>
+<h2>Weather is age-old model</h2>
 
 When you think about it, one of the original areas we built services around government data is weather. Weather data is a common reference you will experience when you hear any official talk about the potential of government data. There are numerous weather API services available that are doing very well when it comes to digesting public data and making it relevant to developers.
 
@@ -181,7 +181,7 @@ When you think about it, one of the original areas we built services around gove
 
 Weather is the most relevant API resource I know of in the space. Weather impacts everyone, making it a resource all web and mobile applications will need. With the growing concern around climate change, this model for using public data, and generating valuable APIs will only grow more important.
 
-<h3>Time zone data</h3>
+<h2>Time zone data</h2>
 
 Right there behind weather, I would say that time and data information is something that impacts everyone. Time shapes our world and government sets the tone of the conversation when it comes to date and time data, something that is driving many API-driven business models.
 
@@ -192,7 +192,7 @@ Right there behind weather, I would say that time and data information is someth
 
 What I like about time and date APIs is that they provide an essential ingredient in all application development. It is an example of how government can generate and guide data sources, while allowing the private sector to help manage vital services around this data, that developers will depend on for building apps.
 
-<h3>Currency conversion</h3>
+<h2>Currency conversion</h2>
 
 Along with time zone data, currency conversion is a simple, valuable, API driven service that is needed across our economy. You have to know what time it is in different time zones, and know what the conversion rate between different currencies to do business in the global API economy.
 
@@ -203,7 +203,7 @@ Along with time zone data, currency conversion is a simple, valuable, API driven
 
 In our increasingly global, online world, currency conversion is only going to grow more important. Workforces will be spread across the globe, and paying employees, buying goods and services will increasingly span the globe, requiring seamless currency conversion in all applications.
 
-<h3>Transit data</h3>
+<h2>Transit data</h2>
 
 Another important area of APIs, that are increasingly impacting our everyday lives, are transit APIs, providing real-time bus, train, subway and other public transit data to developers.
 
@@ -216,7 +216,7 @@ Another important area of APIs, that are increasingly impacting our everyday liv
 
 Transit data will always be a tug of war between the public and private sector. Some data will be generated in each sphere, with some projects incentivized by the government, where the private sector is unwilling to go. Establishing clear models for public and private sector partnerships around transit data will be critical to society functioning.
 
-<h3>Real estate</h3>
+<h2>Real estate</h2>
 
 While I won’t be covering every example of building a business around public data in this story, I would be remiss if I didn’t talk about the real estate industry, one of the oldest businesses built on public data and facts.
 
@@ -231,7 +231,7 @@ That is as far as I’m going to go in exploring API driven businesses built on 
 
 This list of businesses came out of my API monitoring system, so is somewhat limited in its focus, requiring the company who is building on top of public data to also have an API, which creates quite a blind spot for this research. However, this is a blind spot I'm willing to live in, because I think my view represents the good in the space, and where we should be headed.
 
-<h3>Open Data 500</h3>
+<h2>Open Data 500</h2>
 
 For the next edition of this story, I’d like to look through the 500 companies listed in the <a href="http://www.opendata500.com/list/">Open Data 500 project</a>. I like the focus of the project from <a href="http://thegovlab.org/">GovLab</a> out of New York University.
 

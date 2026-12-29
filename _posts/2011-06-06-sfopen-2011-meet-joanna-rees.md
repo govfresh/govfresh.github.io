@@ -12,19 +12,19 @@ Meet Joanna Rees.
 
 <hr />
 
-<h3>Committed to the Open Government Pledge for San Francisco?</h3>
+<h2>Committed to the Open Government Pledge for San Francisco?</h2>
 
 Yes. 
 
-<h3>Open government statement</h3>
+<h2>Open government statement</h2>
 
 <blockquote>"An effective government must clearly communicate its goals and actions. I support an open and transparent government that gives people with good ideas the tools they need to actively participate in the dialogue and move our city forward. I will create an environment at City Hall that requires transparency and encourages innovation and new ideas."</blockquote>
 
-<h3>GovFreshTV interview</h3>
+<h2>GovFreshTV interview</h2>
 
 
 
-<h3>Connect with Rees</h3>
+<h2>Connect with Rees</h2>
 
 <ul>
 	<li><a href="http://www.joinjoanna.com/">Joanna Rees website</a></li>

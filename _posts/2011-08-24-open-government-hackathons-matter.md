@@ -34,7 +34,7 @@ The constant lament I hear is that civic hackathons don’t work (or don’t wor
 
 I have <a href="http://www.voiceingov.org/blog/?p=1850">for some time tried to dispel the notion that this is the only measure</a> (or even one of the most important) of a civic hackathon’s success. And in this post, I will try again.
 
-<h3>I &lt;3 Hackathons</h3>
+<h2>I &lt;3 Hackathons</h2>
 
 I’ve got a thing for civic hackathons.
 
@@ -56,7 +56,7 @@ It’s also a mistake to try and improve hackathons by focusing exclusively on s
 
 Whether we’re judging past success of civic hackathons or trying to improve future performance, it’s time to get beyond the apps.
 
-<h3>You Get What You Plan For</h3>
+<h2>You Get What You Plan For</h2>
 
 I’m by no means suggesting that striving for long-term adoption of apps generated at civic hackathons is a trivial or unimportant thing. Far from it.
 

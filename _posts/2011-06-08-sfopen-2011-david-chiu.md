@@ -12,19 +12,19 @@ Meet David Chiu.
 
 <hr />
 
-<h3>Committed to the Open Government Pledge for San Francisco?</h3>
+<h2>Committed to the Open Government Pledge for San Francisco?</h2>
 
 Yes. 
 
-<h3>Open government statement</h3>
+<h2>Open government statement</h2>
 
 <blockquote>"For open government to mature, San Francisco needs a mayor who speaks the language of the tech community and believes deeply that technology can engage a sometimes disconnected public – and make government work better in lean budget times. As the former founder of a small technology company, I am uniquely suited to be a mayor who makes San Francisco the undisputed leader on open government."</blockquote>
 
-<h3>GovFreshTV interview</h3>
+<h2>GovFreshTV interview</h2>
 
 http://www.youtube.com/watch?v=3wNDxVfQpt8
 
-<h3>Connect with Chiu</h3>
+<h2>Connect with Chiu</h2>
 
 <ul>
 	<li><a href="http://www.davidchiuformayor.com/">David Chiu website</a></li>

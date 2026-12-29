@@ -16,13 +16,13 @@ The second CityCamp San Francisco was hosted at the city's Office of Technology,
 
 Here are two examples: 
 
-<h4><a href="http://sffireapp.org/">SF  Fire App</a></h4>
+<h2><a href="http://sffireapp.org/">SF  Fire App</a></h2>
 
 This is perhaps the best example of how people can help people. The app allows CPR-trained volunteers to get smartphone notifications of cardiac arrest patients who may be near them.
 
 Developers used CityCampSF to work together and create another app to map Automated  External Defibrillator (AED) locations. This technology is critical  to help save lives, San Francisco City Attorney (and mayoral candidate)  Dennis Herrera said, and that information was not readily known before. 
 
-<h4>Real World Sim City</h4>
+<h2>Real World Sim City</h2>
 
 One of the  things I tweeted during the Real World Sim City presentation was "It's amazing what can be crowdsourced -- learning about billboards, gov't  apps, even a Robocop statue in Michigan!" For some reason a spam account  picked up on that and commented, "I'd buy that for a dollar!" which  unknowingly played right into the ethos of the project. One of the ideas <a href="http://makeloveland.com/">Loveland  Technologies</a> Creative Director Jerry Paffendorf talked about was 'Inchvesting,' or paying a dollar per inch for vacant lots in downtown Detroit. Sure,  you can't do a lot with an inch, he said, but it gets people involved  and invested in their neighborhoods, and good things come from that. You've probably heard of another venture Paffendorf had a hand in –  the 10-foot bronze statue of Robocop enough people thought was a good idea that they donated $50,000 to make it happen on <a href="http://www.kickstarter.com/">Kickstarter</a>.
 
@@ -34,7 +34,7 @@ There were so many excellent panels and so little time. There were people coding
 
 To learn more about check out <a href="http://search.twitter.com/search?q=citycampsf">#citycampsf</a> on Twitter and the <a href="http://www.flickr.com/groups/1742953@N22/">CityCampSF Flickr group</a>. 
 
-<h3>Videos</h3>
+<h2>Videos</h2>
 
 CityCampSF founder, NationBuilder Chief Organizer and Gov 2.0 Host Adriel Hampton on CityCampSF:
 

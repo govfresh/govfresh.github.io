@@ -10,15 +10,15 @@ author: GovFresh
 
 
 
-<h3>What</h3>
+<h2>What</h2>
 
 <a href="http://www.smartprocure.us">SmartProcure</a>
 
-<h3>Give us the 140-character elevator pitch.</h3>
+<h2>Give us the 140-character elevator pitch.</h2>
 
 SmartProcure is a government purchasing database that helps agencies improve purchasing decisions and vendors win more government business.
 
-<h3>What problem does SmartProcure solve for government?</h3>
+<h2>What problem does SmartProcure solve for government?</h2>
 
 There are more than 89,000 government agencies across the United State, and virtually all of them have no access to the data they need for making the best purchasing decisions. The vast majority of them have their own individualized systems to store purchasing data and are, due to data silos, disconnected from other government agencies. The end result of these data silos is that a majority of government purchases are made at a higher price than the best available rate. 
 
@@ -28,11 +28,11 @@ Furthermore, contractors who sell to the government lack the same data as the go
 
 SmartProcure solves this disconnect with a database of government purchasing history. Now, empowered by a searchable database of purchasing information from across the nation, government agencies are able to consistently get the best value. They can use the information to instantly see all data for every purchase of any product, identify who sells that product, and find the best pricing. Government contractors can use SmartProcure’s database to locate all government agencies that buy what they sell, as well as the ability to see what their competitors are doing. 
 
-<h3>What’s the story behind starting SmartProcure?</h3>
+<h2>What’s the story behind starting SmartProcure?</h2>
 
 SmartProcure was founded by Jeff Rubenstein. Jeff has been active in government procurement and public safety for more than 20 years. Two years ago, he had an epiphany when he noticed that two agencies in the same city bought the same item at vastly different prices. He knew that this problem could be solved with a proper database, but no such database existed. In 2011, SmartProcure was launched, and since then thousands of government agencies and contractors have joined us.
 
-<h3>What are its key features?</h3>
+<h2>What are its key features?</h2>
 
 SmartProcure’s data system is built upon a growing dataset of more than 64 million purchase orders at the local, state and federal level; this number is at the time of writing and grows each month. Each purchase order is fully indexed, including vendor data, agency contacts, line item descriptions, quantities and pricing.
 
@@ -40,11 +40,11 @@ Users can search by product, service, line item description, quantities, vendor,
 
 In short, you can think of SmartProcure as the Google of government purchasing data.
 
-<h3>What are the costs, pricing plans?</h3>
+<h2>What are the costs, pricing plans?</h2>
 
 SmartProcure is free to any government agency that shares their purchasing data. Government contractors pay an annual subscription for access to the data.
 
-<h3>How can those interested connect with you?</h3>
+<h2>How can those interested connect with you?</h2>
 
 <ul>
 	<li>Website: <a href="http://www.smartprocure.us">www.smartprocure.us</a></li>
@@ -53,7 +53,7 @@ SmartProcure is free to any government agency that shares their purchasing data.
 	<li>Phone: (954) 420-9900</li>
 </ul>
 
-<h3>Videos</h3>
+<h2>Videos</h2>
 
 https://www.youtube.com/watch?v=M_50DNL6xDM
 

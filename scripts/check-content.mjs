@@ -13,6 +13,8 @@
 // Warns:
 //   link-text     a bare URL as link text; two links with the same text
 //                 going to different places on one page
+//   section-headings  more than 300 words with no heading (2.4.10); pages
+//                 only, not includes or layouts
 //
 // Run: node scripts/check-content.mjs [file or folder ...]   (default: .)
 // Folders are walked for .md, .markdown, .html, .njk, .liquid and .js files,
@@ -26,6 +28,8 @@ const SCRIPT_EXTS = new Set(['.js', '.mjs']);
 const SKIP_DIRS = new Set([
   'node_modules', '_site', '.git', '.jekyll-cache', '.sass-cache', 'ramp-check-report',
   'vendor', 'gf-ui', 'leaflet', 'chartjs', 'lite-yt-embed', 'docs', 'plans', 'tests', '.github',
+  // Build tooling, not pages (these checks themselves live here).
+  'scripts',
 ]);
 // Minified, generated and third-party files are someone else's code
 // (govfresh.github.io's Plyr audio player has its download button, the only
@@ -171,6 +175,36 @@ function checkMetaRefresh(content, report) {
   }
 }
 
+// A long run of text with no heading is hard to scan (WCAG 2.4.10). Warn
+// once per run of more than SECTION_WORD_LIMIT words between headings.
+const SECTION_WORD_LIMIT = 300;
+const isPartial = (file) => /(^|[\\/])_?(includes|layouts)[\\/]/.test(file);
+
+function checkSectionLength(markup, isMarkdown, report) {
+  const lines = markup.split('\n');
+  let start = 0;
+  if (lines[0]?.trim() === '---') {
+    const close = lines.findIndex((l, i) => i > 0 && l.trim() === '---');
+    start = close + 1;
+  }
+  let words = 0;
+  let sectionStart = start + 1;
+  let reported = false;
+  for (let i = start; i < lines.length; i++) {
+    const raw = lines[i];
+    if (/<h[1-6]\b/i.test(raw) || (isMarkdown && /^#{1,6}\s/.test(raw))) {
+      words = 0; sectionStart = i + 1; reported = false;
+      continue;
+    }
+    const plain = stripTags(raw.replace(/\{\{[\s\S]*?\}\}/g, ' '));
+    words += plain.split(/\s+/).filter((w) => /[A-Za-z]/.test(w)).length;
+    if (words > SECTION_WORD_LIMIT && !reported) {
+      reported = true;
+      report(sectionStart, 'warn', 'section-headings', `More than ${SECTION_WORD_LIMIT} words with no heading from here; break the text up with headings (WCAG 2.4.10)`);
+    }
+  }
+}
+
 export function lintFile(file) {
   const ext = path.extname(file).toLowerCase();
   const raw = readFileSync(file, 'utf8');
@@ -204,6 +238,7 @@ export function lintFile(file) {
   const links = extractLinks(markup, isMarkdown);
   checkLinkText(links, report);
   checkDuplicateLinkText(links, report);
+  if (!isPartial(file)) checkSectionLength(markup.replace(/<(style|pre)\b[\s\S]*?<\/\1>/gi, keepLines), isMarkdown, report);
   return violations;
 }
 

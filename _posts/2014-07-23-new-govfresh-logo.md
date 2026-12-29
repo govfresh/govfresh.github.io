@@ -10,11 +10,11 @@ Just an update that we've made slight modifications to the GovFresh logo.
 
 For those who pay attention to these things, the new font is bold italics <a href="http://font.ubuntu.com/">Ubuntu</a>.
 
-<h3>Logo</h3>
+<h2>Logo</h2>
 
 
 
-<h3>Avatar</h3>
+<h2>Avatar</h2>
 
 
 

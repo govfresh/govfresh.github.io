@@ -38,7 +38,7 @@ Thanks again to everyone who supported and was excited about SFOpen from the beg
 
 I'm proud of San Francisco and its open government community, and I'm hopeful this may be the beginning of a new conversation in politics, not just here, but everywhere.
 
-<h3>Press</h3>
+<h2>Press</h2>
 
 <ul>
 	<li>SFist: <a href="http://sfist.com/2011/06/17/sfist_attends_last_nights_sf_mayora.php">SFist Attends: Last Night's SF Mayoral Open Government Forum</a></li>
@@ -52,19 +52,19 @@ I'm proud of San Francisco and its open government community, and I'm hopeful th
 	<li>TechPresident: <a href="http://techpresident.com/short-post/san-francisco-open-government-becomes-campaign-issue">In San Francisco, Open Government Becomes a Campaign Issue</a></li>
 </ul>
 
-<h3>Gov 2.0 Radio</h3>
+<h2>Gov 2.0 Radio</h2>
 
 Post-SFOpen interview I did with Adriel Hampton and Allison Hornery:
 
 [audio:http://www.blogtalkradio.com/gov20/2011/06/20/civic-technology-issues-explode-onto-the-sf-scene]
 
-<h3>Video</h3>
+<h2>Video</h2>
 
 Recorded livestream:
 
 
 
-<h3>Elsewhere</h3>
+<h2>Elsewhere</h2>
 
 <ul>
 	<li><a href="http://www.flickr.com/groups/sfopen2011/pool/">SFOpen 2011 Flickr pool</a></li>

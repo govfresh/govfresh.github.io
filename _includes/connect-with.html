@@ -24,7 +24,7 @@
             href="{{ page.website }}"
             aria-label="{{ page.title }} website"
             class="icon-link">
-            <i class="{{ site.data.connect.website }} {{ site.data.connect.sm }}"></i>
+            <i class="{{ site.data.connect.website }} {{ site.data.connect.sm }}" aria-hidden="true"></i>
           </a>
         {% endif %}
         {% if page.email %}
@@ -32,7 +32,7 @@
             href="mailto:{{ page.email }}"
             aria-label="Email"
             class="icon-link">
-            <i class="{{ site.data.connect.email }} {{ site.data.connect.sm }}"></i>
+            <i class="{{ site.data.connect.email }} {{ site.data.connect.sm }}" aria-hidden="true"></i>
           </a>
         {% endif %}
         {% if page.bluesky %}
@@ -40,7 +40,7 @@
             href="{{ page.bluesky }}"
             aria-label="Bluesky"
             class="icon-link">
-            <i class="{{ site.data.connect.bluesky }} {{ site.data.connect.sm }}"></i>
+            <i class="{{ site.data.connect.bluesky }} {{ site.data.connect.sm }}" aria-hidden="true"></i>
           </a>
         {% endif %}
         {% if page.mastodon %}
@@ -49,7 +49,7 @@
             rel="me"
             aria-label="Mastodon"
             class="icon-link">
-            <i class="{{ site.data.connect.mastodon }} {{ site.data.connect.sm }}"></i>
+            <i class="{{ site.data.connect.mastodon }} {{ site.data.connect.sm }}" aria-hidden="true"></i>
           </a>
         {% endif %}
         {% if page.linkedin %}
@@ -57,7 +57,7 @@
             href="{{ page.linkedin }}"
             aria-label="LinkedIn"
             class="icon-link">
-            <i class="{{ site.data.connect.linkedin }} {{ site.data.connect.sm }}"></i>
+            <i class="{{ site.data.connect.linkedin }} {{ site.data.connect.sm }}" aria-hidden="true"></i>
           </a>
         {% endif %}
       </div>

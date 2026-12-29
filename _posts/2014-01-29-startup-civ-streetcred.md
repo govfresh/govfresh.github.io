@@ -10,23 +10,23 @@ author: GovFresh
 
 <em>'Startup.civ' is a regular GovFresh feature highlighting the <a href="http://govfresh.com/category/topics/startups/">startups</a> powering the civic movement.</em>
 
-<h3>What</h3>
+<h2>What</h2>
 
 <a href="http://streetcredsoftware.com/">StreetCred Software, Inc.</a>
 
-<h3>Give us the 140-character elevator pitch.</h3>
+<h2>Give us the 140-character elevator pitch.</h2>
 
 StreetCred helps law enforcement agencies locate fugitives, get them out of the community, and bring the officers home safely each day.
 
 <!--more-->
 
-<h3>What problem does StreetCred solve for government?</h3>
+<h2>What problem does StreetCred solve for government?</h2>
 
 StreetCred provides synthesis of the data that drives the criminal justice system, but which has until now remained in silos. This includes court records such as arrest warrants, police records like history of violent activity, and public and open source records to help law enforcement officers execute court orders and gain compliance. By bringing all this data together StreetCred gives officers unprecedented situational awareness, and removing the need for officers to spend hours at their desk manually compiling briefs on fugitives. It also provides the community with unprecedented transparency into how officers do their work, specifically providing information on how officers find and prioritize fugitives. 
 
 The result is tripled efficiency, sparing officers from tasks better done by research librarians and getting them back on the streets and making contact with criminals. StreetCred customers had reduced by 66% the number of days between the issuance of a warrant and the capture of a fugitive, and it offers agencies a measurable return on investment, by articulating in dollars and cents some of the most important and previously inarticulable metrics of success for law enforcement agencies and courts.
 
-<h3>What’s the story behind starting StreetCred?</h3>
+<h2>What’s the story behind starting StreetCred?</h2>
 
 David Henderson is a police officer who was serving as a city warrant officer and as a member of an elite federal task force charged with locating and capturing dangerous fugitives. He had long envisioned using technology to remove inefficient manual processes from these tasks. Nick Selby is a technology industry veteran who was seeking ways to apply rapid technological advancement to the field of local law enforcement.
 
@@ -38,15 +38,15 @@ Selby and Henderson's passion for service has resulted in a company policy to re
 
 Both continue to serve as sworn officers at an agency in the Dallas-Fort Worth area.
 
-<h3>What are its key features?</h3>
+<h2>What are its key features?</h2>
 
 StreetCred aggregates data that has never before been aggregated, removes proprietary formatting, code and storage considerations to create a clean, normalized and industry-standard formatted corpus of all an agency's data relevant to certain areas including fugitive management. Essentially, StreetCred aggregates, cleans and normalizes, then analyzes and prioritizes data to allow court and law enforcement officers easier access to data that is easier to understand. It removes obstacles to efficiency, automates manual processes and provides easy visualization of law enforcement data challenges. Its dashboard provides stunning clarity into metrics that form the core of public service and law enforcement, letting administrators and supervisors understand and better manage their resources, and allowing the community to ask previously unanswerable questions about how the police prioritize caseloads and spend their time (and taxpayers' money) each day.
 
-<h3>What are the costs, pricing plans?</h3>
+<h2>What are the costs, pricing plans?</h2>
 
 StreetCred is sold as an enterprise software product, with prices based on the number of patrol officers in an agency and no per-seat license fees. It works on a standard web browser, so there are no software fees or installation costs. It is provided as a secure managed service, and criminal data never leaves the CJIS environment.
 
-<h3>How can those interested connect with you?</h3>
+<h2>How can those interested connect with you?</h2>
 
 <ul>
 	<li>Website: <a href="http://streetcredsoftware.com/">streetcredsoftware.com</a></li>
@@ -55,7 +55,7 @@ StreetCred is sold as an enterprise software product, with prices based on the n
 	<li>Email: cody.durham [at] streetcredsoftware [dot] com</li>
 </ul>
 
-<h3>Watch</h3>
+<h2>Watch</h2>
 
 http://www.youtube.com/watch?v=cHTyUz86fMY
 

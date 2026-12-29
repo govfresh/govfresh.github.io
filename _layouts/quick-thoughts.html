@@ -22,7 +22,7 @@ layout: quick-thoughts
           </div>
           <div class="post post-dm-quick-thoughts">
             <div>
-              {% include anchor_headings.html html=content anchorBody="<i class='fa-solid fa-link'></i>" anchorClass="heading-hashtag" %}
+              {% include anchor_headings.html html=content anchorBody="<i class='fa-solid fa-link' aria-hidden='true'></i>" anchorClass="heading-hashtag" anchorAttrs='aria-label="Link to %heading%"' %}
             </div>
           </div>
           {% include bio.html %}

@@ -8,18 +8,18 @@ author: GovFresh
 
 <a href="http://www.raiseyourvoice.us">Raise Your Voice</a> founder Dan Busse shares how his new civic venture wants to change the way citizens and legislators engage with one another.
 
-<h3>Give us the 140-character elevator pitch.</h3>
+<h2>Give us the 140-character elevator pitch.</h2>
 We are a tool, placed in online news and blogs, that promotes open dialogue between citizens and legislators in response to current issues.
 
-<h3>What problem does Raise Your Voice solve for government?</h3>
+<h2>What problem does Raise Your Voice solve for government?</h2>
 
 By enabling average people to quickly and easily voice their opinions to their elected officials - from the news, when they're most inspired - officials get a larger sampling and a better, unfiltered understanding of how their constituents feel.
 
-<h3>What’s the story behind starting Raise Your Voice?</h3>
+<h2>What’s the story behind starting Raise Your Voice?</h2>
 
 I conceived Raise Your Voice during the debates on health care reform. As an Emergency Physician, I grew increasingly frustrated watching the town hall meetings, well meaning attempts at open dialogue, were hijacked by special interests and degenerated into shouting matches. It became clear to me that there were too many layers - pundits, interest groups, and media, between people and their elected officials, so I designed Raise Your Voice to give the average citizen direct and easy access. I placed it in online news, because that's where people are most inspired to act. We got some small funding and launched in November 2011.
 
-<h3>What are its key features?</h3>
+<h2>What are its key features?</h2>
 
 Our main attribute is that, in being placed in online news and blogs, we make ourselves available when people are the most inspired about current issues (who hasn't yelled at the news?).
 
@@ -33,11 +33,11 @@ Other key features include:
 	<li>we have a multitude of features we are working on to make interaction easier; all aimed at opening up government.</li>
 </ul>
 
-<h3>What are the costs, pricing plans?</h3>
+<h2>What are the costs, pricing plans?</h2>
 
 We are free.
 
-<h3>How can those interested connect with you?</h3>
+<h2>How can those interested connect with you?</h2>
 
 <ul>
 	<li>Dan Busse, 303.330.3461</li>

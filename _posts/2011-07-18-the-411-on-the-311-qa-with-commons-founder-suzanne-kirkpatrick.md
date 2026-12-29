@@ -8,7 +8,7 @@ author: GovFresh
 
 We asked new 311 iPhone app <a href="http://govfresh.com/2011/06/new-mobile-app-commons-gets-creative-with-311/">Commons</a> co-founder Suzanne Kirkpatrick to share her thoughts on the new venture, 311 and trends in open government and Gov 2.0.
 
-<h3>What inspired you to create Commons?</h3>
+<h2>What inspired you to create Commons?</h2>
 
 Sometimes moving to a new place gives you a fresh perspective on routine activities.  When I moved to NYC two years ago, I was surprised to see so many opportunities for neighborhood improvements near my home and school, and I was fascinated by NYC’s highly utilized 311 citizen reporting system. It was clear to me that NYC citizens care about improving their city, and that our City government is committed to listening to its citizens.   
 
@@ -20,7 +20,7 @@ We have apps for citizen reporting of problems and complaints, like 311, SeeClic
 
 I’m a graduate student at ITP in NYU’s Tisch School of the Arts where I study interaction design, social software, and creative technology, a graduate researcher at the NYU Polytechnic Social Game Lab, spring intern at the NYC Mayor’s Office of Digital Coordination, and summer intern at Apple doing mobile user experience design, so I spend a lot of my time these days thinking about the intersection of these things. 
 
-<h3>Aren't there enough 311 apps out there? How is Commons different?</h3>
+<h2>Aren't there enough 311 apps out there? How is Commons different?</h2>
 
 We think Commons is one of the first in a new genre of “civic gaming”, a new approach to take citizen reporting social.  It’s a mobile, location-aware civic media app for urban communities that merges methods from traditional citizen reporting tools, with gaming mechanics and social voting. 
 
@@ -32,7 +32,7 @@ In our 3 playtests and on actual <a href="http://www.commonsthegame.com/?p=67">g
 
 I don’t think people need attractive game mechanics to want to get involved in community service or town hall meetings, or any other sort of activity. On the other hand, elements of fun and competitive play introduce opportunities for serendipitous social interactions and competing to do good, which I love.  Doing activities with a thematic approach, or mission-centered perspective, helps keep people focused on the objective while having fun and making each individual’s input count.  
 
-<h3>How do you hope to officially integrate Commons with municipality 311 centers?</h3>
+<h2>How do you hope to officially integrate Commons with municipality 311 centers?</h2>
 
 Commons is a social platform that leverages crowdsourcing and location-based reporting techniques to improve city services and standards of living.  This civic engagement game is a way to connect citizens through the places they share in common, and to enable the government to fix the right problems, faster.  Through Commons, local government can 1) receive accurate and timely information, 2) identify priority areas, 3) efficiently allocate resources, and, ultimately, 4) demonstrate accountability to its citizens. 
 
@@ -40,7 +40,7 @@ Our goal is to build the next version of Commons as a cross-platform app on iOS,
 
 It is our hope that the data gathered from Commons will be valuable to city governments and municipality 311 centers, whose mission it is to enable citizen-centric, collaborative government and to expand civic engagement through new digital tools and real-time information services.   
 
-<h3>What trends do you see occurring in open government / Gov 2.0 that you're most excited about?</h3>
+<h2>What trends do you see occurring in open government / Gov 2.0 that you're most excited about?</h2>
 
 Commons is definitely Gov 2.1+, combining the powers of serendipitous social interactions, mobile crowdsourcing, and game mechanics.   
 

@@ -16,7 +16,7 @@ At the recent <a href="http://bniajfi.org/baltimore_data_day">Baltimore Data Day
 
 Based on what I heard from Mr. Singleton and his staff, I think that significant questions about the open Baltimore initiative still remain, but I am now more convinced of the city’s commitment to open data and to the long-term success of the program.
 
-<h3>An outsider’s perspective</h3>
+<h2>An outsider’s perspective</h2>
 
 I don’t live in Baltimore so I sincerely hope that my perspective on the city’s open data program will be interpreted for what it is: a representative view of the many people who have friends or family there, who visit often, who care deeply about the state of the city, and who are interested in building civic apps for Baltimore.
 
@@ -28,7 +28,7 @@ I was encouraged by what I heard from Mr. Singleton and his staff last week at B
 
 Here is what I heard, and what I would suggest to Mr. Singleton and MOIT for making Open Baltimore a smashing long-term success.
 
-<h3>An Open discussion</h3>
+<h2>An Open discussion</h2>
 
 Baltimore Data Day provided an opportunity for myself and <a href="http://twitter.com/#%21/mikemakes">Mike Brenner</a> (a passionate advocate for open data in Baltimore and organizer of the <a href="http://weblogs.baltimoresun.com/news/technology/2011/02/civic_hack_day_in_baltimore_ki.html">Civic Hack Day</a>) to meet Rico Singleton in person.  I wanted to use this opportunity to discuss what I thought about Open Baltimore.
 
@@ -46,7 +46,7 @@ In the limited time that was available, I asked both Hudson and Mr. Singleton if
 
 Both thought it was a good idea and accepted the offer.  Mr. Singleton shook hands with myself and Mike Brenner on it before departing for another event.
 
-<h3>The Road ahead for Open Baltimore</h3>
+<h2>The Road ahead for Open Baltimore</h2>
 
 I’ve said this before and I truly believe it - the City of Baltimore’s open data program has some of the key ingredients needed for real long-terms success.
 

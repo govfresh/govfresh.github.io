@@ -18,7 +18,7 @@ The call center services approximately 10,000 calls from city employees.
 
 Reichental, always congenial, was excited about the progress that has been in the works for more than a year. The new office maximizes much of the floor plan without feeling overly-cramped and gives the formerly-staid space a clean, modern feel much like you find at any technology startup.
 
-<h3>Photos</h3>
+<h2>Photos</h2>
 
 
 

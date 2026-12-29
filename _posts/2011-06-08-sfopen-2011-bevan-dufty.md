@@ -12,19 +12,19 @@ Meet Bevan Dufty.
 
 <hr />
 
-<h3>Committed to the Open Government Pledge for San Francisco?</h3>
+<h2>Committed to the Open Government Pledge for San Francisco?</h2>
 
 Yes. 
 
-<h3>Open government statement</h3>
+<h2>Open government statement</h2>
 
 <blockquote>"More than ever, trust in government is built upon openness, transparency and accountability.  As Director of Neighborhood Services and Supervisor, I have honored that trust.  You have my pledge to be the most open, transparent and accessible mayor in our city’s history."</blockquote>
 
-<h3>GovFreshTV interview</h3>
+<h2>GovFreshTV interview</h2>
 
 http://www.youtube.com/watch?v=T0uwWqfi3QI
 
-<h3>Connect with Dufty</h3>
+<h2>Connect with Dufty</h2>
 
 <ul>
 	<li><a href="http://www.bevandufty.com/">Bevan Dufty website</a></li>
