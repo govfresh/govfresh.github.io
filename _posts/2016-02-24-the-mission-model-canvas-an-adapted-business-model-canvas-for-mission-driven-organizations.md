@@ -10,23 +10,23 @@ category:
 
 
 
-As we prepared for the new <a href="http://hacking4defense.stanford.edu/" target="_blank">Hacking for Defense</a> class at Stanford, we had to stop and ask ourselves: How do we use the <a href="http://www.businessmodelgeneration.com/canvas/bmc" target="_blank">Business Model Canvas</a> if the primary goal is not to earn money, but to fulfill a mission?
+As we prepared for the new <a href="http://hacking4defense.stanford.edu/">Hacking for Defense</a> class at Stanford, we had to stop and ask ourselves: How do we use the <a href="http://www.businessmodelgeneration.com/canvas/bmc">Business Model Canvas</a> if the primary goal is not to earn money, but to fulfill a mission?
 
 In other words, how can we adapt the Business Model Canvas when the metrics of success for an organization is not revenue?
 
-<a href="http://alexosterwalder.com/" target="_blank">Alexander Osterwalder</a> and I think we have the answer – the new Mission Model Canvas.
+<a href="http://alexosterwalder.com/">Alexander Osterwalder</a> and I think we have the answer – the new Mission Model Canvas.
 
 Here are our collective thoughts.
 
-<a href="https://hbr.org/2013/05/why-the-lean-start-up-changes-everything/ar/1" target="_blank">The Lean Startup</a> is the way most innovators build startups and innovate inside of existing companies.
+<a href="https://hbr.org/2013/05/why-the-lean-start-up-changes-everything/ar/1">The Lean Startup</a> is the way most innovators build startups and innovate inside of existing companies.
 
 As a formal method, the Lean Startup consists of three parts:
 <ul>
-	<li>The <a href="http://www.businessmodelgeneration.com/canvas/bmc" target="_blank">Business Model Canvas</a> – to frame hypotheses</li>
-	<li><a href="http://www.amazon.com/gp/product/0984999302/ref=as_li_tf_tl?ie=UTF8&amp;camp=1789&amp;creative=9325&amp;creativeASIN=0984999302&amp;linkCode=as2&amp;tag=wwwsteveblank-20" target="_blank">Customer Development</a> – to test those hypotheses in front of customers</li>
-	<li>Agile Engineering – <a href="http://steveblank.com/2015/05/06/build-measure-learn-throw-things-against-the-wall-and-see-if-they-work/" target="_blank">to build Minimum Viable Products to maximize learning</a></li>
+	<li>The <a href="http://www.businessmodelgeneration.com/canvas/bmc">Business Model Canvas</a> – to frame hypotheses</li>
+	<li><a href="http://www.amazon.com/gp/product/0984999302/ref=as_li_tf_tl?ie=UTF8&amp;camp=1789&amp;creative=9325&amp;creativeASIN=0984999302&amp;linkCode=as2&amp;tag=wwwsteveblank-20">Customer Development</a> – to test those hypotheses in front of customers</li>
+	<li>Agile Engineering – <a href="http://steveblank.com/2015/05/06/build-measure-learn-throw-things-against-the-wall-and-see-if-they-work/">to build Minimum Viable Products to maximize learning</a></li>
 </ul>
-The <a href="http://www.amazon.com/gp/product/0470876417?ie=UTF8&amp;tag=wwwsteveblank-20&amp;linkCode=as2&amp;camp=1789&amp;creative=9325&amp;creativeASIN=0470876417" target="_blank">Business Model Canvas</a> has been a great invention for everyone from startups to large companies. Unlike an org chart, which describes how a company executes to deliver known products to known customers, the Business Model Canvas illustrates the search for the unknowns that most new ventures face. The 9 boxes of the canvas let you visualize all the components needed to turn customer needs/problems into a profitable company.
+The <a href="http://www.amazon.com/gp/product/0470876417?ie=UTF8&amp;tag=wwwsteveblank-20&amp;linkCode=as2&amp;camp=1789&amp;creative=9325&amp;creativeASIN=0470876417">Business Model Canvas</a> has been a great invention for everyone from startups to large companies. Unlike an org chart, which describes how a company executes to deliver known products to known customers, the Business Model Canvas illustrates the search for the unknowns that most new ventures face. The 9 boxes of the canvas let you visualize all the components needed to turn customer needs/problems into a profitable company.
 <h2>From revenue streams to mission achievement</h2>
 The Business Model Canvas has served all of us well in thinking about building businesses – and therein lies the problem. In a business the aim is to earn more money than you spend. What if you’re a government or a military organization or part of the intelligence community? In these cases you don’t earn money, but you mobilize resources and a budget to solve a particular problem and create value for a set of beneficiaries (customers, support organizations, warfighters, Congress, the country, etc.).
 
@@ -43,7 +43,7 @@ We’re calling this alternative Mission Achievement. Later, in this post I’ll
 </ul>
 The rest of this blog post explains the how and why of these changes to the canvas.
 <h2>Customer segments change to beneficiaries</h2>
-At first glance, when developing a new technology for use in the defense and intelligence community, the customer appears obvious – it’s the ultimate war fighter. They will articulate pains in terms of size, weight, form fit, complexity and durability. But there are other key players involved.  Requirement writers and acquisition folks look at systems integration across the battlefield system, while contracting officers, yet another segment, will count <a href="http://www.merriam-webster.com/dictionary/bean%20counter" target="_blank">beans</a>, measure the degree of competition and assess the quality of market research involved. The support organizations need to worry about maintainability of code or hardware. Does legal need to sign off for cyber operations?  So yes, war fighters are one customer segment, but others need to be involved before the war fighter can ever see the product.
+At first glance, when developing a new technology for use in the defense and intelligence community, the customer appears obvious – it’s the ultimate war fighter. They will articulate pains in terms of size, weight, form fit, complexity and durability. But there are other key players involved.  Requirement writers and acquisition folks look at systems integration across the battlefield system, while contracting officers, yet another segment, will count <a href="http://www.merriam-webster.com/dictionary/bean%20counter">beans</a>, measure the degree of competition and assess the quality of market research involved. The support organizations need to worry about maintainability of code or hardware. Does legal need to sign off for cyber operations?  So yes, war fighters are one customer segment, but others need to be involved before the war fighter can ever see the product.
 
 So, the first insight is that in the defense and intelligence community mission models are always multi-sided markets with the goal of not just building a great demo but getting the product adopted and deployed.
 
@@ -65,7 +65,7 @@ For the Department of Defense or Intelligence organizations, we ask instead:
 <ul>
 	<li>“What will it take to deploy the product/service from our current Minimum Viable Product to widespread use among people who need it?” (What architecture components can they innovate on and what can’t they?)</li>
 	<li>“What constitutes a successful deployment? (number of users, units in the field, time to get it into the field, success in the field, etc.)”</li>
-	<li>“How do we turn a <a href="http://steveblank.com/2015/06/26/lean-innovation-management-making-corporate-innovation-work/" target="_blank">Horizon 3 innovation</a> into something <a href="http://steveblank.com/2015/08/21/innovation-50x-in-companies-and-government-agencies/" target="_blank">that gets adopted by a Horizon 1 organization</a>?”</li>
+	<li>“How do we turn a <a href="http://steveblank.com/2015/06/26/lean-innovation-management-making-corporate-innovation-work/">Horizon 3 innovation</a> into something <a href="http://steveblank.com/2015/08/21/innovation-50x-in-companies-and-government-agencies/">that gets adopted by a Horizon 1 organization</a>?”</li>
 </ul>
 <h2>Customer relationships changes to buy-in/support</h2>
 In an existing business, Customer Relationships is defined as establishing and maintaining a relationship to support existing customers. In a startup we redefined Customer Relationships to answer the question: How does a company get, keep and grow customers?

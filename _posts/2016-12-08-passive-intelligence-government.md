@@ -10,7 +10,7 @@ author: GovFresh
 
 Every government wants to use data to make better decisions. 
 
-This desire and need is being supporting both from within government and by a handful of interesting companies like <a href="https://smartprocure.us/" target="_blank">SmartProcure</a>, <a href="https://www.mark43.com/" target="_blank">Mark43</a> and <a href="http://govinvest.com/" target="_blank">GovInvest</a>. These companies provide data and platforms that make purchasing, public safety and pension decisions much more informed.
+This desire and need is being supporting both from within government and by a handful of interesting companies like <a href="https://smartprocure.us/">SmartProcure</a>, <a href="https://www.mark43.com/">Mark43</a> and <a href="http://govinvest.com/">GovInvest</a>. These companies provide data and platforms that make purchasing, public safety and pension decisions much more informed.
 
 The challenge for both companies and internal tool development is the same: changing user behaviors. Even with the very best products, changing behavior is really fucking hard. Raise your hand if you want another website or app to log into every day? Bueller? Bueller?
 

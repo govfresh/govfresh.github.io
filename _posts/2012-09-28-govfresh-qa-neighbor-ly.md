@@ -40,4 +40,4 @@ There is no upfront cost, just a 5% platform fee. For every dollar donated, we k
 
 <h2>How can those interested connect with you?</h2>
 
-Interested parties can reach us at howdy(at)<a href="http://neighbor.ly/" target="_blank">neighbor.ly</a> or by visiting our website at <a href="http://neighbor.ly/" target="_blank">http://neighbor.ly</a>. We’re also on Twitter (<a href="http://twitter.com/neighborly">@neighborly</a>) and Facebook (<a href="http://facebook.com/neighbordotly" target="_blank">facebook.com/neighbordotly</a>).
+Interested parties can reach us at howdy(at)<a href="http://neighbor.ly/">neighbor.ly</a> or by visiting our website at <a href="http://neighbor.ly/">http://neighbor.ly</a>. We’re also on Twitter (<a href="http://twitter.com/neighborly">@neighborly</a>) and Facebook (<a href="http://facebook.com/neighbordotly">facebook.com/neighbordotly</a>).

@@ -247,6 +247,8 @@ defaults:
       folder: "Pages"
       img-path: "pages"
       parent: "pages"
+      # No /pages/ section: the breadcrumb goes Home, then the page.
+      breadcrumbParent: false
       layout: "default"
       short: "false"
       schematype: "WebPage"

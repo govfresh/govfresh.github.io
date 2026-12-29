@@ -38,8 +38,8 @@ LA needs to start from scratch, follow <a href="http://www.nyc.gov/html/mome/dig
 
 Click images to expand visual comparison with noted similarities:
 
-<a href="https://govfresharchives.files.wordpress.com/2021/10/6dd00-labeta1.jpg"></a>
+
 
 Simplified alternative perspective:
 
-<a href="https://govfresharchives.files.wordpress.com/2021/10/65618-labetacity2.jpg"></a>
+

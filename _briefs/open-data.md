@@ -172,7 +172,7 @@ City and county governments make datasets available for the public.
 * [Austin](https://data.austintexas.gov/browse) lists the datasets published by city departments, including 311 calls, traffic camera locations, building permits and lost pets.
 * [Sioux Falls](https://catalog.data.gov/dataset/sales-tax-growth-e8c38) makes sales tax data available, showing growth over time. 
 * [Philadelphia](https://atlas.phila.gov/) lets residents find data about any building in the city, including property deeds, historic photos and polling places for the next election date.
-* [More](https://www.toucantoco.com/en/blog/the-10-best-open-data-portals){: .gf-target}
+* [The 10 best open data portals (Toucan Toco)](https://www.toucantoco.com/en/blog/the-10-best-open-data-portals){: .gf-target}
 
 A few ideas for data that makes government work for the people: \
 

@@ -16,16 +16,16 @@ The three classifications are based on population size (low, medium, high). <a h
 
 <a href="http://www.montgomeryohio.org/">City of Montgomery, Ohio</a>
 
-<a href="http://www.montgomeryohio.org/"></a>
+
 
 <h3>Medium Population (between 50,000 and 150,000)</h3>
 
 <a href="http://www.johnscreekga.gov/">City of Johns Creek, Georgia</a>
 
-<a href="http://www.johnscreekga.gov"></a>
+
 
 <h3>High Population (in excess of 150,000)</h3>
 
 <a href="http://www.buncombecounty.org/">Buncombe County, North Carolina</a>
 
-<a href="http://www.buncombecounty.org"></a>
+

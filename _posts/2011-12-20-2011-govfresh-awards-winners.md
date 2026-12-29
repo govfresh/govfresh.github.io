@@ -94,16 +94,16 @@ Luke Fretwell is the founder of GovFresh. He spent the first part of his career 
 <hr />
 
 <h2>Partners</h2>
-<a href="http://www.codeforamerica.org"></a>
 
-<a href="http://nagw.org"></a>
 
-<a href="http://citycamp.govfresh.com"></a>
 
-<a href="http://civiccommons.org"></a>
 
-<a href="http://OpenPlans.org"></a>
 
-<a href="http://gov20radio.com"></a>
 
-<a href="http://GovGirl.com"></a>
+
+
+
+
+
+
+

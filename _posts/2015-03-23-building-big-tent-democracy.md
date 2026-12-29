@@ -22,8 +22,8 @@ We are in the early stages of erecting the scaffolding for this tent, a platform
 
 Sound cool? 
 
-We think so, but <a href="http://bit.ly/civictechsurvey" target="_blank">we want to hear from you</a>. We’ve posted a short <a href="http://bit.ly/civictechsurvey" target="_blank">survey</a>, and your <a href="http://bit.ly/civictechsurvey" target="_blank">candid feedback</a> will help us identify the missing gaps in the successful discovery, adoption and implementation of the growing number of civic tech and collective governance tools available.
+We think so, but <a href="http://bit.ly/civictechsurvey">we want to hear from you</a>. We’ve posted a short <a href="http://bit.ly/civictechsurvey">survey</a>, and your <a href="http://bit.ly/civictechsurvey">candid feedback</a> will help us identify the missing gaps in the successful discovery, adoption and implementation of the growing number of civic tech and collective governance tools available.
 
 Your insight and experience is invaluable as we work with the civic tech community to build a big tent for the growing network of citizens that together are making democracy a reality.
 
-<a href="http://bit.ly/civictechsurvey" target="_blank">Take the civic tech survey.</a>
+<a href="http://bit.ly/civictechsurvey">Take the civic tech survey.</a>

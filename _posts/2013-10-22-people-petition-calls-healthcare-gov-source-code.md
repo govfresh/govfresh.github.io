@@ -16,7 +16,7 @@ From <a href="https://petitions.whitehouse.gov/petition/release-open-source-comm
 
 The petition has more than 1,000 signatures, still a ways away from the 100,000 needed by November 19 to receive an official White House response.
 
-More discussion on open sourcing healthcare.gov can be found <a href="http://www.businessweek.com/articles/2013-10-16/open-source-everything-the-moral-of-the-healthcare-dot-gov-debacle">here</a>, <a href="http://www.businessweek.com/articles/2013-10-16/open-source-everything-the-moral-of-the-healthcare-dot-gov-debacle">here</a> and <a href="http://www.businessweek.com/articles/2013-10-18/a-federal-it-contractor-makes-the-case-against-open-source-obamacare">here</a>.
+More discussion on open sourcing healthcare.gov can be found in Businessweek: <a href="http://www.businessweek.com/articles/2013-10-16/open-source-everything-the-moral-of-the-healthcare-dot-gov-debacle">Open source everything</a> and <a href="http://www.businessweek.com/articles/2013-10-18/a-federal-it-contractor-makes-the-case-against-open-source-obamacare">a federal IT contractor makes the case against open source</a>.
 
 In the meantime, the Department of Health &amp; Human Services released a <a href="http://www.hhs.gov/digitalstrategy/doing-better-making-improvements-healthcaregov.html">statement</a> on Sunday saying it will bring in the "best and brightest from both inside and outside government to scrub in with the team and help improve HealthCare.gov."
 

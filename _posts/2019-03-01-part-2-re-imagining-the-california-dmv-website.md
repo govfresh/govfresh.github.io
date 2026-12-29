@@ -107,7 +107,7 @@ author: GovFresh
 <!-- /paragraph -->
 
 <!-- paragraph -->
-<p>DMV could easily do this through a tool like <a href="https://datastudio.google.com/overview">Google Data Studio</a>. This would take a few hours to stand up and provideto make a public dashboard of this information. Some examples of using Data Studio to display Google Analytics are <a href="https://datastudio.google.com/reporting/0ByVApA41aYJibW1feEkyWjNFN3c/page/q7E">here</a>, <a href="https://datastudio.google.com/reporting/0B_U5RNpwhcE6YmJXZ081VG5DSXc/page/KthH">here</a>, <a href="https://datastudio.google.com/reporting/0B_U5RNpwhcE6SF85TENURnc4UjA/page/1M">here</a> and <a href="https://datastudio.google.com/reporting/0B_U5RNpwhcE6dDFzTHNtMC1UZnc/page/ly5G">here</a>.</p>
+<p>DMV could easily do this through a tool like <a href="https://datastudio.google.com/overview">Google Data Studio</a>. This would take a few hours to stand up and provideto make a public dashboard of this information. Data Studio dashboards of Google Analytics: <a href="https://datastudio.google.com/reporting/0ByVApA41aYJibW1feEkyWjNFN3c/page/q7E">example 1</a>, <a href="https://datastudio.google.com/reporting/0B_U5RNpwhcE6YmJXZ081VG5DSXc/page/KthH">example 2</a>, <a href="https://datastudio.google.com/reporting/0B_U5RNpwhcE6SF85TENURnc4UjA/page/1M">example 3</a> and <a href="https://datastudio.google.com/reporting/0B_U5RNpwhcE6dDFzTHNtMC1UZnc/page/ly5G">example 4</a>.</p>
 <!-- /paragraph -->
 
 <!-- paragraph -->

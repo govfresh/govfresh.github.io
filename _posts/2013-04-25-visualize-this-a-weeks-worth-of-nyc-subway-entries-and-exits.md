@@ -8,7 +8,7 @@ author: GovFresh
 
 http://www.youtube.com/watch?v=g6EaMQDHu7Q
 
-This animation visualizes one week's worth of turnstile data for the New York City Subway. The MTA compiles data weekly and makes it available <a href="http://www.mta.info/developers/turnstile.html">here</a>.
+This animation visualizes one week's worth of turnstile data for the New York City Subway. The MTA compiles data weekly and makes it available on <a href="http://www.mta.info/developers/turnstile.html">its turnstile data page</a>.
 
 The data is far from usable in its raw format, and is broken into week-long chunks for a specific control area and also includes running counts for a turnstile at a given time (like an odometer).
 

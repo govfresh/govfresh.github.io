@@ -19,5 +19,5 @@ author: GovFresh
 <!-- /quote -->
 
 <!-- paragraph -->
-<p><a href="https://www.gsa.gov/about-us/newsroom/news-releases/gsa-releases-humancentered-design-evaluation-and-buying-guide">Learn more.</a></p>
+<p><a href="https://www.gsa.gov/about-us/newsroom/news-releases/gsa-releases-humancentered-design-evaluation-and-buying-guide">Read GSA's news release on the guide.</a></p>
 <!-- /paragraph -->

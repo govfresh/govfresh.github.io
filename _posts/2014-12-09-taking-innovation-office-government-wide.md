@@ -22,7 +22,7 @@ As Tim says in response to an audience member's question on the subject:
 
 <blockquote>“Most importantly, we could do some really great things here, but if we don’t get the word out about it enough, people are just going to remember the money we spent.”</blockquote>
 
-More of my thoughts on government innovation <a href="http://govfresh.com/2012/07/innovation-how-to-create-a-system-wide-culture-of-government-innovation/">here</a>, but I really enjoyed Tim's presentation and the follow-up Q&amp;A and wanted to share.
+More of my thoughts on <a href="http://govfresh.com/2012/07/innovation-how-to-create-a-system-wide-culture-of-government-innovation/">creating a culture of government innovation</a>, but I really enjoyed Tim's presentation and the follow-up Q&amp;A and wanted to share.
 
 Watch Tim's talk:
 

@@ -49,9 +49,9 @@ StreetCred is sold as an enterprise software product, with prices based on the n
 <h3>How can those interested connect with you?</h3>
 
 <ul>
-	<li>Website: <a href="http://streetcredsoftware.com/" target="_blank">streetcredsoftware.com</a></li>
+	<li>Website: <a href="http://streetcredsoftware.com/">streetcredsoftware.com</a></li>
 	<li>Twitter: <a href="http://twitter.com/streetcredFM">@streetcredFM</a></li>
-	<li>Facebook: <a href="https://www.facebook.com/StreetcredSoftware" target="_blank">https://www.facebook.com/StreetcredSoftware</a></li>
+	<li>Facebook: <a href="https://www.facebook.com/StreetcredSoftware">https://www.facebook.com/StreetcredSoftware</a></li>
 	<li>Email: cody.durham [at] streetcredsoftware [dot] com</li>
 </ul>
 

@@ -17,15 +17,15 @@ category:
 <!-- /paragraph -->
 
 <!-- paragraph -->
-<p>CivicActions has also created <a href="https://distributedgov.org/">DistributedGov</a> (<a rel="noreferrer noopener" href="https://distributedgov.org" target="_blank">distributedgov.org</a>) to serve as a centralized resource for community and information related to government distributed work.</p>
+<p>CivicActions has also created <a href="https://distributedgov.org/">DistributedGov</a> (<a href="https://distributedgov.org">distributedgov.org</a>) to serve as a centralized resource for community and information related to government distributed work.</p>
 <!-- /paragraph -->
 
 <!-- paragraph -->
-<p>The webinar, “<a rel="noreferrer noopener" href="https://civicactions.com/distributed-government" target="_blank">Quickly Shifting to Distributed Teams in Government</a>,” will repeat each day, Monday to Friday, March 16-20 at 10:00 a.m. Pacific Time, and is free to all government employees.</p>
+<p>The webinar, “<a href="https://civicactions.com/distributed-government">Quickly Shifting to Distributed Teams in Government</a>,” will repeat each day, Monday to Friday, March 16-20 at 10:00 a.m. Pacific Time, and is free to all government employees.</p>
 <!-- /paragraph -->
 
 <!-- paragraph -->
-<p>John O’Duinn, author of "<a rel="noreferrer noopener" href="https://www.amazon.com/Distributed-Teams-Practice-Together-Physically/dp/1732254907" target="_blank">Distributed Teams: The Art and Practice of Working Together While Physically Apart</a>," will present. John is a technologist and entrepreneur who has served in the U.S. Digital Service in the Obama White House. He co-created the State of Vermont policy encouraging remote work to promote economic growth, and is now supporting the development of similar policies for multiple jurisdictions worldwide.</p>
+<p>John O’Duinn, author of "<a href="https://www.amazon.com/Distributed-Teams-Practice-Together-Physically/dp/1732254907">Distributed Teams: The Art and Practice of Working Together While Physically Apart</a>," will present. John is a technologist and entrepreneur who has served in the U.S. Digital Service in the Obama White House. He co-created the State of Vermont policy encouraging remote work to promote economic growth, and is now supporting the development of similar policies for multiple jurisdictions worldwide.</p>
 <!-- /paragraph -->
 
 <!-- paragraph -->

@@ -8,7 +8,7 @@ category:
   - Cybersecurity
 ---
 
-<a href="http://hacking4defense.stanford.edu/" target="_blank">Hacking for Defense</a> is a new course at Stanford’s Engineering School in the Spring of 2016. It is being taught by <a href="http://hacking4defense.stanford.edu/teaching-team.html" target="_blank">Tom Byers, Steve Blank, Joe Felter and Pete Newell</a> and is advised by <a href="http://cisac.fsi.stanford.edu/people/william_j_perry" target="_blank">former Secretary of Defense Bill Perry</a>. 
+<a href="http://hacking4defense.stanford.edu/">Hacking for Defense</a> is a new course at Stanford’s Engineering School in the Spring of 2016. It is being taught by <a href="http://hacking4defense.stanford.edu/teaching-team.html">Tom Byers, Steve Blank, Joe Felter and Pete Newell</a> and is advised by <a href="http://cisac.fsi.stanford.edu/people/william_j_perry">former Secretary of Defense Bill Perry</a>. 
 
 Join a select cross-disciplinary class that will put you hands-on with the masters of lean innovation to help bring rapid-fire innovative solutions to address threats to our national security.
 
@@ -52,7 +52,7 @@ The incentives for acquiring and deploying innovation in the DOD/IC with speed a
 
 <h3>The Offset Dilemma – technology is the not a silver bullet</h3>
 
-Today, many in the DoD/IC are searching for a magic technology bullet – the next <a href="https://en.wikipedia.org/wiki/Offset_strategy" target="_blank">Offset Strategy</a> – convinced that if they could only get close to Silicon Valley, they will find the right technology advantage.
+Today, many in the DoD/IC are searching for a magic technology bullet – the next <a href="https://en.wikipedia.org/wiki/Offset_strategy">Offset Strategy</a> – convinced that if they could only get close to Silicon Valley, they will find the right technology advantage.
 
 It turns out that’s a massive mistake. 
 
@@ -62,28 +62,28 @@ Ultimately the solution isn’t reforming the acquisition process (incumbents wi
 
 The solution requires new ways to think about, organize, build and deploy national security people, organizations and solutions.
 
-Stanford’s new <a href="http://hacking4defense.stanford.edu/" target="_blank">Hacking for Defense</a> class is a part of the solution.
+Stanford’s new <a href="http://hacking4defense.stanford.edu/">Hacking for Defense</a> class is a part of the solution.
 
 <h3>Hacking for Defense (H4D) @ Stanford</h3>
 
-In <a href="http://hacking4defense.stanford.edu/" target="_blank">Hacking for Defense</a>, a new class at Stanford’s School Engineering this spring, students will learn about the nation’s emerging threats and security challenges while working with innovators inside the DoD and IC. The class teaches students entrepreneurship while they engage in what amounts to national public service.
+In <a href="http://hacking4defense.stanford.edu/">Hacking for Defense</a>, a new class at Stanford’s School Engineering this spring, students will learn about the nation’s emerging threats and security challenges while working with innovators inside the DoD and IC. The class teaches students entrepreneurship while they engage in what amounts to national public service.
 
-Hacking for Defense uses the same <a href="https://hbr.org/2013/05/why-the-lean-start-up-changes-everything/ar/1" target="_blank">Lean LaunchPad Methodology</a> adopted by the National Science Foundation and the National Institutes of Health and proven successful in Lean LaunchPad and I-Corps classes with 1,000’s of teams worldwide. 
+Hacking for Defense uses the same <a href="https://hbr.org/2013/05/why-the-lean-start-up-changes-everything/ar/1">Lean LaunchPad Methodology</a> adopted by the National Science Foundation and the National Institutes of Health and proven successful in Lean LaunchPad and I-Corps classes with 1,000’s of teams worldwide. 
 
-Students apply as a 4-person team and select from an <a href="http://hacking4defense.stanford.edu/dodic-problems.html" target="_blank">existing set of problems provided by the DoD/IC community</a> or introduce their own ideas for DoD/IC problems that need to be solved.
+Students apply as a 4-person team and select from an <a href="http://hacking4defense.stanford.edu/dodic-problems.html">existing set of problems provided by the DoD/IC community</a> or introduce their own ideas for DoD/IC problems that need to be solved.
 
 Student teams will take actual national security problems and learn how to apply Lean Startup principles to discover and validate customer needs and to continually build iterative prototypes to test whether they understood the problem and solution.
 
 Most discussion about innovation of defense systems acquisition using an agile process starts with writing a requirements document. Instead, in this class the student teams and their DOD/IC sponsors will work together to discover the real problems in the field and only then articulate the requirements to solve them and deploy the solutions.
 
-Each week, teams will use the Mission Model Canvas (a DOD/IC variant of the<a href="http://www.businessmodelgeneration.com/canvas/bmc" target="_blank">Business Model Canvas</a>) to develop a set of initial hypotheses about a solution to the problem and will get out of the building and talk to all Requirement Writers, Buyers (Acquisition project managers) and Users (the tactical folks).
+Each week, teams will use the Mission Model Canvas (a DOD/IC variant of the<a href="http://www.businessmodelgeneration.com/canvas/bmc">Business Model Canvas</a>) to develop a set of initial hypotheses about a solution to the problem and will get out of the building and talk to all Requirement Writers, Buyers (Acquisition project managers) and Users (the tactical folks).
 
-As they learn, they’ll iterate and pivot on these hypotheses through customer discovery and build minimal viable prototypes (MVPs). Each team will be guided by two mentors, one from the agency that proposed the problem and a second from the local community. In addition to these mentors, each H4D student team will be supported by a an <a href="http://hacking4defense.stanford.edu/teaching-team.html" target="_blank">active duty military liaison officer</a> drawn from <a href="http://cisac.fsi.stanford.edu/news/fsi-welcomes-senior-military-fellows" target="_blank">Stanford’s Senior Service College Fellows</a> to facilitate effective communication and interaction with the problem sponsors.
+As they learn, they’ll iterate and pivot on these hypotheses through customer discovery and build minimal viable prototypes (MVPs). Each team will be guided by two mentors, one from the agency that proposed the problem and a second from the local community. In addition to these mentors, each H4D student team will be supported by a an <a href="http://hacking4defense.stanford.edu/teaching-team.html">active duty military liaison officer</a> drawn from <a href="http://cisac.fsi.stanford.edu/news/fsi-welcomes-senior-military-fellows">Stanford’s Senior Service College Fellows</a> to facilitate effective communication and interaction with the problem sponsors.
 
-Today, if college students want to give back to their country, they think of <a href="https://www.teachforamerica.org/" target="_blank">Teach for America</a>, the <a href="http://www.peacecorps.gov/" target="_blank">Peace Corps</a>, or <a href="http://www.nationalservice.gov/programs/americorps" target="_blank">Americorps</a>. Few consider opportunities to make the world safer with the Department of Defense, Intelligence Community and other government agencies. The <a href="http://hacking4defense.stanford.edu/" target="_blank">Hacking for Defense</a> class will promote engagement between students and the military and provide a hands-on opportunity to solve real national security problems.
+Today, if college students want to give back to their country, they think of <a href="https://www.teachforamerica.org/">Teach for America</a>, the <a href="http://www.peacecorps.gov/">Peace Corps</a>, or <a href="http://www.nationalservice.gov/programs/americorps">Americorps</a>. Few consider opportunities to make the world safer with the Department of Defense, Intelligence Community and other government agencies. The <a href="http://hacking4defense.stanford.edu/">Hacking for Defense</a> class will promote engagement between students and the military and provide a hands-on opportunity to solve real national security problems.
 
-Our goal is to <a href="http://www.slideshare.net/sblank/hacking-for-defense-course-description" target="_blank">open-source this class</a> to other universities and create the 21st century version of Tech ROTC. By creating a national network of colleges and universities, the <a href="http://hacking4defense.stanford.edu/" target="_blank">Hacking for Defense</a> program can scale to provide hundreds of solutions to critical national security problems every year.
+Our goal is to <a href="http://www.slideshare.net/sblank/hacking-for-defense-course-description">open-source this class</a> to other universities and create the 21st century version of Tech ROTC. By creating a national network of colleges and universities, the <a href="http://hacking4defense.stanford.edu/">Hacking for Defense</a> program can scale to provide hundreds of solutions to critical national security problems every year.
 
 We’re going to create a network of entrepreneurial students who understand the security threats facing the country and getting them engaged in partnership with islands of innovation in the DOD/IC. This is a first step to a more agile, responsive and resilient, approach to national security in the 21st century.
 
-<a href="http://hacking4defense.stanford.edu/">Sign up </a><a href="http://hacking4defense.stanford.edu/" target="_blank">here</a><a href="http://hacking4defense.stanford.edu/">.</a>
+<a href="http://hacking4defense.stanford.edu/">Sign up for Hacking for Defense</a>.

@@ -28,7 +28,7 @@ Yes.
 <h3>Connect with Avalos</h3>
 
 <ul>
-	<li><a href="http://www.avalosformayor.com/">Website</a></li>
+	<li><a href="http://www.avalosformayor.com/">John Avalos website</a></li>
 	<li><a href="http://twitter.com/AvalosSF/">Twitter</a></li>
 	<li><a href="http://www.facebook.com/AvalosSF">Facebook</a></li>
 	<li><a href="http://www.youtube.com/user/AvalosSF">YouTube</a></li>

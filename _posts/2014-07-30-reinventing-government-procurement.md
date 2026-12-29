@@ -27,7 +27,7 @@ Panelists:
 	<li>Matthew Chandler, <a href="https://www.palantir.com/">Palantir</a></li>
 </ul>
 
-Sign up and watch <a href="https://plus.google.com/events/cdha9c6sc3ppsqsu5589eqqeof4">here</a>.
+<a href="https://plus.google.com/events/cdha9c6sc3ppsqsu5589eqqeof4">Sign up and watch on Google+</a>.
 
 More about the Reinvent America series:
 

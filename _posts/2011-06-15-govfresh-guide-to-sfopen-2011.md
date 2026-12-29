@@ -107,7 +107,7 @@ http://www.youtube.com/watch?v=3wNDxVfQpt8
 <h4>Connect with Chiu</h4>
 
 <ul>
-	<li><a href="http://www.davidchiuformayor.com/">Website</a></li>
+	<li><a href="http://www.davidchiuformayor.com/">David Chiu website</a></li>
 	<li><a href="http://twitter.com/davidchiu/">Twitter</a></li>
 	<li><a href="http://www.facebook.com/davidchiu.sf">Facebook</a></li>
 	<li><a href="http://www.youtube.com/user/votedavidchiu">YouTube</a></li>
@@ -127,7 +127,7 @@ http://www.youtube.com/watch?v=T0uwWqfi3QI
 <h4>Connect with Dufty</h4>
 
 <ul>
-	<li><a href="http://www.bevandufty.com/">Website</a></li>
+	<li><a href="http://www.bevandufty.com/">Bevan Dufty website</a></li>
 	<li><a href="http://twitter.com/bevandufty/">Twitter</a></li>
 	<li><a href="http://www.facebook.com/BevanDufty">Facebook</a></li>
 	<li><a href="http://www.youtube.com/user/bevandufty2011">YouTube</a></li>
@@ -146,7 +146,7 @@ http://www.youtube.com/watch?v=XkoBb00_pYE
 <h4>Connect with Hall</h4>
 
 <ul>
-	<li><a href="http://www.tonyhallsf.com/">Website</a></li>
+	<li><a href="http://www.tonyhallsf.com/">Tony Hall website</a></li>
 	<li><a href="http://twitter.com/tonyhallsf/">Twitter</a></li>
 	<li><a href="http://www.facebook.com/tonyhallsf">Facebook</a></li>
 	<li><a href="http://www.youtube.com/user/tonyhallsf">YouTube</a></li>
@@ -164,7 +164,7 @@ http://www.youtube.com/watch?v=5HNkrHWH3GI
 <h4>Connect with Herrera</h4>
 
 <ul>
-	<li><a href="http://www.herreraformayor.com/">Website</a></li>
+	<li><a href="http://www.herreraformayor.com/">Dennis Herrera website</a></li>
 	<li><a href="http://twitter.com/Dennisherrera/">Twitter</a></li>
 	<li><a href="http://www.facebook.com/pages/Dennis-Herrera/58774988985">Facebook</a></li>
 	<li><a href="http://www.youtube.com/user/HerreraforMayor">YouTube</a></li>
@@ -184,7 +184,7 @@ http://www.youtube.com/watch?v=5HNkrHWH3GI
 <h4>Connect with Rees</h4>
 
 <ul>
-	<li><a href="http://www.joinjoanna.com/">Website</a></li>
+	<li><a href="http://www.joinjoanna.com/">Joanna Rees website</a></li>
 	<li><a href="http://twitter.com/JoannaRees/">Twitter</a></li>
 	<li><a href="http://www.facebook.com/joinjoanna">Facebook</a></li>
 	<li><a href="http://www.youtube.com/user/joannarees">YouTube</a></li>
@@ -204,7 +204,7 @@ http://www.youtube.com/watch?v=6tLkEn9nAHE
 <h4>Connect with Ting</h4>
 
 <ul>
-	<li><a href="http://www.resetsanfrancisco.org/">Website</a></li>
+	<li><a href="http://www.resetsanfrancisco.org/">Phil Ting website</a></li>
 	<li><a href="http://twitter.com/philting/">Twitter</a></li>
 	<li><a href="http://www.facebook.com/resetsanfrancisco">Facebook</a></li>
 	<li><a href="http://www.youtube.com/user/resetsanfrancisco">YouTube</a></li>
@@ -224,7 +224,7 @@ http://www.youtube.com/watch?v=AWC0uoX_2bc
 <h4>Connect with Yee</h4>
 
 <ul>
-	<li><a href="http://www.lelandyee.com/">Website</a></li>
+	<li><a href="http://www.lelandyee.com/">Leland Yee website</a></li>
 	<li><a href="http://twitter.com/LelandYee/">Twitter</a></li>
 	<li><a href="http://www.facebook.com/VoteYee">Facebook</a></li>
 	<li><a href="http://www.youtube.com/user/LelandYee">YouTube</a></li>
@@ -238,7 +238,7 @@ http://www.youtube.com/watch?v=AWC0uoX_2bc
 <h4>Connect with Avalos</h4>
 
 <ul>
-	<li><a href="http://avalosformayor.com/">Website</a></li>
+	<li><a href="http://avalosformayor.com/">John Avalos website</a></li>
 	<li><a href="http://twitter.com/#!/AvalosSF">Twitter</a></li>
 	<li><a href="http://www.facebook.com/AvalosSF">Facebook</a></li>
 	<li><a href="http://www.youtube.com/user/AvalosSF">YouTube</a></li>
@@ -255,7 +255,7 @@ http://www.youtube.com/watch?v=AWC0uoX_2bc
 <h4>Connect with Alioto-Pier</h4>
 
 <ul>
-	<li><a href="http://michelaformayor.com/">Website</a></li>
+	<li><a href="http://michelaformayor.com/">Michela Alioto-Pier website</a></li>
 	<li><a href="http://twitter.com/michelaformayor">Twitter</a></li>
 	<li><a href="http://www.facebook.com/pages/Michela-Alioto-Pier/101905947511?ref=ts">Facebook</a></li>
 </ul>
@@ -271,19 +271,19 @@ http://www.youtube.com/watch?v=AWC0uoX_2bc
 
 <h2>Sponsors</h2>
 
-<a href="http://www.govfresh.com"></a>
 
-<a href="http://Change.org"></a>
 
-<a href="http://www.automattic.com"></a>
 
-<a href="http://gaffta.org"></a>
 
-<a href="http://thirdthurs.govfresh.com"></a>
 
-<a href="http://www.gov20radio.com"></a>
 
-<a href="http://citycampsf.govfresh.com"></a>
+
+
+
+
+
+
+
 
 <h2>Contact</h2>
 

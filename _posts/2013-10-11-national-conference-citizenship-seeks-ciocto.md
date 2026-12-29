@@ -21,4 +21,4 @@ Responsibilities:
 	<li>Collaborate with NCoC leadership, Franklin Project leadership, and NS Technology Platform leadership on all technology needs to ensure the successful completion of the project-related goals.</li>
 </ul>
 </blockquote>
-<a href="http://www.ncoc.net/index.php?tray=content&amp;tid=103ktop3&amp;cid=114jb404">Details</a>
+<a href="http://www.ncoc.net/index.php?tray=content&amp;tid=103ktop3&amp;cid=114jb404">Job details</a>

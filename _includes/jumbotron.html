@@ -185,10 +185,9 @@
         {% if page.website %}
           <a
             href="{{ page.website }}"
-            title="Website"
             class="mb-3 btn btn-sm">
-            <i class="fas fa-window-maximize"></i>
-            Website</a>
+            <i class="fas fa-window-maximize" aria-hidden="true"></i>
+            {{ page.title }} website</a>
         {% endif %}
         {% if page.library %}
           <a

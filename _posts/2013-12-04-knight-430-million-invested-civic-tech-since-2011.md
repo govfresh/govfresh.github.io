@@ -22,4 +22,4 @@ Knight also created an <a href="http://www.knightfoundation.org/features/civicte
 
 Full report:
 
-[slideshare id=28862111?rel=0&w=427&h=356&fb=0&mw=0&mh=0&style=border:1px solid #CCC;border-width:1px 1px 0;margin-bottom:5px&sc=no] <div style="margin-bottom:5px;"> <strong> <a href="https://www.slideshare.net/knightfoundation/knight-civictech" title="Knight civic-tech" target="_blank">Knight civic-tech</a> </strong> from <strong><a href="http://www.slideshare.net/knightfoundation" target="_blank">Knight Foundation</a></strong> </div>
+[slideshare id=28862111?rel=0&w=427&h=356&fb=0&mw=0&mh=0&style=border:1px solid #CCC;border-width:1px 1px 0;margin-bottom:5px&sc=no] <div style="margin-bottom:5px;"> <strong> <a href="https://www.slideshare.net/knightfoundation/knight-civictech" title="Knight civic-tech">Knight civic-tech</a> </strong> from <strong><a href="http://www.slideshare.net/knightfoundation">Knight Foundation</a></strong> </div>

@@ -27,7 +27,7 @@ http://www.youtube.com/watch?v=6tLkEn9nAHE
 <h3>Connect with Ting</h3>
 
 <ul>
-	<li><a href="http://www.resetsanfrancisco.org/">Website</a></li>
+	<li><a href="http://www.resetsanfrancisco.org/">Phil Ting website</a></li>
 	<li><a href="http://twitter.com/philting/">Twitter</a></li>
 	<li><a href="http://www.facebook.com/resetsanfrancisco">Facebook</a></li>
 	<li><a href="http://www.youtube.com/user/resetsanfrancisco">YouTube</a></li>

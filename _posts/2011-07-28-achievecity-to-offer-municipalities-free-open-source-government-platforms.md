@@ -36,5 +36,5 @@ Obviously there are operating costs that we experience including hosting, bandwi
 
 In the pre-launch phase we have been working with several cities, a state, and a state agency, and departments within a large city. So we haven't found an "ideal size" yet. The key feature is that they want to improve their website and be decisive.
 
-<em><a href="http://us.achievecity.com/">See a sample site</a> or <a href="http://www.achievecity.com/faq">learn more</a>.</em>
+<em><a href="http://us.achievecity.com/">See a sample site</a> or <a href="http://www.achievecity.com/faq">read the AchieveCity FAQ</a>.</em>
 

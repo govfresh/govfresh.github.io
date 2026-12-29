@@ -10,20 +10,20 @@ Here are five visualizations from the new <a href="http://datacatalog.cookcounty
 
 <h2>Find it Fast - Cook County Public Facilities and Services Map</h2>
 
-<div><a href="https://datacatalog.cookcountyil.gov/Economic-Development/Facilities-Management-Find-it-Fast-Cook-County-Pub/i78h-ns4q" title="Facilities Management -- Find it Fast - Cook County Public Facilities and Services Map" target="_blank">Facilities Management -- Find it Fast - Cook County Public Facilities and Services Map</a><p><a href="http://www.socrata.com/" target="_blank">Powered by Socrata</a></p></div>
+<div><a href="https://datacatalog.cookcountyil.gov/Economic-Development/Facilities-Management-Find-it-Fast-Cook-County-Pub/i78h-ns4q" title="Facilities Management -- Find it Fast - Cook County Public Facilities and Services Map">Facilities Management -- Find it Fast - Cook County Public Facilities and Services Map</a><p><a href="http://www.socrata.com/">Powered by Socrata</a></p></div>
 
 <h2>2011 Top 5 Sheriff's Police Violations</h2>
 
-<div><a href="http://datacatalog.cookcountyil.gov/Courts/Administrative-Hearings-2011-Top-5-Sheriff-s-Polic/sqg9-fnih" title="Administrative Hearings -- 2011 Top 5 Sheriff's Police Violations" target="_blank">Administrative Hearings -- 2011 Top 5 Sheriff's Police Violations</a><p><a href="http://www.socrata.com/" target="_blank">Powered by Socrata</a></p></div>
+<div><a href="http://datacatalog.cookcountyil.gov/Courts/Administrative-Hearings-2011-Top-5-Sheriff-s-Polic/sqg9-fnih" title="Administrative Hearings -- 2011 Top 5 Sheriff's Police Violations">Administrative Hearings -- 2011 Top 5 Sheriff's Police Violations</a><p><a href="http://www.socrata.com/">Powered by Socrata</a></p></div>
 
 <h2>Map of FY 2011 Outpatient Registrations, by Zip to Current Period</h2>
 
-<div><a href="http://datacatalog.cookcountyil.gov/Healthcare/Health-Hospitals-Map-of-FY-2011-Outpatient-Registr/63u5-iu3c" title="Health &amp; Hospitals -- Map of FY 2011 Outpatient Registrations, by Zip to Current Period" target="_blank">Health &amp; Hospitals -- Map of FY 2011 Outpatient Registrations, by Zip to Current Period</a><p><a href="http://www.socrata.com/" target="_blank">Powered by Socrata</a></p></div>
+<div><a href="http://datacatalog.cookcountyil.gov/Healthcare/Health-Hospitals-Map-of-FY-2011-Outpatient-Registr/63u5-iu3c" title="Health &amp; Hospitals -- Map of FY 2011 Outpatient Registrations, by Zip to Current Period">Health &amp; Hospitals -- Map of FY 2011 Outpatient Registrations, by Zip to Current Period</a><p><a href="http://www.socrata.com/">Powered by Socrata</a></p></div>
 
 <h2>Cook County Mortgages</h2>
 
-<div><a href="http://datacatalog.cookcountyil.gov/Property-Taxation/Cook-County-Mortgages-Google-maps/6mgc-3cfr" title="Cook County Mortgages-Google maps" target="_blank">Cook County Mortgages-Google maps</a><p><a href="http://www.socrata.com/" target="_blank">Powered by Socrata</a></p></div>
+<div><a href="http://datacatalog.cookcountyil.gov/Property-Taxation/Cook-County-Mortgages-Google-maps/6mgc-3cfr" title="Cook County Mortgages-Google maps">Cook County Mortgages-Google maps</a><p><a href="http://www.socrata.com/">Powered by Socrata</a></p></div>
 
 <h2>Map of Elected Officials Serving Cook County</h2>
 
-<div><a href="http://datacatalog.cookcountyil.gov/dataset/County-Clerk-Map-of-Elected-Officials-Serving-Cook/gban-4igd" title="County Clerk --  Map of Elected Officials Serving Cook County" target="_blank">County Clerk --  Map of Elected Officials Serving Cook County</a><p><a href="http://www.socrata.com/" target="_blank">Powered by Socrata</a></p></div>
+<div><a href="http://datacatalog.cookcountyil.gov/dataset/County-Clerk-Map-of-Elected-Officials-Serving-Cook/gban-4igd" title="County Clerk --  Map of Elected Officials Serving Cook County">County Clerk --  Map of Elected Officials Serving Cook County</a><p><a href="http://www.socrata.com/">Powered by Socrata</a></p></div>

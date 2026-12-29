@@ -30,4 +30,4 @@ Launching the new consumer complaints system was done using a non-traditional, a
 
 This new system uses the Software-as-a-Service (SaaS) model, which embodies the FCC’s approach to IT moving forward. For systems using the traditional in-house, “on-premise” model, we received estimates of approximately $3.2 million over 1-2 years. The new system’s price tag of only $450,000 represents savings of 85 percent to taxpayers, and it was completed in less than half the time.
 
-<a href="http://www.fcc.gov/blog/new-consumer-help-center-designed-empower-consumers-streamline-complaint-system">Read more</a> about the new site on the <a href="http://www.fcc.gov/blog/new-consumer-help-center-designed-empower-consumers-streamline-complaint-system">FCC blog</a>.
+Read more about the new site on the <a href="http://www.fcc.gov/blog/new-consumer-help-center-designed-empower-consumers-streamline-complaint-system">FCC blog</a>.

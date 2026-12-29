@@ -8,7 +8,7 @@ category:
     - Technology
 ---
 
-<a href="http://HackforChange.com"></a>
+
 
 <a href="http://change.org">Change.org</a> announced it will host a <a href="http://www.hackforchange.com/">Hack for Change</a> contest June 17-18 to build "apps for social good." The event will be held at Change.org's San Francisco headquarters. Winners will receive $10,000 in seed funding.
 

@@ -15,5 +15,5 @@ author: GovFresh
 <!-- /paragraph -->
 
 <!-- paragraph -->
-<p>The site, developed by the <a rel="noreferrer noopener" href="https://dds.mil/" target="_blank">Defense Digital Service</a>, was created specifically for DOD personnel, but is a useful resource for anyone looking for reliable guidance to determine if you are experiencing coronavirus-related issues and should seek medical support.</p>
+<p>The site, developed by the <a href="https://dds.mil/">Defense Digital Service</a>, was created specifically for DOD personnel, but is a useful resource for anyone looking for reliable guidance to determine if you are experiencing coronavirus-related issues and should seek medical support.</p>
 <!-- /paragraph -->

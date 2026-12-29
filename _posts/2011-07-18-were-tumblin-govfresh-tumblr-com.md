@@ -6,6 +6,6 @@ description: In an effort to better share what we're reading (but not blogging),
 author: GovFresh
 ---
 
-<a href="http://govfresh.tumblr.com"></a>
+
 
 To better share what we're reading (but not blogging), we're posting links we find interesting on <a href="http://govfresh.tumblr.com">Tumblr</a>. Follow us at <a href="http://govfresh.tumblr.com">govfresh.tumblr.com</a>!

@@ -6,7 +6,7 @@ description: Inspired by a recent General Services Administration request for in
 author: GovFresh
 ---
 
-<a href="http://openfbo.org"></a>
+
 
 Say hello to <a href="http://openfbo.org">OpenFBO</a>.
 
@@ -16,7 +16,7 @@ After reading GSA's RFI, and working with <a href="http://nucivic.com">NuCivic</
 
 I started thinking, what if the RFI, request for proposal, the development of FedBizOpps and everything around it was more open and collaborative. What if all RFIs and RFPs were public repos where anyone could engage more in the procurement process? What are the other possibilities for making the process fair for small businesses? How can it be a more enjoyable experience for the federal workers who need to use it on a daily basis.
 
-Inspired by Mark's idea of GitHub-based procurement, I created a simple brand ("OpenFBO") and website (<a href="http://openfbo.org">openfbo.org</a>) using GitHub pages, and am leveraging GitHub's issues feature for idea submissions. There are currently two repos (one for the <a href="https://github.com/OpenFBO/openfbo.github.io">website</a> and one for the first <a href="https://github.com/OpenFBO/rfi">RFI</a>).
+Inspired by Mark's idea of GitHub-based procurement, I created a simple brand ("OpenFBO") and website (<a href="http://openfbo.org">openfbo.org</a>) using GitHub pages, and am leveraging GitHub's issues feature for idea submissions. There are currently two repos (one for the <a href="https://github.com/OpenFBO/openfbo.github.io">OpenFBO website</a> and one for the first <a href="https://github.com/OpenFBO/rfi">RFI</a>).
 
 As with any project like this, it's also a way for me to learn more about the federal procurement process in the context of a community project. I have a lot to learn and hope OpenFBO is the mechanism for doing so. I imagine this will also open my eyes to community engagement via GitHub, which I'm really looking forward to.
 

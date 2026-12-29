@@ -12,7 +12,7 @@ author: GovFresh
 
 New York open government advocates and civic techs will gather this weekend to build on its past and <a href="http://gov20.govfresh.com/with-a-new-road-map-new-york-city-aims-to-be-nations-premier-digital-city/">current</a> efforts at <a href="http://opengovnyc.org/">OpenGov Camp</a>. The event is this Sunday, June 5, 10 a.m. to 6 p.m., at the CUNY Graduate School of Journalism. <a href="http://opengovnyc.org/">Register here.</a>
 
-<a href="http://twitter.com/noneck"></a>Organizer <a href="http://twitter.com/noneck">Noel Hidalgo</a> of <a href="http://www.reinventalbany.org/">Reinvent Albany</a> discusses the event's objectives and what he hopes will come of it.
+Organizer <a href="http://twitter.com/noneck">Noel Hidalgo</a> of <a href="http://www.reinventalbany.org/">Reinvent Albany</a> discusses the event's objectives and what he hopes will come of it.
 
 <h3>What is OpenGovNYC and who should attend?</h3>
 

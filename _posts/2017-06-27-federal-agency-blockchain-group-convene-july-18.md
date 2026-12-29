@@ -25,4 +25,4 @@ An inter-agency forum for executives across the federal government to learn abou
 
 The U.S. Federal Blockchain Forum is a program led by the GSA Emerging Citizen Technology program in partnership with the Secretary of State Office of Global Partnerships and GSA Office of Information Technology Category.
 
-<a href="https://www.digitalgov.gov/event/in-person-u-s-federal-blockchain-forum/">Learn more</a> and <a href="https://docs.google.com/a/gsa.gov/forms/d/e/1FAIpQLScXm--3QAiY0M8gOGLDgViVuN1ezEI6xn-8HqrRW04vU1uWqg/viewform?usp=sf_link">register</a>.
+<a href="https://www.digitalgov.gov/event/in-person-u-s-federal-blockchain-forum/">Learn about the forum</a> and <a href="https://docs.google.com/a/gsa.gov/forms/d/e/1FAIpQLScXm--3QAiY0M8gOGLDgViVuN1ezEI6xn-8HqrRW04vU1uWqg/viewform?usp=sf_link">register</a>.

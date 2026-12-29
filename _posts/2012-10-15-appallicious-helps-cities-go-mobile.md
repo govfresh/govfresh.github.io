@@ -58,13 +58,13 @@ We will also be providing the app for different phone operating systems includin
 
 <h2>What are the costs, pricing plans?</h2>
 
-The SF Rec &amp; park app is free for anybody to download. Go to Apple’s app store to download it by searching for “San Francisco Rec &amp; Park” or just click <a href="http://itunes.apple.com/us/app/city-san-francisco-recreation/id549416838?ls=1&amp;mt=8">here</a>.
+The SF Rec &amp; park app is free for anybody to download. Go to Apple’s app store to download it by searching for “San Francisco Rec &amp; Park” or go straight to <a href="http://itunes.apple.com/us/app/city-san-francisco-recreation/id549416838?ls=1&amp;mt=8">the app on the App Store</a>.
 
 <h2>How can those interested connect with you?</h2>
 
 It’s easy. You can find us on the web at <a href="http://www.appallicious.com/">www.appallicious.com</a>.
  
-You can download the SF Rec &amp; Park App for free <a href="http://itunes.apple.com/us/app/city-san-francisco-recreation/id549416838?ls=1&amp;mt=8">here</a>.  
+You can <a href="http://itunes.apple.com/us/app/city-san-francisco-recreation/id549416838?ls=1&amp;mt=8">download the SF Rec &amp; Park App for free</a>.  
 
 You can also email me directly at <a href="mailto:yo@appallicious.com">yo@appallicious.com</a>.
 

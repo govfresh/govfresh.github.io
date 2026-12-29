@@ -41,4 +41,4 @@ Mayor Christopher Cabaldon, City of West Sacramento:
 
 <blockquote>“Code for America is rapidly transforming America by catalyzing civic innovation in America's cities to strengthen democracy and reimagine how we create value and services. West Sacramento is excited to lead the nation in partnership with the Sacramento Area Council of Governments as a Code for America city working not only to spur civic innovation in our own town, but to design that innovation for widespread adoption region wide...spreading Code for America's transformative impact to small cities and rural towns.”</blockquote>
 
-Code for America has partnered 103 fellows with 30 local governments over the past four years. Learn more about the fellowship program <a href="http://www.codeforamerica.org/governments/">here</a>.
+Code for America has partnered 103 fellows with 30 local governments over the past four years. <a href="http://www.codeforamerica.org/governments/">Learn more about the fellowship program</a>.

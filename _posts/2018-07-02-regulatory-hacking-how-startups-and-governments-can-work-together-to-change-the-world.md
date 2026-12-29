@@ -81,7 +81,7 @@ This is where you’ll find the next massive financial fortunes. But it’s also
 
 And if you want to solve those problems, then you better get really smart about regulatory hacking.
 
-<a href="https://www.penguinrandomhouse.com/books/561758/regulatory-hacking-by-evan-burfield-with-jd-harrison/9780525533207/"></a><em><a href="https://www.penguinrandomhouse.com/books/561758/regulatory-hacking-by-evan-burfield-with-jd-harrison/9780525533207/">Regulatory Hacking:  A Playbook for Startups</a>
+<em><a href="https://www.penguinrandomhouse.com/books/561758/regulatory-hacking-by-evan-burfield-with-jd-harrison/9780525533207/">Regulatory Hacking:  A Playbook for Startups</a>
 Evan Burfield, J.D. Harrison
 Hardcover, 320 pages
 Portfolio 

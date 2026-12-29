@@ -3,8 +3,7 @@ layout: compress
 ---
 {% include header.html %}
 {% include nav.html %}
-{% assign breadcrumb_href = site.baseurl | append: '/' | append: page.parent %}
-{% include breadcrumb.html href=breadcrumb_href label=page.folder %}
+{% include breadcrumb.html %}
 <main id="main-content" tabindex="-1">
   {% capture body %}
     <h1>{{ page.title }}</h1>

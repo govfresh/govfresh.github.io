@@ -12,13 +12,13 @@ As municipalities struggle to make ends meet, here are five ways you can do for 
 
 <h2>Camp</h2>
 
-<a href="http://citycamp.govfresh.com"></a><a href="http://citycamp.govfresh.com/start-a-camp/">Start a CityCamp</a> where you live. CityCamp is an unconference focused on innovation for municipal governments and community organizations. Founded by <a href="http://twitter.com/kmcurry">Kevin Curry</a> and <a href="http://twitter.com/pahlkadot">Jen Pahlka</a>, the first camp was held in Chicago, Illinois, January 23-24, 2010. To date, camps have been held in <a href="http://citycampsf.govfresh.com">San Francisco</a>, <a href="http://citycampldn.govfresh.com">London</a>, <a href="http://citycampco.govfresh.com">Colorado</a>, <a href="http://citycampyeg.govfresh.com">Edmonton</a> and <a href="http://citycamp.govfresh.com/cities/">many other cities</a> across the world. If you've got deep pockets (or even pocket change), <a href="https://docs.google.com/document/d/1pjbDoSZMit8ESJMbXZQGnJnGpqO-AqV7MBRFwRNUaAM/edit?hl=en&amp;pli=1">support and sponsor CityCamp</a>.
+<a href="http://citycamp.govfresh.com/start-a-camp/">Start a CityCamp</a> where you live. CityCamp is an unconference focused on innovation for municipal governments and community organizations. Founded by <a href="http://twitter.com/kmcurry">Kevin Curry</a> and <a href="http://twitter.com/pahlkadot">Jen Pahlka</a>, the first camp was held in Chicago, Illinois, January 23-24, 2010. To date, camps have been held in <a href="http://citycampsf.govfresh.com">San Francisco</a>, <a href="http://citycampldn.govfresh.com">London</a>, <a href="http://citycampco.govfresh.com">Colorado</a>, <a href="http://citycampyeg.govfresh.com">Edmonton</a> and <a href="http://citycamp.govfresh.com/cities/">many other cities</a> across the world. If you've got deep pockets (or even pocket change), <a href="https://docs.google.com/document/d/1pjbDoSZMit8ESJMbXZQGnJnGpqO-AqV7MBRFwRNUaAM/edit?hl=en&amp;pli=1">support and sponsor CityCamp</a>.
 
 <hr>
 
 <h2>Meet</h2>
 
-<a href="http://thirdthurs.govfresh.com"></a>Start a local civictech meet-up. In San Francisco, <a href="http://gov20radio.com">Gov 2.0 Radio</a>'s <a href="http://twitter.com/adrielhampton">Adriel Hampton</a> and I founded <a href="http://thirdthurs.govfresh.com">Third Thursdays SF</a>, a monthly happy hour that gathers civic entrepreneurs, tech-savvy government officials, civic developers and open government advocates together to connect with one another. Consistency is key and a regular meet-up will help establish a sustainable foundation for your local community.
+Start a local civictech meet-up. In San Francisco, <a href="http://gov20radio.com">Gov 2.0 Radio</a>'s <a href="http://twitter.com/adrielhampton">Adriel Hampton</a> and I founded <a href="http://thirdthurs.govfresh.com">Third Thursdays SF</a>, a monthly happy hour that gathers civic entrepreneurs, tech-savvy government officials, civic developers and open government advocates together to connect with one another. Consistency is key and a regular meet-up will help establish a sustainable foundation for your local community.
 
 <hr>
 
@@ -36,7 +36,7 @@ Work directly with your local public officials and help give them a <a href="htt
 
 <h2>Hack</h2>
 
-<a href="http://hacktyler.com"></a>When all else fails, hack your city. Ahead of his upcoming move to Tyler, TX, <em>Chicago Tribune</em> news app developer <a href="http://twitter.com/#!/onyxfish">Christopher Groskopf</a> finds himself <a href="http://www.theatlantic.com/technology/archive/2011/05/hacking-small-town-america-the-unexploited-market-of-tyler-texas/238584/">taking the code into his own hands</a>. <a href="http://www.theatlantic.com/technology/category/hack-tyler">Read posts about his adventures at <em>The Atlantic</em></a> or learn how you can do the same at <a href="http://hacktyler.com">Hack Tyler</a>.
+When all else fails, hack your city. Ahead of his upcoming move to Tyler, TX, <em>Chicago Tribune</em> news app developer <a href="http://twitter.com/#!/onyxfish">Christopher Groskopf</a> finds himself <a href="http://www.theatlantic.com/technology/archive/2011/05/hacking-small-town-america-the-unexploited-market-of-tyler-texas/238584/">taking the code into his own hands</a>. <a href="http://www.theatlantic.com/technology/category/hack-tyler">Read posts about his adventures at <em>The Atlantic</em></a> or learn how you can do the same at <a href="http://hacktyler.com">Hack Tyler</a>.
 
 <hr>
 

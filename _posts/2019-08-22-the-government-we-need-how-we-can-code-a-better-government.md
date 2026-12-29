@@ -27,9 +27,9 @@ author: GovFresh
 <!-- /heading -->
 
 <!-- paragraph -->
-<p>Subscribe to <a rel="noreferrer noopener" href="https://thegovweneed.com/" target="_blank">The Government We Need</a> on:</p>
+<p>Subscribe to <a href="https://thegovweneed.com/">The Government We Need</a> on:</p>
 <!-- /paragraph -->
 
 <!-- list -->
-<ul><li><a href="https://podcasts.apple.com/us/podcast/the-government-we-need/id1468169431" target="_blank" rel="noreferrer noopener">Apple Podcasts</a></li><li><a href="https://open.spotify.com/show/7jZIZh0oxJeq9jPheo9eJq" target="_blank" rel="noreferrer noopener">Spotify</a></li><li><a href="https://www.stitcher.com/s?fid=427823&amp;refid=stpr" target="_blank" rel="noreferrer noopener">Stitcher</a></li><li><a href="https://pca.st/WQa8" target="_blank" rel="noreferrer noopener">Pocket Casts</a></li></ul>
+<ul><li><a href="https://podcasts.apple.com/us/podcast/the-government-we-need/id1468169431">Apple Podcasts</a></li><li><a href="https://open.spotify.com/show/7jZIZh0oxJeq9jPheo9eJq">Spotify</a></li><li><a href="https://www.stitcher.com/s?fid=427823&amp;refid=stpr">Stitcher</a></li><li><a href="https://pca.st/WQa8">Pocket Casts</a></li></ul>
 <!-- /list -->

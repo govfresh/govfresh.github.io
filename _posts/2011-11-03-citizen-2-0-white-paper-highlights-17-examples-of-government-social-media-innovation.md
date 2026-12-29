@@ -6,7 +6,7 @@ description: Switzerland-based RedCut has released Citizen 2.0, a white paper of
 author: GovFresh
 ---
 
-<a href="http://citizen20.redcut.ch/"></a>Switzerland-based <a href="http://redcut.ch/">RedCut</a> has released <a href="http://citizen20.redcut.ch/">Citizen 2.0</a>, a white paper of case studies that include 17 examples of social media and government innovation. We asked CEO Hadi Barkat to share his methodology and what he learned.
+Switzerland-based <a href="http://redcut.ch/">RedCut</a> has released <a href="http://citizen20.redcut.ch/">Citizen 2.0</a>, a white paper of case studies that include 17 examples of social media and government innovation. We asked CEO Hadi Barkat to share his methodology and what he learned.
 
 <h2>What was the impetus for Citizen 2.0 and process for selecting companies featured?</h2>
 

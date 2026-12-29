@@ -27,7 +27,7 @@ Yes.
 <h3>Connect with Rees</h3>
 
 <ul>
-	<li><a href="http://www.joinjoanna.com/">Website</a></li>
+	<li><a href="http://www.joinjoanna.com/">Joanna Rees website</a></li>
 	<li><a href="http://twitter.com/JoannaRees/">Twitter</a></li>
 	<li><a href="http://www.facebook.com/joinjoanna">Facebook</a></li>
 	<li><a href="http://www.youtube.com/user/joannarees">YouTube</a></li>

@@ -8,17 +8,17 @@ author: GovFresh
 
 
 
-By now you’ve no doubt heard of the horrific consequences of <a href="http://www.usatoday.com/story/news/world/2013/11/09/typhoon-haiyan-philippines-vietnam/3483099/" target="_blank">super Typhoon Haiyan</a> which has devastated the Philippines. In addition to an inconceivable death toll, thousands are displaced and without shelter.
+By now you’ve no doubt heard of the horrific consequences of <a href="http://www.usatoday.com/story/news/world/2013/11/09/typhoon-haiyan-philippines-vietnam/3483099/">super Typhoon Haiyan</a> which has devastated the Philippines. In addition to an inconceivable death toll, thousands are displaced and without shelter.
 
-Gia Banaag, from the Office of the President of the Philippines, and Kat Borlongan, the co-founder and CEO of <a href="http://fivebyfive.io/" target="_blank">Five by Five</a> have joined forces to request a global effort from coders to create life-saving apps <em>right now, today.</em>
+Gia Banaag, from the Office of the President of the Philippines, and Kat Borlongan, the co-founder and CEO of <a href="http://fivebyfive.io/">Five by Five</a> have joined forces to request a global effort from coders to create life-saving apps <em>right now, today.</em>
 
-If you are a coder, a hacker or a project manager you can help make a difference from the comfort and luxury of your computer. I urge you to <a href="https://geekli.st/hackathon/52793a2660fb3f52d50001f8" target="_blank">check this link</a> to see what’s happening,<a href="http://www.nickselby.com/blog/wp-content/uploads/2013/11/Call-to-arms-Developers-vs.-Typhoon-Haiyan-.pdf" target="_blank"> read this PDF on the project</a>and to contact Kat (<a href="https://twitter.com/KatBorlongan" target="_blank">@katborlongan</a>) or the resources listed on the site to volunteer your services.
+If you are a coder, a hacker or a project manager you can help make a difference from the comfort and luxury of your computer. I urge you to <a href="https://geekli.st/hackathon/52793a2660fb3f52d50001f8">check this link</a> to see what’s happening,<a href="http://www.nickselby.com/blog/wp-content/uploads/2013/11/Call-to-arms-Developers-vs.-Typhoon-Haiyan-.pdf"> read this PDF on the project</a>and to contact Kat (<a href="https://twitter.com/KatBorlongan">@katborlongan</a>) or the resources listed on the site to volunteer your services.
 
-Coding to make government better is fantastic. Using your skills to save lives is public service in its purest form. Here is <em>ONE</em> of the projects <a href="http://www.nickselby.com/blog/wp-content/uploads/2013/11/Call-to-arms-Developers-vs.-Typhoon-Haiyan-.pdf" target="_blank">mentioned in the PDF</a> that needs help:
+Coding to make government better is fantastic. Using your skills to save lives is public service in its purest form. Here is <em>ONE</em> of the projects <a href="http://www.nickselby.com/blog/wp-content/uploads/2013/11/Call-to-arms-Developers-vs.-Typhoon-Haiyan-.pdf">mentioned in the PDF</a> that needs help:
 
 <h2>Rescue coordination</h2>
 
-This is a big issue with a lot of places that could be streamlined. What was done in the past online for rescue efforts is there were volunteers who manually monitored the hashtag #RescuePH and the latest updates sent on <a href="http://rescueph.com/" target="_blank">http://rescueph.com/</a>, for calls for rescue. Lists manually compiled to an .xls file from both these avenues is sent to us, and we forward them to point persons in the National Risk Reduction and Management Council (NDRRMC).
+This is a big issue with a lot of places that could be streamlined. What was done in the past online for rescue efforts is there were volunteers who manually monitored the hashtag #RescuePH and the latest updates sent on <a href="http://rescueph.com/">http://rescueph.com/</a>, for calls for rescue. Lists manually compiled to an .xls file from both these avenues is sent to us, and we forward them to point persons in the National Risk Reduction and Management Council (NDRRMC).
 
 <ul>
 	<li>The lists are compiled manually, and in our experience are not checked for duplicate entries from previous lists, entries with inadequate information, entries with the same information. etc. Maybe a way to help automate cleaning up of data?</li>

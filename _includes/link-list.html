@@ -14,7 +14,7 @@
         {% assign label = item.title | default: item.name %}
         <li>
           {% if href contains "://" %}
-            <a href="{{ href }}" target="_blank" rel="noopener">{{ label }}</a>
+            <a href="{{ href }}">{{ label }}</a>
           {% elsif href %}
             <a href="{{ site.baseurl }}{{ href }}">{{ label }}</a>
           {% else %}

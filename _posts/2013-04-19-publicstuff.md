@@ -10,7 +10,7 @@ author: GovFresh
 
 <em>GovFresh highlights the products and <a href="http://govfresh.com/category/topics/startups/">start-ups</a> powering the civic revolution. Note: This is not a product promotion or endorsement. <a href="http://govfresh.com/2011/10/how-civic-entrepreneurs-and-developers-can-share-your-work-with-govfresh-readers/">Learn how you can get featured.</a></em>
 
-Co-founder and CEO Lily Liu discusses her civic venture, <a href="http://publicstuff.com/" target="_blank">PublicStuff</a>.
+Co-founder and CEO Lily Liu discusses her civic venture, <a href="http://publicstuff.com/">PublicStuff</a>.
 
 <h3>Give us the 140-character elevator pitch.</h3>
 
@@ -40,7 +40,7 @@ For cities, our service is sold as a subscription and priced according to popula
 
 <h3>How can those interested connect with you?</h3>
 
-Cities looking to bring PublicStuff to their community can visit <a href="http://www.publicstuff.com/tour" target="_blank">http://www.publicstuff.com/tour</a> for information and a free demo. People across the country that want to communicate directly with their city representatives and have a stronger voice in community improvements can download the <a href="http://www.publicstuff.com/mobile" target="_blank">free app</a>, and connect with PublicStuff on <a href="https://twitter.com/PublicStuff" target="_blank">Twitter</a> and <a href="https://www.facebook.com/PublicStuff" target="_blank">Facebook</a>.
+Cities looking to bring PublicStuff to their community can visit <a href="http://www.publicstuff.com/tour">http://www.publicstuff.com/tour</a> for information and a free demo. People across the country that want to communicate directly with their city representatives and have a stronger voice in community improvements can download the <a href="http://www.publicstuff.com/mobile">free app</a>, and connect with PublicStuff on <a href="https://twitter.com/PublicStuff">Twitter</a> and <a href="https://www.facebook.com/PublicStuff">Facebook</a>.
 
 <h3>Video</h3>
 

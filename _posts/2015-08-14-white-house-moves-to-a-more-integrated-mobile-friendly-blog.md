@@ -14,4 +14,4 @@ Of note, the layout is responsive and the daily schedule is now integrated into 
 
 I particularly like the fist-bump photo on the <a href="https://www.whitehouse.gov/webform/site-feedback">feedback page</a>, much like what I incorporated into the footer of <a href="http://govfresh.github.io/whitehouse/">my White House homepage comp</a>.
 
-More on the new changes from White House Creative Director Ashleigh Axios <a href="https://www.whitehouse.gov/blog/2015/08/13/how-we-changed-white-house-blog">here</a>.
+More on <a href="https://www.whitehouse.gov/blog/2015/08/13/how-we-changed-white-house-blog">how they changed the White House blog</a>, from White House Creative Director Ashleigh Axios.

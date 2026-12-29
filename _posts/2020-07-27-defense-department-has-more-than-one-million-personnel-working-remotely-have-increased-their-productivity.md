@@ -35,7 +35,7 @@ author: GovFresh
 <!-- /paragraph -->
 
 <!-- quote -->
-<blockquote class="wp-block-quote"><p>The Defense Department has three priorities for dealing with COVID-19: protecting the entire force and their families, maintaining mission readiness and supporting the whole-of-government effort to mitigate and end the pandemic, said the DOD chief information officer.<a href="https://www.defense.gov/Explore/News/Article/Article/2288854/dod-seeing-enormous-jump-in-telework-remote-collaboration/#pop4397108"></a></p></blockquote>
+<blockquote class="wp-block-quote"><p>The Defense Department has three priorities for dealing with COVID-19: protecting the entire force and their families, maintaining mission readiness and supporting the whole-of-government effort to mitigate and end the pandemic, said the DOD chief information officer.</p></blockquote>
 <!-- /quote -->
 
 <!-- quote -->

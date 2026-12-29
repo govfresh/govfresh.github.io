@@ -33,7 +33,7 @@ category:
 <!-- /paragraph -->
 
 <!-- list -->
-<ul><li><a href="https://docs.google.com/document/d/1tIVLA6pmEv5k7h8XDLf98OByB3kPJSYLRUoxHQzwWVU/edit?usp=sharing">Strategy document</a></li><li><a href="https://govfresh.github.io/thegovweneed/index.html">Website﻿</a></li></ul>
+<ul><li><a href="https://docs.google.com/document/d/1tIVLA6pmEv5k7h8XDLf98OByB3kPJSYLRUoxHQzwWVU/edit?usp=sharing">Strategy document</a></li><li><a href="https://govfresh.github.io/thegovweneed/index.html">The Government We Need website</a></li></ul>
 <!-- /list -->
 
 <!-- paragraph -->

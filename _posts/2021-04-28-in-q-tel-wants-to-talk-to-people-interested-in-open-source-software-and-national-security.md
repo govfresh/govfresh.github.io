@@ -17,5 +17,5 @@ category:
 <!-- /paragraph -->
 
 <!-- paragraph -->
-<p>If that's you, send an email to <a rel="noreferrer noopener" href="mailto:jmeyers@iqt.org" target="_blank">jmeyers@iqt.org</a>.</p>
+<p>If that's you, send an email to <a href="mailto:jmeyers@iqt.org">jmeyers@iqt.org</a>.</p>
 <!-- /paragraph -->

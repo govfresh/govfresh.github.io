@@ -6,7 +6,7 @@ description: Oakland, Ca. is the latest major U.S. city to launch a 311 applicat
 author: GovFresh
 ---
 
-Oakland, Ca. is the latest major U.S. city to launch a 311 application that allows citizens to report issues directly to government from their smartphones. The service is powered by <a href="http://seeclickfix.com">SeeClickFix</a>. Details on how to download the app <a href="http://seeclickfix.com/apps">here</a>.
+Oakland, Ca. is the latest major U.S. city to launch a 311 application that allows citizens to report issues directly to government from their smartphones. The service is powered by <a href="http://seeclickfix.com">SeeClickFix</a>. See <a href="http://seeclickfix.com/apps">how to download the SeeClickFix app</a>.
 
 Oakland Mayor Jean Quan:
 

@@ -25,5 +25,5 @@ category:
 <!-- /list -->
 
 <!-- paragraph -->
-<p><a href="https://good.services/">Learn more.</a></p>
+<p><a href="https://good.services/">Read Good Services.</a></p>
 <!-- /paragraph -->

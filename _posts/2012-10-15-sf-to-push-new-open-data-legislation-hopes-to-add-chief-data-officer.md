@@ -22,7 +22,7 @@ San Francisco Mayor Gavin Newsom first launched the city's open data efforts in 
 
 [ustream id=12257464 live=1 hwaccel=1 version=3 width=600 height=369]
 
-<a style="padding:2px 0 4px;width:400px;background:#ffffff;display:block;color:#000000;font-weight:normal;font-size:10px;text-decoration:underline;text-align:center;" href="http://www.ustream.tv/" target="_blank">Live stream by Ustream</a>
+<a style="padding:2px 0 4px;width:400px;background:#ffffff;display:block;color:#000000;font-weight:normal;font-size:10px;text-decoration:underline;text-align:center;" href="http://www.ustream.tv/">Live stream by Ustream</a>
 
 <h2>Legislation</h2>
 

@@ -19,4 +19,4 @@ Panelists:
 	<li>Moderated by Peter Hirshberg, Board Chairman of the Gray Area Foundation For The Arts</li>
 </ul>
 
-See a related post on the subject from Tumml co-founders Clara Brenner and Julie Lein <a href="http://cityminded.org/unchartered-territory-urban-innovation-and-the-role-of-government-4809">here</a>.
+See <a href="http://cityminded.org/unchartered-territory-urban-innovation-and-the-role-of-government-4809">a related post on the subject</a> from Tumml co-founders Clara Brenner and Julie Lein.

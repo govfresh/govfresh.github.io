@@ -15,4 +15,4 @@ From the <a href="https://www.usajobs.gov/GetJob/ViewDetails/372057700">position
 
 Application deadline is June 10, 2014 (peculiar because it was just posted June 6). The position pays between $124,995 to $157,100 a year.
 
-Learn more <a href="https://www.usajobs.gov/GetJob/ViewDetails/372057700">here</a>.
+<a href="https://www.usajobs.gov/GetJob/ViewDetails/372057700">See the job on USAJOBS</a>.

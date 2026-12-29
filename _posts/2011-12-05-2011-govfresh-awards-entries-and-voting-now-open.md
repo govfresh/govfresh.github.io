@@ -6,7 +6,7 @@ description: Every day, tech-minded citizens across the country are doing good b
 author: GovFresh
 ---
 
-<a href="http://awards.govfresh.com"></a>
+
 
 Every day, tech-minded citizens across the country are doing good by their communities, literally geeking out about how they can help re-define the relationship government has with its citizens, using technology as a democratic tool to collaboratively empower both.
 

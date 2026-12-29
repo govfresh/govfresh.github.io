@@ -16,6 +16,6 @@ Big shout to fellow organizers and Bay Area civic rock stars <a href="http://twi
 
 Be sure to connect with CivicMeet (or <a href="http://civicmeet.govfresh.com/start-a-civicmeet/">start one where you live</a>) on <a href="http://twitter.com/civicmeet">Twitter</a>, <a href="http://facebook.com/civicmeet">Facebook</a> and <a href="http://www.linkedin.com/groups/CivicMeet-4664816?home=&amp;gid=4664816&amp;trk=anet_ug_hm">LinkedIn</a>.
 
-If you'd like to help coordinate or host an event, feel free to contact us <a href="http://civicmeet.govfresh.com/about/contact/">here</a>.
+If you'd like to help coordinate or host an event, feel free to <a href="http://civicmeet.govfresh.com/about/contact/">contact us</a>.
 
 Look forward to seeing you there!

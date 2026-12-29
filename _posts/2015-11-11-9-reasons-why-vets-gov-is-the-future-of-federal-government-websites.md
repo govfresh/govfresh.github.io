@@ -30,7 +30,7 @@ Secretary Robert McDonald <a href="https://www.vets.gov/2015/11/11/why-we-are-de
 
 18F initiated HTTPS by default late last year, and this is important because it offers visitors the guarantee of a secure and private connection. 
 
-You can read more about HTTPS and why it's important for government to adopt <a href="https://18f.gsa.gov/2014/11/13/why-we-use-https-in-every-gov-website-we-make/">here</a>, <a href="https://18f.gsa.gov/2015/06/08/the-us-government-is-moving-to-https-everywhere/">here</a>, <a href="https://18f.gsa.gov/2015/07/16/introduction-to-https-webinar/">here</a>, <a href="https://www.whitehouse.gov/blog/2015/06/08/https-everywhere-government">here</a> and <a href="https://github.com/18F/https">here</a>.
+You can read more about HTTPS and why it's important for government to adopt in <a href="https://18f.gsa.gov/2014/11/13/why-we-use-https-in-every-gov-website-we-make/">why 18F uses HTTPS</a>, <a href="https://18f.gsa.gov/2015/06/08/the-us-government-is-moving-to-https-everywhere/">the move to HTTPS everywhere</a>, <a href="https://18f.gsa.gov/2015/07/16/introduction-to-https-webinar/">an introduction to HTTPS webinar</a>, <a href="https://www.whitehouse.gov/blog/2015/06/08/https-everywhere-government">the White House post on HTTPS</a> and <a href="https://github.com/18F/https">18F's HTTPS guide on GitHub</a>.
 
 <h2>No navigation</h2>
 

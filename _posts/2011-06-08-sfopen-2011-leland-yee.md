@@ -27,7 +27,7 @@ http://www.youtube.com/watch?v=AWC0uoX_2bc
 <h3>Connect with Yee</h3>
 
 <ul>
-	<li><a href="http://www.lelandyee.com/">Website</a></li>
+	<li><a href="http://www.lelandyee.com/">Leland Yee website</a></li>
 	<li><a href="http://twitter.com/LelandYee/">Twitter</a></li>
 	<li><a href="http://www.facebook.com/VoteYee">Facebook</a></li>
 	<li><a href="http://www.youtube.com/user/LelandYee">YouTube</a></li>

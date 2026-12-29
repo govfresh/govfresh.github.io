@@ -6,7 +6,7 @@ description: To celebrate the fifth anniversary of CityCamp, we're encouraging c
 author: GovFresh
 ---
 
-<a href="http://citycamp.com"></a>
+
 
 To celebrate the fifth anniversary of <a href="http://citycamp.com">CityCamp</a>, we're encouraging cities across the world to celebrate <a href="http://citycamp.com">CityCamp Day</a> on January 10, 2015.
 

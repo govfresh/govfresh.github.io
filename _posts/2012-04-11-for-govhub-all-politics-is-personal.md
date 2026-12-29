@@ -36,7 +36,7 @@ For citizens:
 GovHub will always be free for its users. In the future we plan to charge government officials (and candidates) for the different services that can connect them to their constituents.
 <h2>How can those interested connect with you?</h2>
 <ul>
-	<li><a href="http://www.mygovhub.org">Website</a></li>
+	<li><a href="http://www.mygovhub.org">GovHub website</a></li>
 	<li><a href="http://www.twitter.com/GovHub">Twitter</a></li>
 	<li><a href="http://www.facebook.com/GovHub">Facebook</a></li>
 	<li>Email: <a href="mailto:contact@mygovhub.org">contact@mygovhub.org</a></li>
