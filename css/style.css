@@ -276,8 +276,10 @@ a[href^="tel:"]::after {
     content: none !important;
 }
 
-/* PDF about annotation */
+/* PDF about annotation. Kept on one line, so the link never wraps onto
+   the next line beside other links (WCAG 2.4.12). */
 .pdf-about {
+    white-space: nowrap;
     font-size: 0.75em;
     font-family: var(--site-font-secondary);
 }
