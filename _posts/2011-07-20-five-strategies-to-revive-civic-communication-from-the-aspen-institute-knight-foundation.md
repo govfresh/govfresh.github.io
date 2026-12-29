@@ -24,6 +24,6 @@ Strategies overview:
 <li>Civic engagement for public information and knowledge.</li>
 </ol>
 
-<h3>Report</h3>
+<h2>Report</h2>
 
 <a title="View Civic Engagement and Community Information: Five Strategies to Revive Civic Communication on Scribd" href="http://www.scribd.com/doc/57523255/Civic-Engagement-and-Community-Information-Five-Strategies-to-Revive-Civic-Communication" style="margin:12px auto 6px;font-family:Helvetica, Arial, Sans-serif;font-style:normal;font-variant:normal;font-weight:normal;font-size:14px;line-height:normal;font-size-adjust:none;font-stretch:normal;display:block;text-decoration:underline;">Civic Engagement and Community Information: Five Strategies to Revive Civic Communication</a>(function() { var scribd = document.createElement("script"); scribd.type = "text/javascript"; scribd.async = true; scribd.src = "http://www.scribd.com/javascripts/embed_code/inject.js"; var s = document.getElementsByTagName("script")[0]; s.parentNode.insertBefore(scribd, s); })();

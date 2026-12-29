@@ -12,14 +12,14 @@ author: GovFresh
 
 Moore says "More Datasets and Official Launch SOON," but here are some sample visualizations based on the current available data:
 
-<h3>Police Stations - Map View</h3>
+<h2>Police Stations - Map View</h2>
 
 <div><a href="http://edmonton.socrata.com/Facilities-and-Structures/Police-Stations-Map-View/nkgv-n5kh" title="Police Stations - Map View">Police Stations - Map View</a><p><a href="http://www.socrata.com/">Powered by Socrata</a></p></div>
 
-<h3>Edmonton Public Schools (2010-2011) - Map View</h3>
+<h2>Edmonton Public Schools (2010-2011) - Map View</h2>
 
 <div><a href="http://edmonton.socrata.com/Education/Edmonton-Public-Schools-2010-2011-Map-View/t2wg-5pim" title="Edmonton Public Schools (2010-2011) - Map View">Edmonton Public Schools (2010-2011) - Map View</a><p><a href="http://www.socrata.com/">Powered by Socrata</a></p></div>
 
-<h3>2010 Election Mayor Voting Summary - Pie Chart</h3>
+<h2>2010 Election Mayor Voting Summary - Pie Chart</h2>
 
 <div><a href="http://edmonton.socrata.com/City-Administration/2010-Election-Mayor-Voting-Summary-Pie-Chart/gem5-v2v7" title="2010 Election Mayor Voting Summary - Pie Chart">2010 Election Mayor Voting Summary - Pie Chart</a><p><a href="http://www.socrata.com/">Powered by Socrata</a></p></div>

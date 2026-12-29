@@ -20,25 +20,25 @@ While I was able to comment on the beta, as a citizen, I'm not completely satisf
 
 After thinking about this more, here are some ideas to change the way government builds web products and thinks about the .gov beta.
 
-<h3>Publicize your user stories</h3>
+<h2>Publicize your user stories</h2>
 
 Identifying your <a href="http://en.wikipedia.org/wiki/User_story">user stories</a> is an important aspect to getting external feedback, because each demographic is able to come into the process knowing which lens to wear when doing so. Having these identified also allows you to ask the user which story they associate with ("I am a patient/doctor/insurance provider, ..") which lets you better put into context that feedback.
 
-<h3>Push your code to the public</h3>
+<h2>Push your code to the public</h2>
 
 There are two solid reasons for doing this. First, others can contribute back and help build the site. If you're a small government IT shop, and you want to expand your development team, opening the code to outside developers and sharing your roadmap (see below) will do this, especially if you're actively pushing their work back into your project.
 
 Second, you're giving back to the community which can have huge economic, entrepreneurial and innovation impact. <a href="http://spinoff.nasa.gov/">NASA Spinoff</a>, while not just code, is a great example of how government is bringing IP to the commons. Every development agency working for or with government should be doing this.
 
-<h3>Publicize feedback and development response</h3>
+<h2>Publicize feedback and development response</h2>
 
 No one does this better than Data.gov. With a <a href="https://github.com/GSA/data.gov">public repository on GitHub</a>, anyone can follow development activities and <a href="https://github.com/GSA/data.gov/issues?page=1&amp;state=open">submit issues</a>. Data.gov lead Jeanne Holm and her team are active in posting comments. You're also able to open comments and ask questions to the public, such as "Should we have a carousel?".
 
-<h3>Share the roadmap</h3>
+<h2>Share the roadmap</h2>
 
 Building an iterative approach into your development and responding to public feedback suggestions doesn't mean you don't need a long-term plan, even if it's just 3-6 months out (and it shouldn't be much longer). Giving insight into what features you're thinking about integrating into your product allows others to understand what you're working on and planning for. Visibility into both progress and future development expands opportunity for collaboration and even offers you a chance to solicit open requests for information on best practices ahead of time.
 
-<h3>The product is never done</h3>
+<h2>The product is never done</h2>
 
 As government technology projects see more public scrutiny, we're becoming more exposed to the benefits of <a href="http://en.wikipedia.org/wiki/Agile_software_development">agile</a> (as opposed to <a href="http://en.wikipedia.org/wiki/Waterfall_model">waterfall</a>) methodologies and the benefits of shipping early and often. All too often a government website is launched to much fanfare, only to see little changes occur in the proceeding years. We need to get out of the habit of thinking a government website can't be improved immediately, but should be done so on a daily basis.
 

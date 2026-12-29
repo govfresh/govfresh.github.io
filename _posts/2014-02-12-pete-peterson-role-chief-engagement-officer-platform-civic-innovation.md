@@ -12,7 +12,7 @@ Davenport Institute's Pete Peterson has spent the last seven years working with 
 
 <!--more-->
 
-<h3>What are you working on as part of your role with the Davenport Institute?</h3>
+<h2>What are you working on as part of your role with the Davenport Institute?</h2>
 
 The purpose of the <a href="http://publicpolicy.pepperdine.edu/davenport-institute/">Davenport Institute</a> for Public Engagement is to “help solve California's public problems by promoting citizens' participation in governance.” While I do teach a class here at Pepperdine’s School of Public Policy titled, “Leadership through Public Engagement,” most of the work we do is outside the classroom in one of three program areas:
 
@@ -26,13 +26,13 @@ We also research public engagement practices in local government, and promote th
 
 The Institute is supported by an advisory council of local government officials from throughout California who have an interest in participatory governance.
 
-<h3>What are the biggest questions/concerns government has for you during your seminars?</h3>
+<h2>What are the biggest questions/concerns government has for you during your seminars?</h2>
 
 The biggest concerns we receive are based on many painful experiences these officials have had with something they thought was “public engagement”, but was really, “public comment.”
 
 As it pertains to technology, we notice that much of the information these leaders receive about the world of “Gov 2.0” is coming from vendors themselves, and they rightly believe they’re not receiving context to how these technologies and platforms fit together. There is also a generalized fear of open data, and how governments can provide data in a format that can be understood by citizens.
 
-<h3>And what's your advice?</h3>
+<h2>And what's your advice?</h2>
 
 To the first concern, we make the point that the fear many have of public engagement is really founded on flawed processes – not solely on a difficult citizenry or a challenging policy issue. 
 
@@ -42,7 +42,7 @@ To the concerns around technology, we developed <a href="http://publicpolicy.pep
 
 “If we build it they will come”, does not work in “Gov 2.0”, as it rarely works in standard face-to-face public engagement. Comparable to the objections around public engagement, we also respond the open data is not about “blue-skying” (aka, “data dumping”), but providing data visualizations to help citizens understand how the data can answer their policy questions.
 
-<h3>You're running for California secretary of state. What's your platform as it relates to government innovation?</h3>
+<h2>You're running for California secretary of state. What's your platform as it relates to government innovation?</h2>
 
 Government innovation is at the center of my statewide campaign. It has been my experience over the last seven years of working with governments that what’s called “innovation” is some combination of better collaboration (inside government), and better engagement of the public. 
 
@@ -52,7 +52,7 @@ I have a “<a href="http://www.petesos.com/five-point-plan">5 Point Plan</a>”
 
 Prior to my work at Davenport, I worked in direct marketing and web development, so I understand the importance of good, logical design combined with technology in encouraging participation.
 
-<h3>How can others connect with you?</h3>
+<h2>How can others connect with you?</h2>
 
 <ul>
 <li>Davenport Institute Web: <a href="http://publicpolicy.pepperdine.edu/davenport-institute/">http://publicpolicy.pepperdine.edu/davenport-institute/</a></li>

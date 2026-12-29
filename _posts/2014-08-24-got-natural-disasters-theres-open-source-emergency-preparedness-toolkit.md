@@ -16,7 +16,7 @@ The toolkit is now freely-available to cities everywhere to re-purpose and custo
 
 SFDEM's Kristin Hogan Schildwachter shares the inspiration for City72 and <a href="http://toolkit.sf72.org/setup/">how other cities can easily create their own</a>.
 
-<h3>What is City72 Toolkit?</h3>
+<h2>What is City72 Toolkit?</h2>
 
 City72 is an open source emergency preparedness platform that promotes community resilience and connection. This toolkit is designed specifically for emergency preparedness organizations and provides the information and resources to create a customized City72 site for any city or region.
 
@@ -28,7 +28,7 @@ It includes:
 	<li>tips for how to manage and promote your site</li>
 </ul>
 
-<h3>How did it come about?</h3>
+<h2>How did it come about?</h2>
 
 Until 2009, in San Francisco we were following the prescriptive “Make a Plan. Get a Kit. Be Informed.” emergency preparedness messages, which we modeled after FEMA’s national preparedness campaign "Ready." And what we found was that we were only reaching a small percentage of the general public: the already prepared.
 
@@ -44,18 +44,18 @@ Meanwhile, we wanted to share our findings, experience and redefinition of prepa
 
 To make this a more tangible possibility, we worked with IDEO to create the City72 toolkit.
 
-<h3>How can others use it?</h3>
+<h2>How can others use it?</h2>
 
 The City72 Toolkit provides cities ready to create their own version of City72.org step by step instructions for how to set up their site. It’s recommended to have some technical support from a web developer (or an internal city resource or contractor).
 
-<h3>Who's using it and how?</h3>
+<h2>Who's using it and how?</h2>
 
 Right now, Johnson County, Kansas is in the process of creating its own version of City72 (to be called JoCo72.org). We have had conversations with other city offices of emergency management about City72, and we are hoping they may be the next generation of City72 sites.
 
-<h3>How can others connect with you to learn more?</h3>
+<h2>How can others connect with you to learn more?</h2>
 
 We would be thrilled to talk with anyone interested in City72.org. We can be reached via email at <a href="mailto:sf72@sfgov.org">sf72@sfgov.org</a> and/or Twitter at <a href="http://twitter.com/@sf72org">@sf72org</a>.
 
-<h3>Video</h3>
+<h2>Video</h2>
 
 [vimeo 100751575 w=500 h=281] <p><a href="http://vimeo.com/100751575">City72 Tour</a> from <a href="http://vimeo.com/user10243584">SFDeptEmrgcyMgmt</a> on <a href="https://vimeo.com">Vimeo</a>.</p>

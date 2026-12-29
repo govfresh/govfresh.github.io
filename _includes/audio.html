@@ -17,7 +17,7 @@
       <div class="d-flex flex-wrap align-items-center gap-2 pb-3 mt-2">
         {% for item in site.data.subscribe-podcast.docs %}
           <a href="{{ item.url }}" aria-label="{{ item.title }}" class="listen-link">
-            <i class="{{ item.icon }} {{ site.data.connect.sm }}"></i>
+            <i class="{{ item.icon }} {{ site.data.connect.sm }}" aria-hidden="true"></i>
           </a>
         {% endfor %}
       </div>

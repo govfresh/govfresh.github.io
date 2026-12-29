@@ -14,7 +14,7 @@ layout: news
       <div class="post">
         <div>
           <div class="pt-4 mt-4">
-            {% include anchor_headings.html html=content anchorBody="<i class='fa-solid fa-link'></i>" anchorClass="heading-hashtag" %}
+            {% include anchor_headings.html html=content anchorBody="<i class='fa-solid fa-link' aria-hidden='true'></i>" anchorClass="heading-hashtag" anchorAttrs='aria-label="Link to %heading%"' %}
           </div>
         </div>
       </div>

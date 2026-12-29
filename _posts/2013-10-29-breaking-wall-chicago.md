@@ -18,13 +18,13 @@ What's the wall? The wall is the set of challenges that prevent the civic techno
 
 
 
-<h3>Challenge One: Expanding the community</h3>
+<h2>Challenge One: Expanding the community</h2>
 
 Civic hacking has moved beyond a niche thing and has hit the mainstream. When the <a href="http://www.whitehouse.gov/blog/2013/06/05/civic-hacking-white-house-we-people-people">White House starts hosting civic hackathons</a>, that's a sure sign that we've hit the big time. However, even with civic hacking's new found popularity (<a href="http://hackforchange.org/">national holiday included</a>) we still are missing people at the table. Our tent, while open to all, has not reached the size and diversity that it necessary to move forward. With events like <a href="http://girlsdohack.adlerplanetarium.org/">Girls Do Hack</a> and <a href="http://www.kickstarter.com/projects/1348602678/englewood-codes">Englewood Codes</a>, Chicago is taking the right steps, but we're not there yet.
 
 Civic innovation at its best occurs when technologists collaborate with front line problem solvers at government agencies, non-profit organizations, or volunteer activists. While Chicago's community has made great strides in this area - I don't believe this particular point has hit the mainstream. We're still in the 'Look! Wizardry!" stage - which brings us to challenge two.
 
-<h3>Challenge Two: mixing digital and civic literacy</h3>
+<h2>Challenge Two: mixing digital and civic literacy</h2>
 
 It was recently asked of the Chicago tech community, "<a href="http://www.chicagobusiness.com/article/20131023/OPINION/131019809?template=mobile">Why can't we make an app that can reduce violent crime?</a>" Of all the issues that affect our city, violent crime that robs the city of its youth is certainly one of the more important topics that we can be working on.
 
@@ -34,7 +34,7 @@ While we talk a lot about <a href="http://www.smartchicagocollaborative.org/ouro
 
 On the flip side, there appears to be a lack of digital literacy on the side of some policy makers. The continued <a href="http://www.ioc.state.il.us/index.cfm/resources/reports/appropriations/fy-2013/">use of PDF files as 'open data'</a>, the <a href="http://en.wikipedia.org/wiki/Series_of_tubes">misunderstandings of how the internet works</a>, and the debate about the <a href="http://www.fightforthefuture.org/pipa/">Stop Online Piracy Act</a> show that at times the people responsible for technology policy are not necessarily technology experts. Contrast this with the <a href="techplan.cityofchicago.org">City of Chicago's technology plan</a> which was written by a team that had a deep understanding of both technology and civic issues. Whenever possible, the movement has to ensure that both digital and civic literacy issues are addressed.
 
-<h3>Challenge Three: Procurement</h3>
+<h2>Challenge Three: Procurement</h2>
 
 We've become very adept at hosting hackathons and building civic apps. (<a href="http://www.codeforamerica.org/2012/04/30/building-the-new-civic-hackathon/">And there's still  useful - particularly in newer communities</a>) However, hackathons - no matter how great the ideas that are borne out of these events - will not push us forward if our governments are unable to actually purchase and use them.
 
@@ -44,7 +44,7 @@ This is not to imply that the entire procurement process should go out the windo
 
 The biggest advantage of tackling procurement will be that it will open door to making civic innovation truly sustainable.
 
-<h3>Challenge Four: Spurring (and growing) civic startups</h3>
+<h2>Challenge Four: Spurring (and growing) civic startups</h2>
 
 Chicago has the data, the talent, and the infrastructure to be at the center of the civic technology market. However, as of now there are only a handful of companies active in this space.
 
@@ -54,6 +54,6 @@ The other challenge that comes with creating a civic startup is building product
 
 While Chicago enjoys a great civic innovation ecosystem, it will take leadership from the entrepreneurship community, the civic hacking community as well as the City of Chicago to create an ecosystem that spurs civic startups. (In addition to real procurement reform at the federal, state and local levels.)
 
-<h3>Breaking the wall</h3>
+<h2>Breaking the wall</h2>
 
 The good news is that we have the momentum and none of the challenges presented here are insurmountable. The civic innovation movement is on track to reshape the relationship between government and is citizens. However, we can't rest on our laurels. It's time to roll up our sleeves are start breaking the wall.

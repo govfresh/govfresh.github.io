@@ -22,7 +22,7 @@ In the Fall of that year I came across <a href="http://istrategylabs.com/work/ap
 I instantly knew that I wanted to participate – even though I neither lived nor worked in DC. I entered the contest, submitted <a href="http://voiceingov.org/2008/10/30/dc-crime-finder/">my application</a>, won the silver medal in the “independent developer” category and got a $1,000 check for my efforts.
 
 For this, and many other reasons, I have been bullish on civic hacking ever since.
-<h3>FROM APP CONTESTS TO CIVIC HACKING</h3>
+<h2>FROM APP CONTESTS TO CIVIC HACKING</h2>
 <blockquote>“Ultimately, apps contests are having a positive long-term economic impact, regardless of whether they deliver useful technology. They have catalyzed a community of technologists inside and outside of government who are committed to improving the lives of residents and visitors.”
 
 – Anthony Townsend, <a href="http://www.smartcitiesbook.com/">Smart Cities</a></blockquote>
@@ -31,7 +31,7 @@ After the initial wave of government app contest spurred by the Apps for Democra
 Today, a great deal of civic hacking occurs outside of app contests, or even hackathons themselves. It is a regular activity that occurs each week or month in Code for America Brigades and other groups. A <a href="http://civic.io/2014/07/22/the-hacker-ethos-and-better-cities/">great example that I like to point to</a> is the Detroit Water Project, which came together when the co-creators connected via Twitter. The <a href="http://detroitwaterproject.org/">project</a> didn’t require a hackathon or similar event, or even a physical meeting between the creators to get started.
 
 <figure id="attachment_3540" class="wp-caption aligncenter"><figcaption class="wp-caption-text">A slide I used during a presentation discussing civic hacking at the SXSW Interactive Conference in 2012</figcaption></figure>App contests and the early wave of organized civic hacking events has helped spur the development of a large (and growing) community that can now come together and interact more fluidly. The solutions being developed by these groups are increasingly potent and I think are appropriately viewed as part of the answer to the problems governments face in using technology to do their jobs.
-<h3>THE THREE-LEGGED STOOL</h3>
+<h2>THE THREE-LEGGED STOOL</h2>
 Of the many different policy options put forward in the last few years aimed at improving the way governments implement technology, I think there are three primary themes we can identify:
 <ul>
 	<li>Reform the <a href="http://civic.io/2013/12/27/three-hard-truths-for-government-procurement-reform/">government procurement process</a> (as it relates to IT acquisitions).</li>
@@ -47,7 +47,7 @@ The idea of creating government as a platform, and enabling agencies to work col
 Despite the perceived novelty of this approach in the world of technology, there is actually a long history of reliance on outside volunteers to deliver important government services – one that continues today. In fact, there is a rich spectrum of examples that we can observe in the contemporary operation of government that involves government reliance on outside volunteers to deliver essential public services.
 
 I believe that these examples hold the key to informing how governments should collaborate with outside civic hackers to develop new solutions that can improve the performance of government and the quality of the services they deliver.
-<h3>DISSATISFACTION AS A FOUNDATION FOR ACTION</h3>
+<h2>DISSATISFACTION AS A FOUNDATION FOR ACTION</h2>
 <div class="jetpack-video-wrapper"><span class="embed-youtube"></span></div>
 The video above was captured in September 2013 in the UK, and shows a group of people heading home after a night out on the town. The surprising thing about this footage is that it didn’t capture people behaving badly – in fact, it shows the group working collaboratively to fix a damaged bike rack.
 
@@ -58,7 +58,7 @@ In a way, civic hacking is the manifestation of dissatisfaction with government 
 There is an abundance of examples we can point to where outside parties develop solutions on top of government provided or maintained data – to fill a role or address an issue that would ordinarily fall under the official responsibilities of a government agency. In Philadelphia, there are a number of efforts underway to encourage the<a href="http://www.groundedinphilly.org/">repurposing of vacant properties</a>, even though official responsibility for this falls under the duties assigned to <a href="http://www.phila.gov/pra/about.html">specific government agencies</a>. These outside efforts are enabled by the <a href="http://opendataphilly.org/opendata/search/?sort=name&amp;dir=asc&amp;qs=property&amp;filter=data">deliberate release of property information</a> by the City of Philadelphia.
 
 Before civic hacking, it was not possible for people to custom tailor an interaction with their government to their liking, or to change that way that government information and services were presented. Now it can be quite easy to do this. This presents an enormous challenge to the bureaucracy, and – in many ways – an enormous opportunity.
-<h3>AN ABUNDANCE OF SKEPTICS</h3>
+<h2>AN ABUNDANCE OF SKEPTICS</h2>
 Despite the popularity of hackathons, and the strong growth of civic hacking across the country, it’s not difficult to find people that criticize civic hacking, or question its long-term impact.
 
 In my experience most people that are skeptical of the potential impact of civic hacking have either been to very few (if any) actual civic hacking events, or conflate government sponsored app contests – that were quite common several years ago – with the larger civic hacking movement. Some even question the motives of those that promote civic hacking and suggest that it may be nothing more than a sham meant to take advantage of skilled but inexperienced workers in an unfavorable job market.
@@ -74,7 +74,7 @@ In his excellent summary for running a civic hackathon, <a href="https://hackath
 The civic technology community has <a href="https://medium.com/@elle_mccann/the-myth-of-everybody-85e4004be1f6">become increasingly aware</a> of the need to ensure that solutions are developed in collaboration with those that are meant to benefit from them. Civic hacking groups are <a href="http://www.cutgroup.org/">developing new ways</a> to include the users of civic application into the development process, to better ensure that their preferences and viewpoints are considered. In many ways, I think its fair to say that the amount of time and energy currently focused on ensuring user input in the development of civic apps probably outpaces the amount invested in the development of official government apps.
 
 But most of all, what strikes me as relevant in these criticisms of civic hacking is the derision – whether explicit or implied – of the <em>volunteer</em> nature of it. I disagree that the volunteer nature of civic hacking means that it does not have value, or that it can not have a long-term impact. In fact, there are a number of examples that we can point to where governments partner with volunteers to provide important public services.
-<h3>A LONG HISTORY OF VOLUNTEERISM</h3>
+<h2>A LONG HISTORY OF VOLUNTEERISM</h2>
 Government collaboration with volunteers may be new to the world of technology, but in other areas of public service delivery it is quite common.
 
 The <a href="http://en.wikipedia.org/wiki/Volunteer_fire_department#United_States">vast majority</a> of firefighters serving the Untied States are volunteers – 69% according the National Fire Protection Association. So cemented in our national psyche as a symbol of selfless public service are volunteer firefighters that it was used as the template for the Code for America Brigades that are now growing in cities across the country. But there are many other examples where the government collaborates with volunteers to provide important services.
@@ -86,7 +86,7 @@ The <a href="http://www.nationalservice.gov/programs/americorps">AmeriCorps serv
 These are just a few examples of the long history that governments have in collaborating with outside partners that volunteer their time, skills and expertise. But what is interesting to me is that there is very little discussion about the role of civic hacking in this larger picture of volunteerism.
 
 Why does government collaboration with other kinds of volunteer groups seem do differ so much from civic hacking?
-<h3>WORKING TOWARDS MORE EFFECTIVE CIVIC HACKING</h3>
+<h2>WORKING TOWARDS MORE EFFECTIVE CIVIC HACKING</h2>
 <blockquote>We should say to critics in the media or elsewhere that failure is an essential part of government, just as it is in private enterprise. And the cost of failure should be tiny, dwarfed by its rewards…It’s much better to fail fast, fail cheap, and then put things right at a fraction of the cost.
 
 – Mike Bracken, <a href="http://mikebracken.com/blog/on-policy-and-delivery/">On Policy and Delivery</a></blockquote>

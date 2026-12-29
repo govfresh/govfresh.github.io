@@ -14,7 +14,7 @@ According to Code for America, the 2013 fellows will include approximately 30 de
 
 "We are very excited to officially announce our 2013 city partners.” said Code for America Founder and Executive Director Jen Pahlka. "Each government, in its own right, is a leader in the innovation world, and our fellows will have the chance to be at the forefront of that innovation. With the support of such forward-thinking and dedicated city staff, we look forward to continuing to build long-lasting partnerships with each of the nine cities."
 
-<h3>Quotes from city representatives</h3>
+<h2>Quotes from city representatives</h2>
 
 <strong>John Feinblatt, Chief Policy Advisor to New York City Mayor Michael R. Bloomberg:
 </strong>

@@ -10,13 +10,13 @@ author: GovFresh
 
 The San Francisco Mayor’s Office of Civic Innovation and Fuse Corps are now accepting fellowship applications for a total of five fellowship opportunities.
 
-<h3>SFMOCI</h3>
+<h2>SFMOCI</h2>
 
 SFMOCI is looking for two <a href="http://innovatesf.com/calling-all-civic-innovators">Mayor's Innovation Fellows</a> to serve a one-year stint helping "tackle challenging civic issues."
 
 Deadline is July 31. <a href="http://innovatesf.com/calling-all-civic-innovators">Apply here</a>.
 
-<h3>Fuse Corps</h3>
+<h2>Fuse Corps</h2>
 
 <a href="http://fusecorps.org">Fuse Corps</a> is looking for Executive Fellows to serve this fall on the following projects:
 

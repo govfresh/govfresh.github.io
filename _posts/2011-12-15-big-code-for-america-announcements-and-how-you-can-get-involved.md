@@ -8,21 +8,21 @@ author: GovFresh
 
 Code for America <a href="http://codeforamerica.org/2011/12/14/2012-whats-ahead/">made a number of announcements Wednesday</a> that will have a big impact on the organization's work in 2012 and potentially the future of government technology.
 
-<h3>Google grant</h3>
+<h2>Google grant</h2>
 
 CfA will receive a $1.5 million grant from Google to expand its fellowship program and develop two new programs, the CfA Brigade and Civic Startup Seed Accelerator.
 
-<h3>CfA Brigade</h3>
+<h2>CfA Brigade</h2>
 
 CfA will launch the <a href="http://codeforamerica.org/brigade">CfA Brigade</a>, an "online platform to connect civic hackers and others with each other locally, and to reuse and remix civic apps in their cities." <a href="http://codeforamerica.org/brigade/">Sign up for announcements.</a>
 
-<h3>Civic Startup Seed Accelerator</h3>
+<h2>Civic Startup Seed Accelerator</h2>
 
 CfA will launch a <a href="http://codeforamerica.org/accelerator/">Civic Startup Seed Accelerator</a> to "foster sustainable businesses that can become the next generation of government vendors." <a href="http://codeforamerica.org/accelerator/">Sign up for announcements.</a>
 
 "Disruptive technology in the hands of entrepreneurs can change the world. It’s time it changed government," <a href="http://codeforamerica.org/2011/12/14/2012-whats-ahead/">writes</a> CfA Founder and Executive Director Jen Pahlka.
 
-<h3>2011 Annual Report</h3>
+<h2>2011 Annual Report</h2>
 
 To see what CfA accomplished this year, read the newly-published <a href="http://codeforamerica.org/2011-annual-report/">2011 CfA Annual Report</a>.
 

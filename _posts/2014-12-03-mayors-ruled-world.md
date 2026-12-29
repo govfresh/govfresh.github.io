@@ -20,6 +20,6 @@ Related excerpt:
 
 SMITH: Yeah, but this is probably another reason why mayors, particularly in New York City, haven’t gone on to higher office historically, is that the conditions that allow them to be autocratic here don’t exist at the national level. It is very much more at the national level about building some, you hope, sense of compromise. You know you’ve got to work with the Senate and the House in a way that doesn’t exist at the local level. And so to Obama’s frustration, obviously, he’d like to operate more like a mayor, more sort of unilaterally. And so maybe that’s the quality that does not transfer very well.</blockquote>
 
-<h3>Listen</h3>
+<h2>Listen</h2>
 
 

@@ -7,7 +7,7 @@
   {% if feedback.link %}
     <div class="container mt-5">
       <div class="mb-4 alert alert-light cta-text">
-        <i class="{{ feedback.icon }}"></i>
+        <i class="{{ feedback.icon }}" aria-hidden="true"></i>
         {{ feedback.text }} <a href="{{ site.baseurl }}{{ feedback.link }}">{{ feedback.link_text }}</a>
       </div>
     </div>

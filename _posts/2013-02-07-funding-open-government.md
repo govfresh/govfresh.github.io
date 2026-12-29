@@ -12,7 +12,7 @@ As part of the campaign building up to the initiative, Anil Dash <a href="http:/
 
 Inspired by his and Knight Foundation director <a href="http://www.knightfoundation.org/blogs/knightblog/2013/1/30/news-challenge-open-gov-launches-feb-12/">John Bracken's post</a> announcing the challenge, here are my own thoughts related to funding open government through the lens of, as Anil says, "the normal growing pains of a passionate group of people who are still so often figuring out the basics of what works."
 
-<h3>Build for government, not developers</h3>
+<h2>Build for government, not developers</h2>
 
 To Anil's point, "maybe our biggest civic issues can't be addressed by apps that only run on costly, cutting-edge smartphones."
 
@@ -38,7 +38,7 @@ Fund disruptive technologies that will help <em>government</em> do its job bette
 
 Specifically, help solve local government's digital divide.
 
-<h3>Nurture community</h3>
+<h2>Nurture community</h2>
 
 One of my open government heroes is <a href="http://citycamp.govfresh.com">CityCamp</a> founder and now Code for America Brigade leader Kevin Curry who, for the past few years, has dedicated himself to bringing developers together locally to focus on civic-oriented work.
 
@@ -52,7 +52,7 @@ Efforts like CityCamp, CfA Brigade and CivicMeet are essential and fundamental t
 
 Fund the community.
 
-<h3>Build measurables beyond the hype</h3>
+<h2>Build measurables beyond the hype</h2>
 
 There's a hype-cycle mentality about open government initiatives, whether it's focused on a new innovation office, a new C-level role, data platform or application or if Mashable or TechCrunch were there to write about it.
 
@@ -62,7 +62,7 @@ Some of this is, of course, is to be expected. There's a political and public re
 
 Open government is a marathon, not a sprint. Move the measurables beyond the hype.
 
-<h3>Fund proactively</h3>
+<h2>Fund proactively</h2>
 
 Disrupt your funding model.
 

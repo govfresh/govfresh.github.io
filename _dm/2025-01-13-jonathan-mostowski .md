@@ -29,7 +29,7 @@ contributors:
   - 
 ---
 
-### How did you become a [procurement nerd](https://www.youtube.com/watch?v=34j-cpK_TgQ)?
+## How did you become a [procurement nerd](https://www.youtube.com/watch?v=34j-cpK_TgQ)?
 
 Like most people in the profession, I had never planned on getting into procurement.
 
@@ -54,7 +54,7 @@ I started day dreaming about how to radically change procurements and since I ha
 Who wouldn’t love something like that?
 
 
-### Your book, [Leading Agile Acquisitions](https://www.agileacquisitions.com/category/all-products). What inspired you to write it? Who’s it for?
+## Your book, [Leading Agile Acquisitions](https://www.agileacquisitions.com/category/all-products). What inspired you to write it? Who’s it for?
 
 Ever since I was a little kid I wanted to be an author. Of course, back then I was thinking it would be in the sci-fi genre.
 
@@ -75,7 +75,7 @@ While the focus is on acquisitions, the lessons are not unique to that space. Of
 I hope it inspires people to believe that regardless of your place in an organization or your particular industry’s seemingly rigid culture, you can make a difference If you are willing to become a professional, learn your craft, and push boundaries through responsible risk taking. 
 
 
-### As president of Agile Acquisitions, what’s your day-to-day look like?
+## As president of Agile Acquisitions, what’s your day-to-day look like?
 
 I guess the thing I love about it, is there really isn’t a typical day. I get to pursue whatever I consider to be the most important tasks.
 
@@ -95,7 +95,7 @@ I also have “big project clients.” Usually, these are my government clients 
 Beyond that, I go camping with the family, interesting restaurants with my wife, the gym with my son, walk my dogs, and train in martial arts whenever I can.
 
 
-### What’s an agile acquisition?
+## What’s an agile acquisition?
 
 [Agile acquisitions](https://youtu.be/rPNOYfT6Itc?si=TuC7I2PuYtzWZ2vd) in government streamline the procurement process to be faster, more flexible, and responsive to the purchaser’s needs, leveraging a broad spectrum of federal acquisition authorities.
 
@@ -112,7 +112,7 @@ This approach prioritizes efficiency and incorporates the waste-elimination prin
 For instance, depending on mission needs, a requirement owner might prioritize speed over competitiveness, cost over time, or long-term flexibility over immediate delivery. These adjustments are strategic levers to fine-tune the acquisition strategy, ensuring it aligns with desired outcomes and is responsive to the evolving needs of stakeholders without being bound by historical precedents.
 
 
-### What’s the opposite of an agile acquisition?
+## What’s the opposite of an agile acquisition?
 
 The opposite of an agile acquisition would be a traditional or waterfall acquisition.
 
@@ -121,7 +121,7 @@ This approach to procurement is characterized by its linear, sequential phases w
 This traditional method often results in longer timelines and less adaptability to changing needs or unforeseen challenges, contrasting sharply with the iterative, responsive nature of agile acquisitions.
 
 
-### When does agile fail?
+## When does agile fail?
 
 [Agile fails](https://www.youtube.com/watch?v=ALfH_x7K0Uc) most commonly, for the same reason most things fail: people.
 
@@ -140,7 +140,7 @@ Having government leadership that doesn’t understand incremental delivery and 
 Typically, in an attempt to save their CPARs (Contractor Performance Assessment Reporting System), the vendor will come to the table without any leverage to try and negotiate a work plan that satisfies the government’s concerns. The result will often far exceed a true MVP, it will take longer than expected, and the vendor will start losing money. This is a failure that hasn’t been accepted yet.
 
 
-### What do you mean by ‘hacking procurement’?
+## What do you mean by ‘hacking procurement’?
 
 Generally, when people refer to hacking procurement, what they are really describing is someone who understands the rules well enough to know there is an alternative to meet the objective when they have been told no.
 
@@ -157,12 +157,12 @@ Temporary waivers are great but, as the name suggests, it is not sustainable, so
 That is lazy. Again, if there is a good reason for it, then absolutely I will use it, but if time and necessity permit it, I would just assume to fix the problem through existing or alternative authorities or working with those that control policies to make permanent change through logical and well researched proposals.
 
 
-### How do we hack it?
+## How do we hack it?
 
 The short answer; build relationships, study your craft, be creative, and take responsible risks.
 
 
-### What’s your [TLDR acquisition advice](https://medium.com/@agileacquisitions/three-steps-to-improve-acquisitions-at-your-organization-df9e215ab078) to government?
+## What’s your [TLDR acquisition advice](https://medium.com/@agileacquisitions/three-steps-to-improve-acquisitions-at-your-organization-df9e215ab078) to government?
 
 Stop making it so hard.
 
@@ -179,7 +179,7 @@ Stop trying to build protest proof acquisitions. There is no such thing and prot
 * **Focus on value**: Concentrate on actions that genuinely enhance value and efficiency in the procurement process.
 
 
-### To industry?
+## To industry?
 
 Stop protesting.
 
@@ -199,10 +199,10 @@ Hire an acquisition coach that can help you navigate and work with the governmen
 **Employ a lobbyist**: Use a lobbyist to integrate your offerings into legislative language and identify budgets and organizations aligned with your services.
 
 
-### Biggest mistakes each make.
+## Biggest mistakes each make.
 
 
-### Government: 
+## Government: 
 
 **Optimizing risk avoidance over operational efficiency and success. Perfection is the enemy of good.**
 
@@ -212,7 +212,7 @@ Hire an acquisition coach that can help you navigate and work with the governmen
 * Missing opportunities to learn from iterative developments by not implementing pilot programs or phased rollouts.
 
 
-### [Industry](https://medium.com/@agileacquisitions/it-shouldnt-be-so-hard-5eb877ce7d09): 
+## [Industry](https://medium.com/@agileacquisitions/it-shouldnt-be-so-hard-5eb877ce7d09): 
 
 **Lack of proactive engagement and strategic positioning.**
 
@@ -222,7 +222,7 @@ Hire an acquisition coach that can help you navigate and work with the governmen
 * **Passive inquiries**: Failing to engage actively and ask probing questions during the government's market research phase, which limits understanding and influences on potential solicitations.
 
 
-### Best procurement resources for government.
+## Best procurement resources for government.
 
 [Agile Acquisitions, LLC](https://www.agileacquisitions.com/). 🙂
 
@@ -234,7 +234,7 @@ Talk to industry. I get some of my best ideas by asking industry (large and smal
 I know it sounds self-serving, but bringing on an acquisition coach can be invaluable. There is no reason for agencies to try and reinvent the wheel. Hiring someone who has done what you are trying to do will save you countless hours and should be able to connect you with other government agencies that have already done it to help reduce the risks of uncertainty or being the first one.
 
 
-### And industry.
+## And industry.
 
 This is a harder question to answer. It really depends on what problem they are trying to solve.
 
@@ -245,7 +245,7 @@ But the biggest challenge that industry faces is finding customers who want what
 Depending on the maturity of the company that could take many forms.
 
 
-### If the new Department of Government Efficiency (DOGE) asked for your [acquisition advice](https://www.secondfront.com/resources/podcast/ep69/), what would you say?
+## If the new Department of Government Efficiency (DOGE) asked for your [acquisition advice](https://www.secondfront.com/resources/podcast/ep69/), what would you say?
 
 
 
@@ -253,7 +253,7 @@ Depending on the maturity of the company that could take many forms.
 2. **[Expand Other Transaction Authority](https://www.youtube.com/watch?v=ynxQcjjyQK8) (OTA)**: I propose broadening the scope of OTAs to specifically include all aspects of software development and modern IT solutions. This expanded authority should be available to every federal agency and extended to all warranted Contracting Officers. Such a change would accelerate the procurement process for cutting-edge technologies, facilitating more rapid adaptation and implementation of IT advancements across the government.
 3. **Streamline legal redundancies in contract clauses**: Many contract clauses duplicate prohibitions that are already covered by U.S. law, adding unnecessary complexity and redundancy to government contracts. For instance, the clause against human trafficking merely reiterates existing legal prohibitions. I suggest that all such redundant clauses be replaced with a single provision stating that any violation of U.S. law by a contractor constitutes grounds for default termination. This approach would simplify contract language and focus enforcement on substantial legal compliance, enhancing clarity and reducing administrative burdens.
 
-### Imagine a [procurement-perfect world](https://www.agileacquisitions.com/category/all-products). What does it look like?
+## Imagine a [procurement-perfect world](https://www.agileacquisitions.com/category/all-products). What does it look like?
 
 In a procurement-perfect world, the acquisition process would be optimized for efficiency, transparency, and innovation, ensuring maximum value for all stakeholders.
 

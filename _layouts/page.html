@@ -9,7 +9,7 @@ layout: page
   {% capture body %}
     <div class="post-signal post">
       <div>
-        {% include anchor_headings.html html=content anchorBody="<i class='fa-solid fa-link'></i>" anchorClass="heading-hashtag" %}
+        {% include anchor_headings.html html=content anchorBody="<i class='fa-solid fa-link' aria-hidden='true'></i>" anchorClass="heading-hashtag" anchorAttrs='aria-label="Link to %heading%"' %}
       </div>
     </div>
   {% endcapture %}
