@@ -5,7 +5,7 @@ description: Behind the GovFresh scenes.
 permalink: /colophon/
 ---
 
-* CMS: [Jekyll](https://jekyllrb.com/)
+* Content management system (CMS): [Jekyll](https://jekyllrb.com/)
 * Host: [GitHub](https://github.com)
 * Design system: [Bootstrap](https://getbootstrap.com/)
 * Fonts: [Public Sans](https://github.com/uswds/public-sans), Roboto Mono

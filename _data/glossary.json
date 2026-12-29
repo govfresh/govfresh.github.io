@@ -1,0 +1,162 @@
+[
+  {
+    "slug": "agile",
+    "term": "agile",
+    "match": [
+      "agile"
+    ],
+    "definition": "A way to build software in small steps. A team ships a little at a time, hears from the people who use it, and changes course as it learns."
+  },
+  {
+    "slug": "civic-hacking",
+    "term": "civic hacking",
+    "match": [
+      "civic hacking",
+      "civic hacker",
+      "civic hackers",
+      "hackathon",
+      "hackathons"
+    ],
+    "definition": "People working together, often for free, to build tools that make a city or a government work better. A hackathon is an event where they do this in a day or two."
+  },
+  {
+    "slug": "civic-tech",
+    "term": "civic tech",
+    "match": [
+      "civic tech",
+      "civic technology"
+    ],
+    "definition": "Technology that helps people take part in their community and work with their government, such as apps to report a pothole or find a polling place."
+  },
+  {
+    "slug": "code-list",
+    "term": "code list",
+    "match": [
+      "code list",
+      "code lists",
+      "codelist",
+      "codelists"
+    ],
+    "definition": "A fixed list of allowed values for one field, such as the list of U.S. state codes. Everyone who uses the list means the same thing by each value."
+  },
+  {
+    "slug": "design-system",
+    "term": "design system",
+    "match": [
+      "design system",
+      "design systems"
+    ],
+    "definition": "A shared set of styles, parts and rules, such as buttons and forms, that a team reuses so its websites look and work the same way."
+  },
+  {
+    "slug": "govtech",
+    "term": "govtech",
+    "match": [
+      "govtech",
+      "gov tech"
+    ],
+    "definition": "Companies and products that sell technology to governments, such as software for permits, payments or 311 requests."
+  },
+  {
+    "slug": "human-centered-design",
+    "term": "human-centered design",
+    "match": [
+      "human-centered design",
+      "user-centered design"
+    ],
+    "definition": "Designing a service by starting with the people who will use it: watching how they work, testing ideas with them, and changing the design based on what they say."
+  },
+  {
+    "slug": "interoperability",
+    "term": "interoperability",
+    "match": [
+      "interoperability",
+      "interoperable"
+    ],
+    "definition": "When different systems can share data and work together without extra work, because they follow the same standards."
+  },
+  {
+    "slug": "json-ld",
+    "term": "JSON-LD",
+    "match": [
+      "JSON-LD"
+    ],
+    "definition": "A way to write linked data as JSON, a common data format, so a web page can tell search engines and other tools what it is about."
+  },
+  {
+    "slug": "linked-data",
+    "term": "linked data",
+    "match": [
+      "linked data"
+    ],
+    "definition": "Data where each thing has a web address, so data from different places can point to each other and be joined together."
+  },
+  {
+    "slug": "machine-readable",
+    "term": "machine-readable",
+    "match": [
+      "machine-readable",
+      "machine readable"
+    ],
+    "definition": "Data in a form a computer can read and use without a person retyping it, such as a spreadsheet file instead of a scanned page."
+  },
+  {
+    "slug": "metadata",
+    "term": "metadata",
+    "match": [
+      "metadata"
+    ],
+    "definition": "Data about other data, such as who made a file, when, and what it holds."
+  },
+  {
+    "slug": "open-data",
+    "term": "open data",
+    "match": [
+      "open data"
+    ],
+    "definition": "Data that anyone can find, use and share for free, such as a city's list of bus stops or its budget."
+  },
+  {
+    "slug": "open-government",
+    "term": "open government",
+    "match": [
+      "open government",
+      "open gov"
+    ],
+    "definition": "The idea that people should be able to see what their government does, take part in decisions and hold it to account."
+  },
+  {
+    "slug": "open-source",
+    "term": "open source",
+    "match": [
+      "open source",
+      "open-source"
+    ],
+    "definition": "Software whose code anyone can read, use, change and share. Many people can work on it together."
+  },
+  {
+    "slug": "procurement",
+    "term": "procurement",
+    "match": [
+      "procurement"
+    ],
+    "definition": "How a government buys goods and services, such as software, from outside companies."
+  },
+  {
+    "slug": "schema",
+    "term": "schema",
+    "match": [
+      "schema",
+      "schemas"
+    ],
+    "definition": "A set of rules that says what fields a kind of data has, what each field means and what values it can hold."
+  },
+  {
+    "slug": "vocabulary",
+    "term": "vocabulary",
+    "match": [
+      "controlled vocabulary"
+    ],
+    "definition": "In data standards, a shared list of terms and what each one means, so different groups describe the same things the same way."
+  }
+]

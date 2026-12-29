@@ -28,7 +28,7 @@ The GovFresh community is an open community of practice for civic technologists,
 
 We are an [open civic organization](https://oco.govfresh.com):
 
-> Mission-minded people, powered by open, agile flow, joining together, learning from one another, building a better civic experience for the communities they serve.
+> Mission-minded people, powered by open, [agile](/glossary/#agile) flow, joining together, learning from one another, building a better civic experience for the communities they serve.
 
 ## Chatham House Rule
 

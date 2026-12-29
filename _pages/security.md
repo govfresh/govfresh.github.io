@@ -7,7 +7,7 @@ permalink: /security/
 
 ## Protocol
 
-- All pages served over HTTPS/HSTS
+- All pages served over HTTPS/HTTP Strict Transport Security (HSTS)
 - Active Content security policy (CSP)
 
 ## Reporting
