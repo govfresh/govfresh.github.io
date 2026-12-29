@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "updated": "2026-12-29",
+  "expiryDays": 180,
+  "entries": [
+    {
+      "key": "/signal/signal-2025-03-14|colorScheme: light, reducedMotion: reduce, viewport: mobile|keyboard|focus-partially-obscured|a:nth-of-type(2)",
+      "page": "/signal/signal-2025-03-14",
+      "cell": "colorScheme: light, reducedMotion: reduce, viewport: mobile",
+      "check": "keyboard",
+      "rule": "focus-partially-obscured",
+      "target": "a:nth-of-type(2)",
+      "added": "2026-12-29",
+      "expires": "2027-06-27"
+    },
+    {
+      "key": "/thoughts/civic-hacking|colorScheme: light, reducedMotion: reduce, viewport: mobile|keyboard|focus-partially-obscured|a:nth-of-type(2)",
+      "page": "/thoughts/civic-hacking",
+      "cell": "colorScheme: light, reducedMotion: reduce, viewport: mobile",
+      "check": "keyboard",
+      "rule": "focus-partially-obscured",
+      "target": "a:nth-of-type(2)",
+      "added": "2026-12-29",
+      "expires": "2027-06-27"
+    },
+    {
+      "key": "/signal/signal-2025-03-14|colorScheme: dark, reducedMotion: reduce, viewport: mobile|keyboard|focus-partially-obscured|a:nth-of-type(2)",
+      "page": "/signal/signal-2025-03-14",
+      "cell": "colorScheme: dark, reducedMotion: reduce, viewport: mobile",
+      "check": "keyboard",
+      "rule": "focus-partially-obscured",
+      "target": "a:nth-of-type(2)",
+      "added": "2026-12-29",
+      "expires": "2027-06-27"
+    },
+    {
+      "key": "/thoughts/civic-hacking|colorScheme: dark, reducedMotion: reduce, viewport: mobile|keyboard|focus-partially-obscured|a:nth-of-type(2)",
+      "page": "/thoughts/civic-hacking",
+      "cell": "colorScheme: dark, reducedMotion: reduce, viewport: mobile",
+      "check": "keyboard",
+      "rule": "focus-partially-obscured",
+      "target": "a:nth-of-type(2)",
+      "added": "2026-12-29",
+      "expires": "2027-06-27"
+    }
+  ]
+}

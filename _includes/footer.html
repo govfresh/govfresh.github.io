@@ -17,11 +17,10 @@
     <p class="mb-0">
       {% assign scangov_link = site.data.site.scangov.link %}
       {% assign has_glossary = false %}{% if site.data.glossary.size > 0 %}{% assign has_glossary = true %}{% endif %}
-      {% if site.data.site-index %}<a href="{{ site.baseurl }}/site-index/">Site index</a>{% endif %}
-      {% if site.data.site-index and has_glossary %}&nbsp;&middot;&nbsp;{% endif %}
-      {% if has_glossary %}<a href="{{ site.baseurl }}/glossary/">Glossary</a>{% endif %}
-      {% if scangov_link %}{% if site.data.site-index or has_glossary %}&nbsp;&middot;&nbsp;{% endif %}{% endif %}
-      {% if scangov_link %}<a href="{{ scangov_link }}">ScanGov Scorecard <i class="fa-solid fa-star" aria-hidden="true"></i></a>{% endif %}
+      {% if site.data.site-index %}<a href="{{ site.baseurl }}/site-index/">Site index</a>&nbsp;&middot;&nbsp;{% endif %}
+      {% if has_glossary %}<a href="{{ site.baseurl }}/glossary/">Glossary</a>&nbsp;&middot;&nbsp;{% endif %}
+      <a href="{{ site.baseurl }}/accessibility-statement/">Accessibility statement</a>
+      {% if scangov_link %}&nbsp;&middot;&nbsp;<a href="{{ scangov_link }}">ScanGov Scorecard <i class="fa-solid fa-star" aria-hidden="true"></i></a>{% endif %}
     </p>
   </div>
 </footer>

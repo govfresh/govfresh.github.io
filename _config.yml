@@ -306,6 +306,7 @@ exclude:
   - scripts
   - ramp-check.config.js
   - a11y-allowlist.json
+  - a11y-baseline.json
   - ramp-check-report
   - test-results
   - assets/font-awesome/svgs/
