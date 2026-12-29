@@ -1,0 +1,11 @@
+{%- comment -%}
+  Links an unusual word to its entry on this site's /glossary/ page (WCAG
+  3.1.3), from site.data.glossary (_data/glossary.json, vendored from
+  govfresh-ui data/). Use it on the first time the word appears on a page,
+  inline in a sentence. text= gives other words for the link:
+    {% include term.html t="open-data" %}
+    {% include term.html t="open-data" text="open datasets" %}
+  A slug not in the list fails npm run lint:content.
+{%- endcomment -%}
+{%- assign gf_term = site.data.glossary | where: "slug", include.t | first -%}
+<a href="{{ site.baseurl }}/glossary/#{{ include.t }}">{{ include.text | default: gf_term.term }}</a>

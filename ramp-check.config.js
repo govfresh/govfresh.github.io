@@ -43,6 +43,7 @@ export default {
     "/connect/",
     "/search/",
     "/site-index/",
+    "/glossary/",
     "/accessibility-statement/",
     "/404.html",
   ],

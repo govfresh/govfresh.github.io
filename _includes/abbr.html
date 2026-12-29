@@ -1,0 +1,10 @@
+{%- comment -%}
+  An abbreviation with its full form (WCAG 3.1.4), from
+  site.data.abbreviations (_data/abbreviations.json, vendored from
+  govfresh-ui data/). Use it on the first time the abbreviation appears on a
+  page, inline in a sentence:
+    {% include abbr.html a="WCAG" %}
+  A key not in the list fails npm run lint:content.
+{%- endcomment -%}
+{%- assign gf_abbr_title = site.data.abbreviations[include.a] -%}
+<abbr title="{{ gf_abbr_title | escape }}">{{ include.a }}</abbr>
