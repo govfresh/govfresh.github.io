@@ -10,11 +10,7 @@ redirect_from:
   - /subscribe
 ---
 
-<div class="iframe-embed">
-  <iframe
-    src="https://govfresh.substack.com/embed"
-    height="320"
-    frameborder="0"
-    scrolling="no"
-    loading="lazy"></iframe>
-</div>
+The GovFresh newsletter comes out on Substack. Sign up there with your email address, and unsubscribe any time from the link in each email.
+
+* [Subscribe to the GovFresh newsletter on Substack](https://govfresh.substack.com/subscribe)
+{: .gf-targets}

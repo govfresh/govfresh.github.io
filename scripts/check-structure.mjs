@@ -24,8 +24,17 @@
 //                 in posts aren't marked and aren't checked (decided
 //                 2026-12-28). An own playlist can't have one transcript:
 //                 embed each video.
+//   frames        an <iframe> with no title (4.1.2)
 // Warns:
 //   headings      a heading that skips a level going down (h2 to h4)
+//   forms         a form that sends data (method="post") or an embedded
+//                 form (Google Forms, Microsoft Forms, Typeform, Airtable,
+//                 Jotform): check it lets people review, undo or confirm
+//                 before it sends (AAA 3.3.6). Search forms (GET) don't.
+//   field-help    an editable field with no hint tied to it by
+//                 aria-describedby: add one if the field needs it (AAA
+//                 3.3.5). Search, read-only, disabled, checkbox, radio,
+//                 button and hidden fields are left out.
 //
 // Run: node scripts/check-structure.mjs <built-site-folder> [--skip=path,path]
 // (npm run lint:structure after npm run build).
@@ -131,6 +140,26 @@ export function checkPage(rel, html) {
     const key = [attr(a, 'name'), attr(a, 'id'), type === 'text' ? '' : type].join(' ');
     const hit = PERSONAL.find(([re]) => re.test(key));
     if (hit) report('error', 'autocomplete', `field "${attr(a, 'name') || attr(a, 'id') || type}" collects a person's details; add autocomplete="${hit[1]}" (WCAG 1.3.5)`);
+  }
+
+  // Frames (4.1.2): every frame is named.
+  for (const f of body.matchAll(/<iframe\b([^>]*)>/gi)) {
+    if (!(attr(f[1], 'title') || '').trim()) report('error', 'frames', `<iframe src="${(attr(f[1], 'src') || '').slice(0, 60)}"> has no title; name what it holds (WCAG 4.1.2)`);
+  }
+
+  // Forms (AAA 3.3.5, 3.3.6).
+  for (const f of body.matchAll(/<form\b([^>]*)>/gi)) {
+    if ((attr(f[1], 'method') || 'get').toLowerCase() === 'post') report('warn', 'forms', `form to ${attr(f[1], 'action') || 'this page'} sends data; let people review, undo or confirm before it does (WCAG 3.3.6)`);
+  }
+  for (const f of body.matchAll(/<iframe\b[^>]*\bsrc=["']([^"']*(?:docs\.google\.com\/forms|forms\.office\.com|forms\.microsoft\.com|typeform\.com|airtable\.com\/embed|jotform\.com)[^"']*)/gi)) {
+    report('warn', 'forms', `an embedded form (${f[1].slice(0, 50)}) sends data from inside a frame we don't control; link to it instead, or check it lets people review, undo or confirm (WCAG 3.3.6)`);
+  }
+  for (const f of body.matchAll(/<(input|select|textarea)\b([^>]*)>/gi)) {
+    const a = f[2];
+    const type = (attr(a, 'type') || (f[1] === 'input' ? 'text' : f[1])).toLowerCase();
+    if (['search', 'hidden', 'checkbox', 'radio', 'submit', 'button', 'reset', 'image', 'range', 'color', 'file'].includes(type)) continue;
+    if (/\b(readonly|disabled)\b/i.test(a) || attr(a, 'aria-describedby')) continue;
+    report('warn', 'field-help', `field "${attr(a, 'name') || attr(a, 'id') || type}" has no hint tied to it (aria-describedby); add one if people need to know what to enter (WCAG 3.3.5)`);
   }
 
   // Media (1.2.1, AAA 1.2.8): each of the site's own players has its own
